@@ -6,7 +6,7 @@ Below, `example.com` stands for your domain. Do it in this order.
 
 ## 1. Add the domain in Vercel
 
-1. Open vercel.com → team **zach-shirleys-projects** → project **game-hub** → **Settings → Domains**.
+1. Open vercel.com → team **zach-shirleys-projects** → project **foundry-arcade** (repo `game-hub`) → **Settings → Domains**.
 2. Type `example.com` and click **Add**. When Vercel asks, choose to also add `www.example.com` and **redirect www to example.com** (or the other way round if you prefer www).
 3. Vercel now shows the DNS records it wants. Leave this tab open.
 
