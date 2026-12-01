@@ -1,5 +1,5 @@
 // Foundry Arcade service worker: the hub shell works offline; games load from their own sites.
-const VERSION = 'arcade-v1';
+const VERSION = 'arcade-v2';
 const SHELL = ['/', '/index.html', '/style.css', '/app.js', '/games.json', '/manifest.webmanifest', '/icons/icon.svg', '/icons/icon-192.png'];
 
 self.addEventListener('install', e => {

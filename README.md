@@ -10,13 +10,13 @@
 
 ## What's on it
 
-13 entries, each with a real screenshot, a one-line pitch, tags and a Play button that opens the game on its own site:
+14 entries, each with a real screenshot, a one-line pitch, tags and a Play button that opens the game on its own site:
 
-Firelight · Keystrokle · Order Up · Afterimage · Hearts · Pastra · Poker Simulator · Handicap Duel · Hex Balance · Knight Checkers · Remorse Chess · Cooldown Chess, plus Floorwise under Tools.
+Firelight · Keystrokle · Chaos Pendulum · Order Up · Afterimage · Hearts · Pastra · Poker Simulator · Handicap Duel · Hex Balance · Knight Checkers · Remorse Chess · Cooldown Chess, plus Floorwise under Tools.
 
 Each game is its own repo and its own deployment. The hub only links to them, so a game can change without touching the hub.
 
-Features: a rotating featured banner, filters (daily, multiplayer, card, memory, horror, strategy), search, a "Surprise me" random pick, a "Jump back in" row of recently played games (stored only in your browser), and an install button.
+Features: a rotating featured banner, filters (daily, multiplayer, card, memory, horror, strategy, physics), search, a "Surprise me" random pick, a "Jump back in" row of recently played games (stored only in your browser), and an install button.
 
 ## Adding a game
 

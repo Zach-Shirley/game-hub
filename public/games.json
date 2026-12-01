@@ -32,6 +32,21 @@
       "status": "live"
     },
     {
+      "id": "chaos-pendulum",
+      "name": "Chaos Pendulum",
+      "section": "games",
+      "url": "https://chaos-pendulum.vercel.app",
+      "repo": "https://github.com/Zach-Shirley/chaos-pendulum",
+      "pitch": "Start 50 pendulums a millionth apart and watch them explode into chaos, then play Call It: predict where it lands.",
+      "tags": [
+        "physics",
+        "daily",
+        "puzzle"
+      ],
+      "accent": "#e8336b",
+      "status": "live"
+    },
+    {
       "id": "order-up",
       "name": "Order Up",
       "section": "games",

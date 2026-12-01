@@ -1,6 +1,6 @@
 // Foundry Arcade: everything on the page is driven by games.json.
 const $ = (s, r = document) => r.querySelector(s);
-const FILTER_TAGS = ['all', 'daily', 'multiplayer', 'card', 'memory', 'horror', 'strategy'];
+const FILTER_TAGS = ['all', 'daily', 'multiplayer', 'card', 'memory', 'horror', 'strategy', 'physics'];
 const HOT = new Set(['daily', 'multiplayer', 'horror']);
 
 const store = {
