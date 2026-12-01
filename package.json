@@ -1,0 +1,16 @@
+{
+  "name": "game-hub",
+  "version": "1.0.0",
+  "description": "Foundry Arcade: hub for all of Zach Shirley's browser games",
+  "scripts": {
+    "serve": "node scripts/serve.mjs 5340",
+    "shoot": "node scripts/shoot.mjs",
+    "check": "node scripts/check.mjs",
+    "icons": "node scripts/icons.mjs"
+  },
+  "type": "module",
+  "devDependencies": {
+    "playwright": "1.59"
+  },
+  "private": true
+}
