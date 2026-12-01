@@ -49,8 +49,8 @@ Open http://localhost:5340.
 
 - `node scripts/shoot.mjs` loads every game URL in headless Chromium, records the HTTP status and console errors, and saves a screenshot. On 2026-12-01 all 13 returned 200, rendered their title screens and logged no errors.
 - `node scripts/check.mjs <url>` loads the hub at desktop (1440 px) and phone (390 px) width, counts the cards, checks for sideways scrolling and console errors, and saves screenshots.
-- Manually checked on the live site: every card's Play button points at its game, the install prompt appears and installs in Chrome, and the service worker serves the hub offline.
-- Not tested: Safari and iPhone install, Firefox, real phones and tablets, screen readers.
+- `node scripts/verify-live.mjs` runs against the live site: clicks every card's Play button and confirms the right game opens with its title and no page errors (13/13 on 2026-12-01), asks Chrome for installability errors (none), and reloads with the network off to confirm the service worker serves the hub (13 cards offline).
+- Not tested: clicking Install by hand and pinning to the taskbar (Chrome's installability check passes, but the prompt itself can't be automated), Safari and iPhone install, Firefox, real phones and tablets, screen readers.
 
 ## Known limitations
 
