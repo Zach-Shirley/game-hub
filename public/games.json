@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "games": [
     {
       "id": "firelight",
@@ -15,7 +15,13 @@
       "accent": "#ff5a1f",
       "status": "live",
       "featured": true,
-      "installable": true
+      "installable": true,
+      "play": "/play/firelight/",
+      "source": {
+        "kind": "static",
+        "ref": "6adeccf0e4ab175b73a53f6c85c44971a3276de8"
+      },
+      "pwa": "own"
     },
     {
       "id": "keystrokle",
@@ -29,22 +35,13 @@
         "word"
       ],
       "accent": "#38d39f",
-      "status": "live"
-    },
-    {
-      "id": "chaos-pendulum",
-      "name": "Chaos Pendulum",
-      "section": "games",
-      "url": "https://chaos-pendulum.vercel.app",
-      "repo": "https://github.com/Zach-Shirley/chaos-pendulum",
-      "pitch": "Start 50 pendulums a millionth apart and watch them explode into chaos, then play Call It: predict where it lands.",
-      "tags": [
-        "physics",
-        "daily",
-        "puzzle"
-      ],
-      "accent": "#e8336b",
-      "status": "live"
+      "status": "live",
+      "play": "/play/keystrokle/",
+      "source": {
+        "kind": "vite",
+        "ref": "2ef54a20b235f9319af18a4a4e053f9a94285832"
+      },
+      "pwa": "arcade"
     },
     {
       "id": "order-up",
@@ -58,7 +55,13 @@
         "arcade"
       ],
       "accent": "#ffb627",
-      "status": "live"
+      "status": "live",
+      "play": "/play/order-up/",
+      "source": {
+        "kind": "vite",
+        "ref": "e9c4c1f869deeee0f08fa1a882c250f52b50e5b3"
+      },
+      "pwa": "arcade"
     },
     {
       "id": "afterimage",
@@ -72,7 +75,13 @@
         "puzzle"
       ],
       "accent": "#8b7bff",
-      "status": "live"
+      "status": "live",
+      "play": "/play/afterimage/",
+      "source": {
+        "kind": "vite",
+        "ref": "e4da837a3ab376997a0f5d2fb100faa75de0ed94"
+      },
+      "pwa": "arcade"
     },
     {
       "id": "hearts",
@@ -88,7 +97,12 @@
       ],
       "accent": "#ff3b5c",
       "status": "live",
-      "server": "https://hearts-server-jzus.onrender.com"
+      "server": "https://hearts-server-jzus.onrender.com",
+      "play": "/play/hearts/",
+      "source": {
+        "kind": "vite",
+        "ref": "98a4902b068fc1c5a029e491fbefa3b1367a40a3"
+      }
     },
     {
       "id": "pastra",
@@ -102,7 +116,12 @@
         "bots"
       ],
       "accent": "#3fa9ff",
-      "status": "live"
+      "status": "live",
+      "play": "/play/pastra/",
+      "source": {
+        "kind": "vite",
+        "ref": "8efb434b45b49f3e90f665cdd12845ce2c57a5f2"
+      }
     },
     {
       "id": "poker",
@@ -117,7 +136,12 @@
         "bots"
       ],
       "accent": "#2ecc71",
-      "status": "live"
+      "status": "live",
+      "play": "/play/poker/",
+      "source": {
+        "kind": "vite",
+        "ref": "1608e67ff5c7c2e0cfc5d909b7ce4eca39dfdcee"
+      }
     },
     {
       "id": "handicap-duel",
@@ -131,7 +155,12 @@
         "party"
       ],
       "accent": "#ff7ad9",
-      "status": "live"
+      "status": "live",
+      "play": "/play/handicap-duel/",
+      "source": {
+        "kind": "vite",
+        "ref": "25b430bff74d0f5437688e050a7dc251e12fc091"
+      }
     },
     {
       "id": "hex-balance",
@@ -146,7 +175,12 @@
         "bots"
       ],
       "accent": "#e8473c",
-      "status": "live"
+      "status": "live",
+      "play": "/play/hex-balance/",
+      "source": {
+        "kind": "vite",
+        "ref": "6c86933799911a87354484255b83a440ece0c1a1"
+      }
     },
     {
       "id": "knight-checkers",
@@ -161,7 +195,12 @@
         "bots"
       ],
       "accent": "#d83a3a",
-      "status": "live"
+      "status": "live",
+      "play": "/play/knight-checkers/",
+      "source": {
+        "kind": "vite",
+        "ref": "dbd28e34326d2e39a2d58e04b3b81f659cf24da3"
+      }
     },
     {
       "id": "remorse-chess",
@@ -176,7 +215,12 @@
         "bots"
       ],
       "accent": "#b04aff",
-      "status": "live"
+      "status": "live",
+      "play": "/play/remorse-chess/",
+      "source": {
+        "kind": "vite",
+        "ref": "c823b94ff6063c9628845d812bfb75d014ab83fd"
+      }
     },
     {
       "id": "cooldown-chess",
@@ -191,7 +235,12 @@
         "bots"
       ],
       "accent": "#00d5ff",
-      "status": "live"
+      "status": "live",
+      "play": "/play/cooldown-chess/",
+      "source": {
+        "kind": "vite",
+        "ref": "6e19ea4399aa03f95db7d01aaa075b6725af9605"
+      }
     },
     {
       "id": "floorwise",
@@ -205,7 +254,12 @@
         "3d"
       ],
       "accent": "#c9a26b",
-      "status": "live"
+      "status": "live",
+      "play": "/play/floorwise/",
+      "source": {
+        "kind": "vite",
+        "ref": "fc23cce1856572653b05feafd50d1c307fdcfd5e"
+      }
     }
   ]
 }

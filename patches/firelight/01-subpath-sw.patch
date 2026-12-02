@@ -1,0 +1,22 @@
+diff --git a/sw.js b/sw.js
+index 0f4e88e..af8ed54 100644
+--- a/sw.js
++++ b/sw.js
+@@ -26,7 +26,7 @@ self.addEventListener('install', (e) => {
+ 
+ self.addEventListener('activate', (e) => {
+   e.waitUntil((async () => {
+-    for (const k of await caches.keys()) if (k !== CACHE) await caches.delete(k);
++    for (const k of await caches.keys()) if (k.startsWith('firelight-') && k !== CACHE) await caches.delete(k);
+     await self.clients.claim();
+   })());
+ });
+@@ -46,7 +46,7 @@ self.addEventListener('fetch', (e) => {
+   }
+   if (url.origin !== self.location.origin) return;
+   // the big soundtrack file streams with range requests; leave it to the network
+-  if (url.pathname.startsWith('/music/') || req.headers.has('range')) return;
++  if (url.pathname.includes('/music/') || req.headers.has('range')) return;
+   e.respondWith((async () => {
+     const c = await caches.open(CACHE);
+     const net = fetch(req).then((res) => {

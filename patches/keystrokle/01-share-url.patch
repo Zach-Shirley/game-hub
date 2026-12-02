@@ -1,0 +1,13 @@
+diff --git a/src/main.ts b/src/main.ts
+index d63dcc8..e6d287e 100644
+--- a/src/main.ts
++++ b/src/main.ts
+@@ -454,7 +454,7 @@ async function doShare(): Promise<void> {
+     rows: g.rows,
+     won: g.status === "won",
+     maxGuesses: MAX_GUESSES,
+-    url: location.origin,
++    url: location.origin + import.meta.env.BASE_URL.replace(/\/$/, ""), // arcade serves it under /play/keystrokle/
+   });
+   try {
+     await navigator.clipboard.writeText(text);

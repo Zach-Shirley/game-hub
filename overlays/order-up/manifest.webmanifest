@@ -1,0 +1,32 @@
+{
+  "id": "/play/order-up/",
+  "name": "Order Up",
+  "short_name": "Order Up",
+  "description": "Memorize the orders, build the sandwiches, and brace for the reactions when you get one wrong.",
+  "start_url": "/play/order-up/?app",
+  "scope": "/play/order-up/",
+  "display": "standalone",
+  "background_color": "#2b0f1c",
+  "theme_color": "#2b0f1c",
+  "categories": [
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "app-icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "app-icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "app-icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

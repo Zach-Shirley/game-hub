@@ -1,8 +1,22 @@
 {
   "framework": null,
   "installCommand": "echo no install needed",
-  "buildCommand": "echo static site, no build",
-  "outputDirectory": "public",
+  "buildCommand": "node scripts/build.mjs",
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "source": "/play/knight-checkers/:path*",
+      "destination": "/play/knight-checkers/index.html"
+    },
+    {
+      "source": "/play/remorse-chess/:path*",
+      "destination": "/play/remorse-chess/index.html"
+    },
+    {
+      "source": "/play/cooldown-chess/:path*",
+      "destination": "/play/cooldown-chess/index.html"
+    }
+  ],
   "headers": [
     {
       "source": "/sw.js",
@@ -18,6 +32,15 @@
       ]
     },
     {
+      "source": "/play/:game/sw.js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ]
+    },
+    {
       "source": "/games.json",
       "headers": [
         {
@@ -27,7 +50,16 @@
       ]
     },
     {
-      "source": "/thumbs/(.*)",
+      "source": "/play/:game/assets/:file*",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/thumbs/:file*",
       "headers": [
         {
           "key": "Cache-Control",

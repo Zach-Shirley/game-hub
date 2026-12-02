@@ -1,0 +1,32 @@
+{
+  "id": "/play/keystrokle/",
+  "name": "Keystrokle",
+  "short_name": "Keystrokle",
+  "description": "A daily guessing game where every wrong key tells you how far away it was on the keyboard.",
+  "start_url": "/play/keystrokle/?app",
+  "scope": "/play/keystrokle/",
+  "display": "standalone",
+  "background_color": "#111214",
+  "theme_color": "#111214",
+  "categories": [
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "app-icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "app-icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "app-icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

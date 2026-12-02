@@ -1,0 +1,47 @@
+diff --git a/public/manifest.webmanifest b/public/manifest.webmanifest
+index 60f3f6d..97080ab 100644
+--- a/public/manifest.webmanifest
++++ b/public/manifest.webmanifest
+@@ -2,13 +2,13 @@
+   "name": "Cooldown Chess",
+   "short_name": "Cooldown",
+   "description": "Real-time chess with no turns. Every piece has its own cooldown; capture the king to win.",
+-  "start_url": "/",
++  "start_url": "./",
+   "display": "standalone",
+   "orientation": "portrait",
+   "background_color": "#05080c",
+   "theme_color": "#05080c",
+   "icons": [
+-    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+-    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
++    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
++    { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+   ]
+ }
+diff --git a/src/App.tsx b/src/App.tsx
+index aec830a..fb6de0f 100644
+--- a/src/App.tsx
++++ b/src/App.tsx
+@@ -10,7 +10,11 @@ import type { ColorChoice } from "./multiplayer/protocol";
+ type AppRoute = "/" | "/local" | "/bot" | "/multiplayer";
+ 
+ function getRoute(): AppRoute {
+-  const path = window.location.pathname.replace(/\/$/, "") || "/";
++  // Served under a sub-path on the arcade (e.g. /play/<game>/): strip it before matching routes.
++  const base = import.meta.env.BASE_URL.replace(/\/$/, "");
++  let pathname = window.location.pathname;
++  if (base && pathname.startsWith(base)) pathname = pathname.slice(base.length);
++  const path = pathname.replace(/\/$/, "") || "/";
+ 
+   if (path === "/local" || path === "/bot" || path === "/multiplayer") {
+     return path;
+@@ -35,7 +39,7 @@ export function App() {
+ 
+   function navigate(nextRoute: AppRoute) {
+     if (nextRoute !== route) {
+-      window.history.pushState({}, "", nextRoute);
++      window.history.pushState({}, "", import.meta.env.BASE_URL.replace(/\/$/, "") + nextRoute);
+       setRoute(nextRoute);
+       window.scrollTo({ top: 0, behavior: "instant" });
+     }

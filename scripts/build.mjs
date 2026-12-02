@@ -1,0 +1,170 @@
+// Builds the whole arcade into dist/:
+//   dist/              the hub (copied from public/)
+//   dist/play/<id>/    each game, built from its own GitHub repo at the commit pinned in games.json
+//
+// Per game: fetch the pinned commit into a cache, apply patches/<id>/*.patch, install, build with
+// base /play/<id>/, copy overlays/<id>/ on top (PWA manifest, service worker, icons), and inject the
+// shared arcade script into its index.html.
+//
+// Usage: node scripts/build.mjs [id ...]     (no ids = everything)
+// Env:   ARCADE_CONCURRENCY (default 3)
+import { execFileSync, spawn } from 'node:child_process';
+import crypto from 'node:crypto';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const DIST = path.join(ROOT, 'dist');
+// Kept under node_modules so Vercel's build cache can restore it between deploys.
+const CACHE = path.join(ROOT, 'node_modules', '.cache', 'arcade-src');
+const registry = JSON.parse(fs.readFileSync(path.join(ROOT, 'public', 'games.json'), 'utf8'));
+const only = process.argv.slice(2);
+const games = registry.games.filter(g => g.source && (!only.length || only.includes(g.id)));
+const isWin = process.platform === 'win32';
+
+const log = (id, msg) => console.log(`[${id}] ${msg}`);
+
+function git(cwd, ...args) {
+  return execFileSync('git', args, { cwd, stdio: ['ignore', 'pipe', 'pipe'] }).toString().trim();
+}
+
+function run(id, cwd, cmd, args, env = {}) {
+  return new Promise((resolve, reject) => {
+    const p = spawn(cmd, args, { cwd, env: { ...process.env, ...env }, shell: isWin, stdio: ['ignore', 'pipe', 'pipe'] });
+    let out = '';
+    p.stdout.on('data', d => { out += d; });
+    p.stderr.on('data', d => { out += d; });
+    p.on('close', code => code === 0 ? resolve(out) : reject(new Error(`[${id}] ${cmd} ${args.join(' ')} failed (${code}):\n${out.slice(-3000)}`)));
+  });
+}
+
+function copyDir(src, dst, skip = new Set()) {
+  fs.mkdirSync(dst, { recursive: true });
+  for (const e of fs.readdirSync(src, { withFileTypes: true })) {
+    if (skip.has(e.name)) continue;
+    const s = path.join(src, e.name), d = path.join(dst, e.name);
+    if (e.isDirectory()) copyDir(s, d, skip); else fs.copyFileSync(s, d);
+  }
+}
+
+async function checkout(g) {
+  const dir = path.join(CACHE, g.id);
+  const repo = g.repo.endsWith('.git') ? g.repo : `${g.repo}.git`;
+  const ref = g.source.ref;
+  if (!fs.existsSync(path.join(dir, '.git'))) {
+    fs.mkdirSync(dir, { recursive: true });
+    git(dir, 'init', '-q');
+    git(dir, 'remote', 'add', 'origin', repo);
+  }
+  // Same bytes on Windows and Linux, so patches apply everywhere.
+  git(dir, 'config', 'core.autocrlf', 'false');
+  let head = '';
+  try { head = git(dir, 'rev-parse', 'HEAD'); } catch { /* empty repo */ }
+  if (!head.startsWith(ref)) {
+    log(g.id, `fetching ${ref.slice(0, 7)}`);
+    git(dir, 'fetch', '-q', '--depth', '1', 'origin', ref);
+    git(dir, 'checkout', '-q', '--force', 'FETCH_HEAD');
+    git(dir, 'clean', '-qfdx', '-e', 'node_modules');
+  } else {
+    git(dir, 'checkout', '-q', '--force', 'HEAD');
+    git(dir, 'clean', '-qfdx', '-e', 'node_modules');
+  }
+  const patchDir = path.join(ROOT, 'patches', g.id);
+  if (fs.existsSync(patchDir)) {
+    for (const p of fs.readdirSync(patchDir).filter(f => f.endsWith('.patch')).sort()) {
+      log(g.id, `patch ${p}`);
+      execFileSync('git', ['apply', '--whitespace=nowarn', path.join(patchDir, p)], { cwd: dir, stdio: 'inherit' });
+    }
+  }
+  return dir;
+}
+
+async function build(g) {
+  const t0 = Date.now();
+  const src = await checkout(g);
+  const out = path.join(DIST, 'play', g.id);
+  fs.rmSync(out, { recursive: true, force: true });
+  const base = `/play/${g.id}/`;
+  if (g.source.kind === 'vite') {
+    const lockStamp = path.join(src, 'node_modules', '.arcade-lock');
+    const lock = fs.readFileSync(path.join(src, 'package-lock.json'), 'utf8');
+    const stamp = String(lock.length) + ':' + lock.slice(-200);
+    if (!fs.existsSync(lockStamp) || fs.readFileSync(lockStamp, 'utf8') !== stamp) {
+      log(g.id, 'npm ci');
+      await run(g.id, src, 'npm', ['ci', '--no-audit', '--no-fund', '--loglevel=error'], { PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: '1' });
+      fs.writeFileSync(lockStamp, stamp);
+    }
+    log(g.id, `vite build --base=${base}`);
+    // Relative outDir: Windows shell spawning splits absolute paths that contain spaces.
+    await run(g.id, src, 'npx', ['vite', 'build', `--base=${base}`, '--outDir', '.arcade-out', '--emptyOutDir'], { ...(g.source.env || {}) });
+    copyDir(path.join(src, '.arcade-out'), out);
+  } else if (g.source.kind === 'static') {
+    copyDir(src, out, new Set(['.git', 'node_modules', 'tests', 'tools', 'docs', '.github', 'package.json', 'package-lock.json', 'README.md', '.gitignore', '.vercel', 'vercel.json']));
+  } else {
+    throw new Error(`[${g.id}] unknown source.kind ${g.source.kind}`);
+  }
+  const overlay = path.join(ROOT, 'overlays', g.id);
+  if (fs.existsSync(overlay)) copyDir(overlay, out);
+  injectArcade(g, out);
+  if (g.pwa === 'arcade') writeGameWorker(g, out);
+  log(g.id, `done in ${((Date.now() - t0) / 1000).toFixed(0)}s`);
+}
+
+function listFiles(dir, prefix = '') {
+  return fs.readdirSync(dir, { withFileTypes: true }).flatMap(e =>
+    e.isDirectory() ? listFiles(path.join(dir, e.name), `${prefix}${e.name}/`) : [`${prefix}${e.name}`]);
+}
+
+// Installable games without their own worker get templates/game-sw.js with every built file precached.
+function writeGameWorker(g, out) {
+  const files = listFiles(out).filter(f => f !== 'sw.js');
+  const hash = crypto.createHash('sha1');
+  for (const f of files.sort()) hash.update(f).update(fs.readFileSync(path.join(out, f)));
+  const sw = fs.readFileSync(path.join(ROOT, 'templates', 'game-sw.js'), 'utf8')
+    .replaceAll('__ID__', g.id)
+    .replace('__HASH__', hash.digest('hex').slice(0, 10))
+    .replace('__FILES__', JSON.stringify(['', ...files]));
+  fs.writeFileSync(path.join(out, 'sw.js'), sw);
+}
+
+// Every game page gets /arcade/game.js (back-to-arcade pill in the installed hub app),
+// plus a manifest link and service worker registration when overlays/<id>/ provides them.
+function injectArcade(g, out) {
+  const file = path.join(out, 'index.html');
+  let html = fs.readFileSync(file, 'utf8');
+  if (html.includes('data-arcade')) return;
+  let tags = `<script src="/arcade/game.js" data-arcade="${g.id}" defer></script>`;
+  if (g.pwa === 'arcade' && fs.existsSync(path.join(out, 'manifest.webmanifest'))) {
+    html = html.replace(/<link[^>]+rel=["']manifest["'][^>]*>\s*/gi, '');
+    tags += `<link rel="manifest" href="/play/${g.id}/manifest.webmanifest">`;
+    tags += `<link rel="apple-touch-icon" href="/play/${g.id}/app-icons/apple-touch-icon.png">`;
+    tags += `<script data-arcade-sw>if('serviceWorker' in navigator)navigator.serviceWorker.register('/play/${g.id}/sw.js',{scope:'/play/${g.id}/'});</script>`;
+  }
+  html = html.replace(/<\/head>/i, `${tags}</head>`);
+  fs.writeFileSync(file, html);
+}
+
+async function main() {
+  const t0 = Date.now();
+  if (!only.length) {
+    fs.rmSync(DIST, { recursive: true, force: true });
+    copyDir(path.join(ROOT, 'public'), DIST);
+  } else {
+    copyDir(path.join(ROOT, 'public'), DIST);
+  }
+  fs.mkdirSync(CACHE, { recursive: true });
+  const queue = [...games];
+  const n = Math.max(1, +process.env.ARCADE_CONCURRENCY || 3);
+  const failures = [];
+  await Promise.all(Array.from({ length: n }, async () => {
+    while (queue.length) {
+      const g = queue.shift();
+      try { await build(g); } catch (e) { failures.push(g.id); console.error(e.message); }
+    }
+  }));
+  console.log(`\nBuilt ${games.length - failures.length}/${games.length} games in ${((Date.now() - t0) / 1000).toFixed(0)}s`);
+  if (failures.length) { console.error('FAILED:', failures.join(', ')); process.exit(1); }
+}
+
+main();

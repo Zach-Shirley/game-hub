@@ -1,6 +1,9 @@
 // Foundry Arcade: everything on the page is driven by games.json.
 const $ = (s, r = document) => r.querySelector(s);
 const FILTER_TAGS = ['all', 'daily', 'multiplayer', 'card', 'memory', 'horror', 'strategy', 'physics'];
+
+// Launched as the installed hub app: remember it for this window so game pages can show a way back.
+try { if (new URLSearchParams(location.search).get('source') === 'pwa') sessionStorage.setItem('arcade:hub-app', '1'); } catch { /* storage blocked */ }
 const HOT = new Set(['daily', 'multiplayer', 'horror']);
 
 const store = {
@@ -22,6 +25,8 @@ async function load() {
 }
 
 function thumb(g) { return g.thumb || `/thumbs/${g.id}.webp`; }
+// Games are served from this site under /play/<id>/; `url` is only the fallback for a game with no build.
+function href(g) { return g.play || g.url; }
 
 function remember(g) {
   const recent = store.get('recent', []).filter(id => id !== g.id);
@@ -34,6 +39,7 @@ function renderChips() {
   const el = $('#chips');
   el.innerHTML = '';
   for (const t of FILTER_TAGS) {
+    if (t !== 'all' && !games.some(g => g.tags.includes(t))) continue;
     const b = document.createElement('button');
     b.className = 'chip';
     b.type = 'button';
@@ -50,7 +56,7 @@ function card(g) {
   node.dataset.id = g.id;
   if (g.status === 'broken') node.classList.add('broken');
   const links = node.querySelectorAll('.thumb, .play');
-  links.forEach(a => { a.href = g.url; a.addEventListener('click', () => remember(g)); });
+  links.forEach(a => { a.href = href(g); a.addEventListener('click', () => remember(g)); });
   node.querySelector('.thumb').setAttribute('aria-label', `Play ${g.name}`);
   node.querySelector('img').src = thumb(g);
   node.querySelector('h3').textContent = g.name;
@@ -102,7 +108,7 @@ function renderRecent() {
   el.innerHTML = '';
   for (const g of list) {
     const a = document.createElement('a');
-    a.href = g.url; a.target = '_blank'; a.rel = 'noopener';
+    a.href = href(g);
     a.innerHTML = `<img alt="" src="${thumb(g)}"><span></span>`;
     a.querySelector('span').textContent = g.name;
     a.addEventListener('click', () => remember(g));
@@ -128,16 +134,16 @@ function renderHero() {
       <h1></h1>
       <p></p>
       <div class="cta">
-        <a class="big-play" target="_blank" rel="noopener">▶ Play now</a>
+        <a class="big-play">▶ Play now</a>
         <span class="badge">${games.filter(x => x.section !== 'tools').length} free games · no sign-up</span>
       </div>
       <div class="dots" role="tablist" aria-label="Featured games"></div>
     </div>
-    <a class="shot" target="_blank" rel="noopener" tabindex="-1"><img alt=""></a>`;
+    <a class="shot" tabindex="-1"><img alt=""></a>`;
   el.querySelector('h1').textContent = g.name;
   el.querySelector('p').textContent = g.pitch;
   el.querySelector('.shot img').src = thumb(g);
-  el.querySelectorAll('.big-play, .shot').forEach(a => { a.href = g.url; a.addEventListener('click', () => remember(g)); });
+  el.querySelectorAll('.big-play, .shot').forEach(a => { a.href = href(g); a.addEventListener('click', () => remember(g)); });
   const dots = el.querySelector('.dots');
   list.forEach((x, i) => {
     const d = document.createElement('button');
@@ -164,7 +170,7 @@ $('#randomBtn').addEventListener('click', () => {
   const g = pool[Math.floor(Math.random() * pool.length)];
   toast(`🎲 ${g.name}!`);
   remember(g);
-  setTimeout(() => window.open(g.url, '_blank', 'noopener'), 500);
+  setTimeout(() => { location.href = href(g); }, 500);
 });
 
 // PWA install
