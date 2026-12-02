@@ -25,8 +25,11 @@ const isWin = process.platform === 'win32';
 
 const log = (id, msg) => console.log(`[${id}] ${msg}`);
 
+// Runs git on one game's checkout only. GIT_DIR and GIT_WORK_TREE are pinned to that folder, so git
+// can never walk up into an enclosing repository (such as this hub's own) if the cache is damaged.
 function git(cwd, ...args) {
-  return execFileSync('git', args, { cwd, stdio: ['ignore', 'pipe', 'pipe'] }).toString().trim();
+  const env = { ...process.env, GIT_DIR: path.join(cwd, '.git'), GIT_WORK_TREE: cwd, GIT_CEILING_DIRECTORIES: path.dirname(cwd) };
+  return execFileSync('git', args, { cwd, env, stdio: ['ignore', 'pipe', 'pipe'] }).toString().trim();
 }
 
 function run(id, cwd, cmd, args, env = {}) {
@@ -48,33 +51,44 @@ function copyDir(src, dst, skip = new Set()) {
   }
 }
 
-async function checkout(g) {
-  const dir = path.join(CACHE, g.id);
+// Puts the pinned commit of a game's repo in dir. Fetches by URL, so no remote config is needed.
+function syncSource(g, dir) {
   const repo = g.repo.endsWith('.git') ? g.repo : `${g.repo}.git`;
   const ref = g.source.ref;
-  if (!fs.existsSync(path.join(dir, '.git'))) {
+  if (!fs.existsSync(path.join(dir, '.git', 'HEAD'))) {
+    fs.rmSync(path.join(dir, '.git'), { recursive: true, force: true });
     fs.mkdirSync(dir, { recursive: true });
     git(dir, 'init', '-q');
-    git(dir, 'remote', 'add', 'origin', repo);
   }
   // Same bytes on Windows and Linux, so patches apply everywhere.
   git(dir, 'config', 'core.autocrlf', 'false');
   let head = '';
-  try { head = git(dir, 'rev-parse', 'HEAD'); } catch { /* empty repo */ }
+  try { head = git(dir, 'rev-parse', 'HEAD'); } catch { /* nothing checked out yet */ }
   if (!head.startsWith(ref)) {
     log(g.id, `fetching ${ref.slice(0, 7)}`);
-    git(dir, 'fetch', '-q', '--depth', '1', 'origin', ref);
+    git(dir, 'fetch', '-q', '--depth', '1', repo, ref);
     git(dir, 'checkout', '-q', '--force', 'FETCH_HEAD');
-    git(dir, 'clean', '-qfdx', '-e', 'node_modules');
   } else {
     git(dir, 'checkout', '-q', '--force', 'HEAD');
-    git(dir, 'clean', '-qfdx', '-e', 'node_modules');
+  }
+  git(dir, 'clean', '-qfdx', '-e', 'node_modules');
+}
+
+async function checkout(g) {
+  const dir = path.join(CACHE, g.id);
+  try {
+    syncSource(g, dir);
+  } catch (e) {
+    // A cache restored by the build host can be missing parts of .git: start that game over.
+    log(g.id, `cache unusable (${e.message.split('\n')[0].trim()}), re-fetching`);
+    fs.rmSync(dir, { recursive: true, force: true });
+    syncSource(g, dir);
   }
   const patchDir = path.join(ROOT, 'patches', g.id);
   if (fs.existsSync(patchDir)) {
     for (const p of fs.readdirSync(patchDir).filter(f => f.endsWith('.patch')).sort()) {
       log(g.id, `patch ${p}`);
-      execFileSync('git', ['apply', '--whitespace=nowarn', path.join(patchDir, p)], { cwd: dir, stdio: 'inherit' });
+      git(dir, 'apply', '--whitespace=nowarn', path.join(patchDir, p));
     }
   }
   return dir;
