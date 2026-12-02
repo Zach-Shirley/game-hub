@@ -36,6 +36,7 @@ Sizes are estimates from each repo's current production build; inlining base64 m
 | --- | --- | --- | --- |
 | **Firelight** (proof #1) | Yes, plus PWA install | Everything except future online leaderboards. `sound.js` fetches `sounds/manifest.json` and each sound file; that loader switches to an embedded table. | **~2.7 MB** with all sound effects (1.6 MB of sounds today). The 8.3 MB easter-egg track (`music/rip-and-tear.mp3`) would push it to ~14 MB, so the offline copy leaves it out or offers it as a separate "full" download. |
 | **Keystrokle** (proof #2, simplest) | Yes | Daily puzzle and practice; no `fetch()` calls in the source, so the answer list is in the bundle. | **~50 KB** |
+| Chaos Pendulum | Yes (good next candidate) | Sandbox, butterfly mode and Call It; static build with no `fetch()` calls. Check how the daily puzzle picks its date offline. | ~80 KB (64 KB build) |
 | Order Up | Yes | Everything; music and sound are generated in code | ~100 KB |
 | Afterimage | Yes | Everything; music and sound are generated in code | ~100 KB |
 | Pastra | Yes | Bots | ~120 KB |
