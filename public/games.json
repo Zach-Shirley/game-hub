@@ -41,7 +41,8 @@
         "kind": "vite",
         "ref": "2ef54a20b235f9319af18a4a4e053f9a94285832"
       },
-      "pwa": "arcade"
+      "pwa": "arcade",
+      "installable": true
     },
     {
       "id": "order-up",
@@ -61,7 +62,8 @@
         "kind": "vite",
         "ref": "e9c4c1f869deeee0f08fa1a882c250f52b50e5b3"
       },
-      "pwa": "arcade"
+      "pwa": "arcade",
+      "installable": true
     },
     {
       "id": "afterimage",
@@ -81,7 +83,8 @@
         "kind": "vite",
         "ref": "e4da837a3ab376997a0f5d2fb100faa75de0ed94"
       },
-      "pwa": "arcade"
+      "pwa": "arcade",
+      "installable": true
     },
     {
       "id": "hearts",

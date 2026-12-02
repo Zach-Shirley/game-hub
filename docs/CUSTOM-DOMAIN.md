@@ -37,6 +37,12 @@ After it's green, the hub needs two small updates (a chat can do them):
 - `og:image` and the README link use the new domain.
 - The PWA keeps working, but anyone who installed the `vercel.app` version has a separate app; they can uninstall it and install from the new domain. The `vercel.app` address keeps working, so nothing breaks.
 
+## 5. Let the multiplayer servers accept the new address
+
+Online rooms in Hearts, Knight Checkers, Remorse Chess and Cooldown Chess connect to each game's Render server, which only accepts listed sites. In Zach's **personal** Render workspace (never Rigveda's), for each of `hearts-server`, `checkers-with-a-knight-server`, `remorse-chess-server` and `cooldown-chess-server`: open the service → **Environment** → edit `CLIENT_ORIGINS` and add `,https://example.com` (and `,https://foundry-arcade.vercel.app` if it isn't there yet) to the end of the existing comma-separated list → **Save, rebuild and deploy**. Also add the same origins to `CLIENT_ORIGINS` in each repo's `render.yaml` so a later Blueprint sync doesn't undo it.
+
+Installed game apps are tied to the address they were installed from, so players reinstall them from the new domain (saves don't carry over between addresses).
+
 ## Optional later: game subdomains
 
-Each game can get `firelight.example.com` and so on: in that game's Vercel project → Domains → add `firelight.example.com`, then add a `CNAME` record `firelight` → `cname.vercel-dns.com` at the registrar. Then update its `url` in the hub's `games.json`.
+Not needed: every game already plays at `example.com/play/<game>/`. Each game's own Vercel site keeps working separately for the portfolio.

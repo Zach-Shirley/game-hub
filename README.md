@@ -1,75 +1,97 @@
 # Foundry Arcade
 
-**Every game I've built, in one place.** A game hub that launches each of my browser games from one page, and installs as an app you can pin to the taskbar.
+**Every game I've built, playable in one place.** One site that hosts all my browser games under one address, and installs as an app you can pin to the taskbar. Several games also install as their own apps and play offline.
 
 **Live:** https://foundry-arcade.vercel.app
 
-**Status:** live, Phase 1 done (hub + installable app). Phase 2 (download any game as one offline file) and a shared high-score backend are planned; see [docs/OFFLINE-PLAN.md](docs/OFFLINE-PLAN.md) and [docs/API.md](docs/API.md). "Foundry Arcade" is a working name.
+**Status:** live. All 13 games are built into this site and play at `/play/<game>/`. Firelight, Keystrokle, Order Up and Afterimage install as apps and work offline. Planned: a custom domain and a shared high-score backend ([docs/API.md](docs/API.md)). "Foundry Arcade" is a working name.
 
 ![The hub: a featured-game banner, tag filters and a grid of game cards](docs/hub.jpg)
 
 ## What's on it
 
-14 entries, each with a real screenshot, a one-line pitch, tags and a Play button that opens the game on its own site:
+Firelight · Keystrokle · Order Up · Afterimage · Hearts · Pastra · Poker Simulator · Handicap Duel · Hex Balance · Knight Checkers · Remorse Chess · Cooldown Chess, plus Floorwise under Tools.
 
-Firelight · Keystrokle · Chaos Pendulum · Order Up · Afterimage · Hearts · Pastra · Poker Simulator · Handicap Duel · Hex Balance · Knight Checkers · Remorse Chess · Cooldown Chess, plus Floorwise under Tools.
+Each card has a real screenshot, a one-line pitch, tags and a Play button that opens the game on this site. Features: a rotating featured banner, tag filters, search, "Surprise me", a "Jump back in" row (stored only in your browser), and an install button. Inside the installed arcade app, games show a small "◂ Arcade" pill to get back.
 
-Each game is its own repo and its own deployment. The hub only links to them, so a game can change without touching the hub.
+## How games get onto the site
 
-Features: a rotating featured banner, filters (daily, multiplayer, card, memory, horror, strategy, physics), search, a "Surprise me" random pick, a "Jump back in" row of recently played games (stored only in your browser), and an install button.
+Each game keeps its own GitHub repo. The arcade builds them from source on every deploy:
+
+1. [`public/games.json`](public/games.json) lists each game with its repo and a pinned commit (`source.ref`).
+2. `node scripts/build.mjs` fetches each repo at that commit (cached under `node_modules/.cache/arcade-src`, which Vercel's build cache keeps), applies any patches in `patches/<id>/`, runs `npm ci` and `vite build --base=/play/<id>/` (Firelight has no build and is copied as-is), copies `overlays/<id>/` on top, and puts the result in `dist/play/<id>/`. The hub itself is copied from `public/` to `dist/`.
+3. Vercel runs that same script on every push (`vercel.json`), so the live site is always built from the pinned sources.
+
+To ship a game update: `node scripts/pins.mjs` lists pinned vs latest commits; `node scripts/pins.mjs --update [id …]` moves the pins; commit and push.
+
+**Patches** (`patches/`) are small fixes so a game works under a sub-path, applied at build time without touching the game's repo:
+
+| Game | Patch |
+| --- | --- |
+| Knight Checkers, Remorse Chess, Cooldown Chess | Their page routes (`/local`, `/bot`, `/multiplayer`) assumed the site root; now relative to `/play/<id>/`. Manifest paths made relative. |
+| Firelight | Its service worker only deletes its own caches (it used to clear every cache on the site) and recognises the music path under a sub-path. |
+| Keystrokle | Share text links to `/play/keystrokle/`, not the bare domain. |
+
+They're harmless at a site root too, so they can be moved into the game repos whenever those projects want.
+
+**Overlays** (`overlays/<id>/`) add files to a built game: the app manifest and icons for installable games, made by `node scripts/game-apps.mjs` from each game's own favicon.
 
 ## Adding a game
 
-Everything comes from one file, [`public/games.json`](public/games.json). Add one line:
+1. Add an entry to `public/games.json`:
 
 ```json
-{ "id": "new-game", "name": "New Game", "section": "games", "url": "https://new-game.vercel.app", "repo": "https://github.com/Zach-Shirley/new-game", "pitch": "One sentence that sells it.", "tags": ["memory"], "accent": "#ff5a1f", "status": "live" }
+{ "id": "new-game", "name": "New Game", "section": "games", "play": "/play/new-game/", "url": "https://new-game.vercel.app", "repo": "https://github.com/Zach-Shirley/new-game", "pitch": "One sentence that sells it.", "tags": ["memory"], "accent": "#ff5a1f", "status": "live", "source": { "kind": "vite", "ref": "<commit sha>" } }
 ```
 
-Then add a 640×400 screenshot at `public/thumbs/new-game.webp`. `node scripts/shoot.mjs new-game` takes it from the live site (it writes `shots/new-game.png`; convert with `ffmpeg -i shots/new-game.png -vf scale=640:400 public/thumbs/new-game.webp`).
+2. Add a 640×400 screenshot at `public/thumbs/new-game.webp` (`node scripts/shoot.mjs new-game` takes one from `url`; convert with `ffmpeg -i shots/new-game.png -vf scale=640:400 public/thumbs/new-game.webp`).
+3. `node scripts/build.mjs new-game`, serve, and run `node scripts/verify-live.mjs http://localhost:5340`. Fix anything that assumes the site root with a patch.
 
-Fields: `section` is `games` or `tools`; `status` is `live` or `broken` (a broken game stays on the page with a "Down right now" label); `featured: true` puts it first in the banner; `installable: true` shows a "Works offline" badge.
+Fields: `section` is `games` or `tools`; `status` is `live` or `broken` (shown with a "Down right now" label); `featured: true` puts it first in the banner; `installable: true` shows a "Works offline" badge; `pwa` is `own` (the game ships its own manifest and worker) or `arcade` (the build adds them); `source.kind` is `vite` or `static`; `source.env` passes build-time variables. `url` is the game's original site, used only for screenshots.
 
-## Install it as an app
+## Install as an app
 
-In Chrome or Edge on Windows, open the site and click **Install app** in the top bar (or the install icon in the address bar). It opens in its own window and can be pinned to the taskbar. The hub page itself works offline once installed; the games still load from their own sites, except Firelight, which is installable on its own.
+In Chrome or Edge, open the arcade and click **Install app** in the top bar. For a game app, open that game on the arcade and use the install icon in the address bar. Details, and how the games avoid clashing on one site, are in [docs/OFFLINE-PLAN.md](docs/OFFLINE-PLAN.md).
+
+## Online play
+
+Bot, solo, hot-seat and same-screen modes need no server. Online modes still connect to outside services:
+
+- Hearts, Knight Checkers, Remorse Chess and Cooldown Chess rooms use each game's own Render server (`*.onrender.com`). Those servers only accept connections from their game's original `*.vercel.app` site until the arcade's address is added to their allowed origins (`CLIENT_ORIGINS`), so online rooms don't work from the arcade yet.
+- Handicap Duel and Hex Balance online use the public PeerJS broker, which accepts any site.
 
 ## Run locally
 
-No build step. Plain HTML, CSS and JavaScript in `public/`.
-
 ```
-npm install          # only needed for the screenshot and check scripts (Playwright)
-node scripts/serve.mjs 5340
+npm install                    # Playwright, for the screenshot and check scripts
+node scripts/build.mjs         # builds every game into dist/ (first run takes a few minutes)
+node scripts/serve.mjs 5340    # serves dist/, with the same fallbacks as vercel.json
 ```
-
-Open http://localhost:5340.
 
 ## Verification
 
-- `node scripts/shoot.mjs` loads every game URL in headless Chromium, records the HTTP status and console errors, and saves a screenshot. On 2026-12-01 all 13 returned 200, rendered their title screens and logged no errors.
-- `node scripts/check.mjs <url>` loads the hub at desktop (1440 px) and phone (390 px) width, counts the cards, checks for sideways scrolling and console errors, and saves screenshots.
-- `node scripts/verify-live.mjs` runs against the live site: clicks every card's Play button and confirms the right game opens with its title and no page errors (13/13 on 2026-12-01), asks Chrome for installability errors (none), and reloads with the network off to confirm the service worker serves the hub (13 cards offline).
-- Not tested: clicking Install by hand and pinning to the taskbar (Chrome's installability check passes, but the prompt itself can't be automated), Safari and iPhone install, Firefox, real phones and tablets, screen readers.
+- `node scripts/verify-live.mjs [url]` checks a local or live build: every card points at this site's `/play/<id>/`; every game loads from its card with a title, visible text, no page errors and no failed requests; the chess games' in-game routes stay under their path and a deep link reloads; the hub and the four installable games report no installability errors, register a worker scoped to their path, and reload with the network off.
+- `node scripts/check.mjs [url]` loads the hub at desktop (1440 px) and phone (390 px) width and checks for sideways scrolling and errors.
+- Not tested: clicking Install and pinning by hand (automation can't click the browser's install prompt), Safari and iPhone, Firefox, real phones and Chromebooks, screen readers.
 
 ## Known limitations
 
-- Games open in a new tab; they aren't embedded.
+- Online rooms need the server change above.
+- Saves on the arcade are separate from saves on each game's old site (different address).
 - Thumbnails are static screenshots and need retaking when a game's look changes.
-- No accounts or online scores yet (see [docs/API.md](docs/API.md)).
 
 ## Story
 
-Over Thanksgiving 2026 my younger sister and cousin ended up playing most of my games, and sending them a dozen different links got old. This puts them all behind one link and one icon. It's also the front door for the portfolio.
+Over Thanksgiving 2026 my younger sister and cousin ended up playing most of my games, and sending them a dozen links got old. This puts every game behind one address and one icon. It's also the front door for the portfolio.
 
 ## AI assistance and my role
 
-Built with Claude Code (an AI coding agent), which wrote the code, took the screenshots and checked every link. I chose what goes on it, the look (dark, crimson, rounded) and who it's for, and I review what ships.
+Built with Claude Code (an AI coding agent), which wrote the hub, the build pipeline and the patches, took the screenshots and tested every game. I chose what goes on it, the look (dark, crimson, rounded), who it's for and how it should work, and I review what ships.
 
 ## Attribution
 
-Fonts: Unbounded and Inter from Google Fonts (SIL Open Font License). Thumbnails are screenshots of my own games.
+Fonts: Unbounded and Inter from Google Fonts (SIL Open Font License). Each game's own assets and credits are in its repo.
 
 ## License
 
-All rights reserved; source is public to read.
+All rights reserved; source is public to read. The same applies to the game code this site builds from my other repos.
