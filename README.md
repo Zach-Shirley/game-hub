@@ -57,7 +57,7 @@ In Chrome or Edge, open the arcade and click **Install app** in the top bar. For
 
 Bot, solo, hot-seat and same-screen modes need no server. Online modes still connect to outside services:
 
-- Hearts, Knight Checkers, Remorse Chess and Cooldown Chess rooms use each game's own Render server (`*.onrender.com`). Those servers only accept connections from their game's original `*.vercel.app` site until the arcade's address is added to their allowed origins (`CLIENT_ORIGINS`), so online rooms don't work from the arcade yet.
+- Hearts, Knight Checkers, Remorse Chess and Cooldown Chess rooms use each game's own Render server (`*.onrender.com`; the free tier sleeps, so the first connection can take up to a minute). Rooms work from the arcade (tested 2026-12-02) because these games connect over WebSocket first, which the servers' allowed-origin list (`CLIENT_ORIGINS`) doesn't restrict. Their fallback connection (HTTP long-polling, used when a network blocks WebSockets) would be refused, because the list doesn't include the arcade yet. Adding `https://foundry-arcade.vercel.app` to `CLIENT_ORIGINS` closes that gap.
 - Handicap Duel and Hex Balance online use the public PeerJS broker, which accepts any site.
 
 ## Run locally
@@ -76,7 +76,7 @@ node scripts/serve.mjs 5340    # serves dist/, with the same fallbacks as vercel
 
 ## Known limitations
 
-- Online rooms need the server change above.
+- On networks that block WebSockets, online rooms for the four Render games fail until the server change above is made.
 - Saves on the arcade are separate from saves on each game's old site (different address).
 - Thumbnails are static screenshots and need retaking when a game's look changes.
 
