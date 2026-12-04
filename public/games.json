@@ -60,7 +60,7 @@
       "play": "/play/order-up/",
       "source": {
         "kind": "vite",
-        "ref": "dfb28569e4ce7d75f762f87dfc8de6afbd095c41"
+        "ref": "039ae6f0dd086289cd98ecf18a1039842aa28aa0"
       },
       "pwa": "arcade",
       "installable": true
