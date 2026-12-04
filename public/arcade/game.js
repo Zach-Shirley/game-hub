@@ -1,4 +1,4 @@
-// Loaded on every game page served by the arcade. When the game was opened from inside the
+// Inlined into every game page by scripts/build.mjs (not fetched, so it works offline). When the game was opened from inside the
 // installed hub app (a standalone window with no back button), it shows a small "Arcade" pill
 // to get back. In a normal browser tab, or in a game's own installed app, it does nothing.
 (() => {
