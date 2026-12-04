@@ -77,9 +77,9 @@ for (const id of ['knight-checkers', 'remorse-chess', 'cooldown-chess', 'chess',
   const page = await ctx.newPage();
   await page.goto(`${base}/play/${id}/`, { waitUntil: 'networkidle' });
   const btn = page.getByRole('button', { name: /pass & play|same screen/i }).first();
-  await btn.click().catch(() => {});
+  await btn.click({ timeout: 5000 }).catch(() => {});
   await page.waitForTimeout(500);
-  await page.getByRole('button', { name: /start game/i }).first().click().catch(() => {}); // setup sheet
+  await page.getByRole('button', { name: /start game/i }).first().click({ timeout: 3000 }).catch(() => {}); // setup sheet (not every game has one)
   await page.waitForTimeout(800);
   const after = new URL(page.url()).pathname;
   await page.reload({ waitUntil: 'networkidle' });
@@ -99,7 +99,9 @@ for (const id of reg.games.filter(g => g.installable).map(g => g.id).concat('').
   const cdp = await ctx.newCDPSession(page);
   const inst = (await cdp.send('Page.getInstallabilityErrors')).installabilityErrors;
   const man = await cdp.send('Page.getAppManifest');
-  await page.evaluate(() => navigator.serviceWorker.ready);
+  // Some games only register their worker off localhost (honk-empire), so don't wait forever.
+  const ready = await page.evaluate(() => Promise.race([navigator.serviceWorker.ready.then(() => true), new Promise(r => setTimeout(() => r(false), 15000))]));
+  if (!ready) { bad(id || 'hub', 'no service worker registered within 15 s'); await ctx.close(); continue; }
   await page.waitForTimeout(id === 'firelight' ? 6000 : 2500); // let precaching finish
   await page.reload({ waitUntil: 'networkidle' }); // page now controlled by its worker
   await ctx.setOffline(true);

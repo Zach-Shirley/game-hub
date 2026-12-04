@@ -4,13 +4,13 @@
 
 **Live:** https://foundry-arcade.vercel.app
 
-**Status:** live. All 66 games are built into this site and play at `/play/<game>/`. 57 of them install as their own apps and work offline (every game except Hearts, Pastra, Poker Simulator, Handicap Duel, Hex Balance, the Knight/Remorse/Cooldown chess games and Floorwise). Planned: a custom domain and a shared high-score backend ([docs/API.md](docs/API.md)). "Foundry Arcade" is a working name.
+**Status:** live. All 71 games are built into this site and play at `/play/<game>/`. 62 of them install as their own apps and work offline (every game except Hearts, Pastra, Poker Simulator, Handicap Duel, Hex Balance, the Knight/Remorse/Cooldown chess games and Floorwise). Planned: a custom domain and a shared high-score backend ([docs/API.md](docs/API.md)). "Foundry Arcade" is a working name.
 
 ![The hub: a featured-game banner, tag filters and a grid of game cards](docs/hub.jpg)
 
 ## What's on it
 
-66 games, listed in `public/games.json`. Cards use plain genre names (Snake, Brick Breaker, Merge 2048, Hex Settlers, Solitaire, Space Cargo Trader…) with each game's own title as a small subtitle. Family tiles: **Poker Variants** (9 tables, including Poker Coach) and **Chess Variants** (12, from the classic to Dice Chess and Horde). Classic games (Checkers, Dominoes, Tic-Tac-Toe, Hangman, Solitaire, Cutthroat and Mirror Spades) sit beside Hearts, Spades and Pastra; filter chips pick out arcade, classic, puzzle, card, strategy and more. Floorwise (House Planner) is under Tools. Every game page has a small "← Arcade" pill back to the hub.
+71 games, listed in `public/games.json`. Cards use plain genre names (Snake, Brick Breaker, Merge 2048, Hex Settlers, Solitaire, Space Cargo Trader…) with each game's own title as a small subtitle. Family tiles: **Poker Variants** (9 tables, including Poker Coach) and **Chess Variants** (12, from the classic to Dice Chess and Horde). Classic games (Checkers, Dominoes, Tic-Tac-Toe, Hangman, Solitaire, Cutthroat and Mirror Spades) sit beside Hearts, Spades and Pastra; filter chips pick out arcade, classic, puzzle, card, strategy and more. Floorwise (House Planner) is under Tools. Every game page has a small "← Arcade" pill back to the hub.
 
 A family of variants shows as one tile that opens a picker page (`/poker/`, `/chess/`) with a card per variant. How families work, and the plan for Poker Variants, is in [docs/FAMILIES.md](docs/FAMILIES.md).
 

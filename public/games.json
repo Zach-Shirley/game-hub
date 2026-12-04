@@ -193,7 +193,7 @@
       "play": "/play/joker-holdem/",
       "source": {
         "kind": "vite",
-        "ref": "a34af73908e5cdf2201b129397be3d5bdcd6d5ad"
+        "ref": "f0bb9e39b60c5898832a2e49fd3d5377e861284c"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -220,7 +220,7 @@
       "play": "/play/communist-poker/",
       "source": {
         "kind": "vite",
-        "ref": "aedd352983572e12cfa8a6419440de60107bfb11"
+        "ref": "47fb3e24d5ac13de4603cae21b9e1f208649a82a"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -247,7 +247,7 @@
       "play": "/play/split-or-steal-poker/",
       "source": {
         "kind": "vite",
-        "ref": "a0677a89f82b407e5ab270be16cf1d030fecdef9"
+        "ref": "8684b8f5e8f404dbf2d80a3132997ac7f10fe40a"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -274,7 +274,7 @@
       "play": "/play/omaha-poker/",
       "source": {
         "kind": "vite",
-        "ref": "a3edc0038e81a40e88dcaf2d991f392fdeaedba9"
+        "ref": "5da1620052e65a421f33e9d64108f2f14fb48f42"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -301,7 +301,7 @@
       "play": "/play/crazy-pineapple-poker/",
       "source": {
         "kind": "vite",
-        "ref": "a7c12b431c82848fbfea64b969b1558528b7c388"
+        "ref": "0fb48029e5e962c338ede7671452ca4f91dad039"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -328,7 +328,7 @@
       "play": "/play/bounty-holdem/",
       "source": {
         "kind": "vite",
-        "ref": "08ffdbffcc9df4cdb9572a138e845d19e1aded6b"
+        "ref": "aa2a385efad04100d41a70eba0f1754f1f785251"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -355,7 +355,7 @@
       "play": "/play/short-deck-holdem/",
       "source": {
         "kind": "vite",
-        "ref": "7cfd367a96fd8ac840592ac0c5303f800a0ba7ac"
+        "ref": "5527a4ef08d35b88c890f058a93dd6d0a568ddef"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -481,7 +481,7 @@
       "play": "/play/spades/",
       "source": {
         "kind": "vite",
-        "ref": "2eee8af475642f82b69639a16aecb94514353c1e"
+        "ref": "b0aa58443212be8d6f8a3f8f64ce9a5a5d967303"
       },
       "pwa": "own",
       "back": {
@@ -506,7 +506,7 @@
       "play": "/play/cutthroat-spades/",
       "source": {
         "kind": "vite",
-        "ref": "ba7f044300d831bb87ae4f333381a91764623aef"
+        "ref": "df47f5c8930165c0f9fbeeea56960a882c74c378"
       },
       "pwa": "own",
       "back": {
@@ -531,7 +531,7 @@
       "play": "/play/mirror-spades/",
       "source": {
         "kind": "vite",
-        "ref": "d5eff746136727e47ec780a86e4364f7fba2a37b"
+        "ref": "587ecf2ea91abd3e4b6dd475237ca25f21dce8a7"
       },
       "pwa": "own",
       "back": {
@@ -607,7 +607,7 @@
       "play": "/play/dominoes/",
       "source": {
         "kind": "vite",
-        "ref": "ae15158f5b9b15661a6a1b62062d2f300a9d95ec"
+        "ref": "8c587da63bbc7714c6b25fe1621a8af3a284ac40"
       },
       "pwa": "own",
       "back": {
@@ -684,7 +684,7 @@
       "play": "/play/lanternfall/",
       "source": {
         "kind": "vite",
-        "ref": "d34a44ad33f8bac35fbadfc23a43fb36aa0e9a87"
+        "ref": "49acadc7485e23b15bc9eb37d392d9c3264b9f28"
       },
       "pwa": "own",
       "back": {
@@ -1012,7 +1012,7 @@
       "play": "/play/rope-cut-puzzle/",
       "source": {
         "kind": "vite",
-        "ref": "5e450ae9f26a2f99e10bab0b3904a10f654ced15"
+        "ref": "04439f27f5ebd86d99c1c9966cc96e924673a202"
       },
       "pwa": "own",
       "back": {
@@ -1064,7 +1064,7 @@
       "play": "/play/glowcoil/",
       "source": {
         "kind": "vite",
-        "ref": "6af4ea9ddfbe7925d0b222f8b70d5a37a6a082a2"
+        "ref": "8f4a544bc07661411ca041f7200e982f13fc8ad8"
       },
       "pwa": "own",
       "back": {
@@ -1090,7 +1090,7 @@
       "play": "/play/hexlume/",
       "source": {
         "kind": "vite",
-        "ref": "1c29f88b554b66779bec6a2fdac7098d79a1db21"
+        "ref": "5524313634a9ad20ec30018fd98f8ce954021041"
       },
       "pwa": "own",
       "back": {
@@ -1308,7 +1308,7 @@
       "play": "/play/traffic-dodge/",
       "source": {
         "kind": "vite",
-        "ref": "6c2fb247df407d5b1cd2d926b47ac7f39af628ab"
+        "ref": "ce916455f8f18aa20b53daed7fc644a9b5a1e310"
       },
       "pwa": "own",
       "back": {
@@ -1333,12 +1333,131 @@
       "play": "/play/rhythm-tap/",
       "source": {
         "kind": "vite",
-        "ref": "ce856228e8a5f8b87d49e7c2ae1171e3f04e076d"
+        "ref": "2c86d652c1766a777fa4ab028add427b93585822"
       },
       "pwa": "own",
       "back": {
         "pos": "tr",
         "x": 58
+      }
+    },
+    {
+      "id": "clingshot",
+      "name": "Sticky Jump Ninja",
+      "aka": "Clingshot",
+      "section": "games",
+      "url": "https://zach-shirley.github.io/clingshot/",
+      "repo": "https://github.com/Zach-Shirley/clingshot",
+      "pitch": "Drag, fling and stick: an aim-and-launch platformer with 20 hand-made levels.",
+      "tags": [
+        "arcade",
+        "platformer"
+      ],
+      "accent": "#ff4d6d",
+      "status": "live",
+      "installable": true,
+      "play": "/play/clingshot/",
+      "source": {
+        "kind": "vite",
+        "ref": "f4759d15ded1f677ba695a03f85a8b33d46f4206"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "tc"
+      }
+    },
+    {
+      "id": "tank-duel",
+      "name": "Tank Duel",
+      "section": "games",
+      "url": "https://zach-shirley.github.io/tank-duel/",
+      "repo": "https://github.com/Zach-Shirley/tank-duel",
+      "pitch": "A top-down toy tank duel against a bot. Bounce shots off the walls.",
+      "tags": [
+        "arcade"
+      ],
+      "accent": "#c9a54a",
+      "status": "live",
+      "installable": true,
+      "play": "/play/tank-duel/",
+      "source": {
+        "kind": "vite",
+        "ref": "71ad6bc8a229643575e8b3f41c7627ebfbaeeab8"
+      },
+      "pwa": "own"
+    },
+    {
+      "id": "tower-defense",
+      "name": "Tower Defense",
+      "section": "games",
+      "url": "https://zach-shirley.github.io/tower-defense/",
+      "repo": "https://github.com/Zach-Shirley/tower-defense",
+      "pitch": "Garden bugs march on your picnic. Build gadgets to stop 15 waves.",
+      "tags": [
+        "arcade",
+        "strategy"
+      ],
+      "accent": "#7bc950",
+      "status": "live",
+      "installable": true,
+      "play": "/play/tower-defense/",
+      "source": {
+        "kind": "vite",
+        "ref": "4ac0082df5ed067c583573244e5bae35111bf812"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 44
+      }
+    },
+    {
+      "id": "word-search",
+      "name": "Word Search",
+      "section": "games",
+      "url": "https://zach-shirley.github.io/word-search/",
+      "repo": "https://github.com/Zach-Shirley/word-search",
+      "pitch": "Themed word search puzzles and a word scramble race.",
+      "tags": [
+        "arcade",
+        "puzzle",
+        "word"
+      ],
+      "accent": "#2fb3b8",
+      "status": "live",
+      "installable": true,
+      "play": "/play/word-search/",
+      "source": {
+        "kind": "vite",
+        "ref": "e828d425b7d51b4638ab15228f93101b8f134f72"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "bl"
+      }
+    },
+    {
+      "id": "mini-pinball",
+      "name": "Mini Pinball",
+      "section": "games",
+      "url": "https://zach-shirley.github.io/mini-pinball/",
+      "repo": "https://github.com/Zach-Shirley/mini-pinball",
+      "pitch": "A small carnival-night pinball table for keyboard or touch.",
+      "tags": [
+        "arcade",
+        "physics"
+      ],
+      "accent": "#b46bff",
+      "status": "live",
+      "installable": true,
+      "play": "/play/mini-pinball/",
+      "source": {
+        "kind": "vite",
+        "ref": "2a13803f30401c635d80f6a90bcf2ed4f5c77735"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "tc"
       }
     },
     {
@@ -1386,7 +1505,7 @@
       "play": "/play/diplomatic-chess/",
       "source": {
         "kind": "vite",
-        "ref": "1767506fee5606eec652a0e9c76990b790a0f182"
+        "ref": "1d7abaa2b42c5a44fde8949d04d1b5121bfffba6"
       },
       "pwa": "own",
       "back": {
@@ -1412,7 +1531,7 @@
       "play": "/play/amnesia-chess/",
       "source": {
         "kind": "vite",
-        "ref": "ffe1e7b4c10d2b616b89e8a430a1402dea30d3a9"
+        "ref": "dc054e5a8e0ff21612c7d578f2ec485f1533000a"
       },
       "pwa": "own",
       "back": {
@@ -1486,7 +1605,7 @@
       "play": "/play/chess-960/",
       "source": {
         "kind": "vite",
-        "ref": "be0f16c084175f63e83ab929a2f119d38050203c"
+        "ref": "b82683a14db989f656e362241be4f7aff19ea8c7"
       },
       "pwa": "own",
       "family": "chess-variants",
@@ -1512,7 +1631,7 @@
       "play": "/play/king-of-the-hill-chess/",
       "source": {
         "kind": "vite",
-        "ref": "a534d036852396ec38343e688874324645e986ce"
+        "ref": "d336f50eb90410cd92ae714472488880d2c5e1e4"
       },
       "pwa": "own",
       "family": "chess-variants",
@@ -1538,7 +1657,7 @@
       "play": "/play/three-check-chess/",
       "source": {
         "kind": "vite",
-        "ref": "119a6141e5ff5e920829c8861fdd1fc1dd26af47"
+        "ref": "7b4bd097e084de6ef375fd35bce7240623eb1f00"
       },
       "pwa": "own",
       "family": "chess-variants",
@@ -1564,7 +1683,7 @@
       "play": "/play/atomic-chess/",
       "source": {
         "kind": "vite",
-        "ref": "207b0991df01d82c0f89e1b5eac83831598d26bf"
+        "ref": "914ada45e4c961f913851ce1cb7ce2be1bf1ec8e"
       },
       "pwa": "own",
       "family": "chess-variants",
@@ -1590,7 +1709,7 @@
       "play": "/play/fog-of-war-chess/",
       "source": {
         "kind": "vite",
-        "ref": "5030399bdb0334ece16e46b94b5fd77c400ea871"
+        "ref": "fe29bcfba8631b50decefa47c78d5062a90e8812"
       },
       "pwa": "own",
       "family": "chess-variants",
@@ -1616,7 +1735,7 @@
       "play": "/play/horde-chess/",
       "source": {
         "kind": "vite",
-        "ref": "a1ee2d33b16e3a1a1bb7efff9ff58fe8c7c0f97a"
+        "ref": "10fa8ce0f65f9334c97ecc1e2b93413bbb5732d7"
       },
       "pwa": "own",
       "family": "chess-variants",
@@ -1642,7 +1761,7 @@
       "play": "/play/dice-chess/",
       "source": {
         "kind": "vite",
-        "ref": "f92f541b90c08cd182fbecb2f6c969735efa6871"
+        "ref": "27f0c14bf26c87493785e5083c8ba3d90dcdfebc"
       },
       "pwa": "own",
       "family": "chess-variants",
