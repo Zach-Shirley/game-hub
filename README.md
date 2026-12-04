@@ -4,17 +4,17 @@
 
 **Live:** https://foundry-arcade.vercel.app
 
-**Status:** live. All 71 games are built into this site and play at `/play/<game>/`. 62 of them install as their own apps and work offline (every game except Hearts, Pastra, Poker Simulator, Handicap Duel, Hex Balance, the Knight/Remorse/Cooldown chess games and Floorwise). Planned: a custom domain and a shared high-score backend ([docs/API.md](docs/API.md)). "Foundry Arcade" is a working name.
+**Status:** live. All 69 games are built into this site and play at `/play/<game>/`. 62 of them install as their own apps and work offline (every game except Hearts, Pastra, Poker Simulator, Hex Balance and the Knight/Remorse/Cooldown chess games). Planned: a custom domain and a shared high-score backend ([docs/API.md](docs/API.md)). "Foundry Arcade" is a working name.
 
-![The hub: a featured-game banner, tag filters and a grid of game cards](docs/hub.jpg)
+![The hub: the Featured banner, a category jump bar and category sections of game cards](docs/hub.jpg)
 
 ## What's on it
 
-71 games, listed in `public/games.json`. Cards use plain genre names (Snake, Brick Breaker, Merge 2048, Hex Settlers, Solitaire, Space Cargo Trader…) with each game's own title as a small subtitle. Family tiles: **Poker Variants** (9 tables, including Poker Coach) and **Chess Variants** (12, from the classic to Dice Chess and Horde). Classic games (Checkers, Dominoes, Tic-Tac-Toe, Hangman, Solitaire, Cutthroat and Mirror Spades) sit beside Hearts, Spades and Pastra; filter chips pick out arcade, classic, puzzle, card, strategy and more. Floorwise (House Planner) is under Tools. Every game page has a small "← Arcade" pill back to the hub.
+69 games, listed in `public/games.json`. The page opens with **Featured**: the games Zach develops in depth (`"featured": true`; Firelight for now). Below it, every other game sits in a category section, in the order of the `categories` list: Chess & Poker Variants (two family tiles), Card & Board, Classics, .io Arenas, Puzzle, Arcade & Action, Idle & Sim. A jump bar links to each section and search filters across all of them. Cards use plain genre names with each game's own title as a small subtitle. Every game page has a small "← Arcade" pill back to the hub. Handicap Duel and Floorwise were taken off the hub on 2026-12-04 (not arcade games); their repos are unchanged.
 
 A family of variants shows as one tile that opens a picker page (`/poker/`, `/chess/`) with a card per variant. How families work, and the plan for Poker Variants, is in [docs/FAMILIES.md](docs/FAMILIES.md).
 
-Each card has a real screenshot, a one-line pitch, tags and a Play button that opens the game on this site. Features: a rotating featured banner, tag filters, search, "Surprise me", a "Jump back in" row (stored only in your browser), and an install button. Inside the installed arcade app, games show a small "◂ Arcade" pill to get back.
+Each card has a real screenshot, a one-line pitch, tags and a Play button that opens the game on this site. Features: the Featured banner, category sections with a jump bar, search, "Surprise me", a "Jump back in" row (stored only in your browser), and an install button. Every game page shows a small "← Arcade" pill to get back.
 
 ## How games get onto the site
 
@@ -49,7 +49,7 @@ They're harmless at a site root too, so they can be moved into the game repos wh
 2. Add a 640×400 screenshot at `public/thumbs/new-game.webp` (`node scripts/shoot.mjs new-game` takes one from `url`; convert with `ffmpeg -i shots/new-game.png -vf scale=640:400 public/thumbs/new-game.webp`).
 3. `node scripts/build.mjs new-game`, serve, and run `node scripts/verify-live.mjs http://localhost:5340`. Fix anything that assumes the site root with a patch.
 
-Fields: `section` is `games` or `tools`; `family` and `twist` put a game under a family tile (see [docs/FAMILIES.md](docs/FAMILIES.md)); `status` is `live` or `broken` (shown with a "Down right now" label); `featured: true` puts it first in the banner; `installable: true` shows a "Works offline" badge; `pwa` is `own` (the game ships its own manifest and worker) or `arcade` (the build adds them); `source.kind` is `vite` or `static`; `source.env` passes build-time variables. `url` is the game's original site, used only for screenshots.
+Fields: `category` is one of the `categories` ids and picks the section the card sits in; `featured: true` moves a game into the Featured banner at the top instead (one line to add a game there); `section` is `games` or `tools`; `family` and `twist` put a game under a family tile (see [docs/FAMILIES.md](docs/FAMILIES.md)); `status` is `live` or `broken` (shown with a "Down right now" label); `installable: true` shows a "Works offline" badge; `pwa` is `own` (the game ships its own manifest and worker) or `arcade` (the build adds them); `source.kind` is `vite` or `static`; `source.env` passes build-time variables. `url` is the game's original site, used only for screenshots.
 
 `name` is a plain genre name that says what the game is ("Snake", "Brick Breaker", "Hex Settlers"); `aka` keeps the game's own title as a small subtitle on the card. Don't use near-copies of trademarked titles. `back` places the "← Arcade" pill that the build adds to every game page (`{"pos": "tl|tr|bl|br|tc", "x": 0, "y": 50}`; offsets in px from that edge, default top-left). Check a new game with `node scripts/back-check.mjs http://localhost:5340 new-game`, which reports what sits under the pill on desktop and phone.
 
@@ -63,7 +63,7 @@ Bot, solo, hot-seat and same-screen modes need no server. Online modes still con
 
 - Spades and Lanternfall rooms use their own Render servers (`spades-server-qm2i`, `lanternfall-server-rncg`), which already list `https://foundry-arcade.vercel.app` in `CLIENT_ORIGINS`, so both the WebSocket and the fallback connection work from the arcade.
 - Hearts, Knight Checkers, Remorse Chess and Cooldown Chess rooms use each game's own Render server (`*.onrender.com`; the free tier sleeps, so the first connection can take up to a minute). Rooms work from the arcade (tested 2026-12-02) because these games connect over WebSocket first, which the servers' allowed-origin list (`CLIENT_ORIGINS`) doesn't restrict. Their fallback connection (HTTP long-polling, used when a network blocks WebSockets) would be refused, because the list doesn't include the arcade yet. Adding `https://foundry-arcade.vercel.app` to `CLIENT_ORIGINS` closes that gap.
-- Handicap Duel and Hex Balance online use the public PeerJS broker, which accepts any site.
+- Hex Balance online uses the public PeerJS broker, which accepts any site.
 
 ## Run locally
 

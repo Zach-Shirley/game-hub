@@ -199,3 +199,21 @@ a.ghost { text-decoration: none; display: inline-flex; align-items: center; gap:
 .family-head p { color: var(--muted); font-size: clamp(15px, 1.4vw, 18px); max-width: 52ch; margin: 0; }
 /* Original game name, shown small under the plain genre name (games.json "aka"). */
 .body h3 .aka { display: block; margin-top: 3px; font-family: "Inter", system-ui, sans-serif; font-weight: 500; font-size: 12px; letter-spacing: .02em; color: var(--muted); }
+
+/* ---------- Featured banner and category sections ---------- */
+.featured-wrap { margin-top: 18px; scroll-margin-top: 90px; }
+.section-title { font-family: var(--display); font-weight: 800; font-size: clamp(20px, 2.4vw, 26px); margin: 0 0 12px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; color: #ffd27a; }
+.section-title .sub { font-family: var(--ui, inherit); font-size: 14px; font-weight: 600; color: var(--muted); }
+.chips a.chip { color: var(--text); text-decoration: none; text-transform: none; display: inline-flex; align-items: center; gap: 6px; }
+.chips a.chip b { font-size: 12px; color: var(--muted); font-weight: 700; }
+.chips a.chip:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+.shelf.cat { margin-top: 44px; scroll-margin-top: 90px; }
+.shelf.cat h2 { font-size: clamp(20px, 2.2vw, 24px); margin-bottom: 4px; padding-left: 14px; border-left: 4px solid var(--red); line-height: 1.15; }
+.cat-blurb { margin: 0 0 16px 18px; color: var(--muted); font-size: 14px; }
+@media (max-width: 820px) {
+  .chips { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 6px; margin: 0 -4px; scrollbar-width: thin; }
+  .chips a.chip { flex: none; }
+  .controls { flex-direction: column; align-items: stretch; }
+  .shelf.cat { margin-top: 34px; }
+}
+.dots[hidden] { display: none; }

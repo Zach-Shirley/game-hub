@@ -23,6 +23,12 @@ async function freshContext() { return b.newContext({ viewport: { width: 1440, h
   await page.goto(base + '/', { waitUntil: 'networkidle' });
   const read = () => page.$$eval('.card', cs => cs.map(c => ({ id: c.dataset.id, family: c.classList.contains('family'), href: c.querySelector('.play').href })));
   const hubCards = await read();
+  // Featured games sit in the banner at the top rather than in a section: check its Play link too.
+  const heroIds = new Set();
+  for (const g of reg.games.filter(x => x.featured)) {
+    const h = await page.$eval('#hero .big-play', a => a.getAttribute('href')).catch(() => null);
+    if (h === g.play) heroIds.add(g.id); else bad(g.id, 'featured game is not in the banner (banner links to', h, ')');
+  }
   console.log(`hub: ${hubCards.length} cards (${hubCards.filter(c => c.family).length} family tiles)`);
   // Every game card to click, with the page it sits on: the hub, or a family's picker page.
   const targets = [];
@@ -45,7 +51,7 @@ async function freshContext() { return b.newContext({ viewport: { width: 1440, h
     for (const m of members) targets.push({ ...m, from: c.href });
     await page.goto(base + '/', { waitUntil: 'networkidle' });
   }
-  const listed = new Set(targets.map(t => t.id));
+  const listed = new Set([...targets.map(t => t.id), ...heroIds]);
   for (const g of reg.games) if (!listed.has(g.id)) bad(g.id, 'no card for this game on the hub or a picker');
   for (const c of targets) {
     if (page.url() !== c.from) { await page.goto(c.from, { waitUntil: 'networkidle' }); await page.waitForSelector('#games .card').catch(() => {}); }

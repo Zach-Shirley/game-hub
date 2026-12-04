@@ -32,10 +32,13 @@
   </header>
 
   <main>
-    <section class="hero" id="hero"></section>
+    <section class="featured-wrap" id="featured" aria-labelledby="featuredTitle">
+      <h2 class="section-title" id="featuredTitle">★ Featured <span class="sub">Originals built in depth and updated often</span></h2>
+      <div class="hero" id="hero"></div>
+    </section>
 
-    <section class="controls" aria-label="Filter games">
-      <div class="chips" id="chips" role="toolbar"></div>
+    <section class="controls" aria-label="Browse games">
+      <nav class="chips" id="chips" aria-label="Jump to a category"></nav>
       <label class="search">
         <span aria-hidden="true">⌕</span>
         <input id="search" type="search" placeholder="Search games" autocomplete="off">
@@ -47,16 +50,8 @@
       <div class="recent" id="recent"></div>
     </section>
 
-    <section class="shelf">
-      <h2>Games <span class="count" id="gameCount"></span></h2>
-      <div class="grid" id="games"></div>
-      <p class="empty" id="empty" hidden>No games match that. Try another tag.</p>
-    </section>
-
-    <section class="shelf" id="toolsWrap">
-      <h2>Tools</h2>
-      <div class="grid" id="tools"></div>
-    </section>
+    <div id="sections"></div>
+    <p class="empty" id="empty" hidden>No games match that search.</p>
   </main>
 
   <footer class="foot">
