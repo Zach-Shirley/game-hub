@@ -2,7 +2,7 @@
 
 Some games come in families: one starter repo and several variants, each its own repo and its own site. The hub shows a family as **one tile** that opens a **picker page** with a card per variant. Every variant still plays at its own `/play/<id>/` like any other game.
 
-Live now: **Chess Variants** at `/chess/` (Chess, Diplomatic Chess, Amnesia Chess, Remorse Chess, Cooldown Chess; Knight Checkers stays a separate card) and **Poker Variants** at `/poker/`.
+Live now: **Chess Variants** at `/chess/` (Chess, Diplomatic, Amnesia, Remorse, Cooldown, Chess 960, King of the Hill, Three-Check, Atomic, Fog of War, Horde; Knight Checkers stays a separate card) and **Poker Variants** at `/poker/`.
 
 ## How it works
 
@@ -11,7 +11,7 @@ Live now: **Chess Variants** at `/chess/` (Chess, Diplomatic Chess, Amnesia Ches
 - The hub grid hides family members and shows the family tile where the first member would have been. Search finds the tile when any variant matches (try "amnesia"). The tag filter uses the family's own `tags`.
 - `scripts/build.mjs` writes `dist/<page>/index.html` for each family from `templates/family.html`. `public/app.js` sees `data-family` on that page and renders the variant cards from `games.json`, so the picker needs no per-family code.
 - "Jump back in" and "Surprise me" work on single games, so they can land straight on a variant.
-- The family tile image is the members' real screenshots fanned out: `node scripts/family-thumb.mjs <family-id>` (run it after the members' own thumbnails exist).
+- The family tile image is the members' real screenshots fanned out: `node scripts/family-thumb.mjs <family-id>` (run it after the members' own thumbnails exist). It fans at most five cards: the family's optional `fan` list of member ids, else its first five members.
 - `scripts/verify-live.mjs` opens every family tile, checks the picker lists exactly `members`, then clicks every variant. It also fails if any game in `games.json` has no card on the hub or a picker.
 
 ## Adding a variant to an existing family
@@ -26,6 +26,6 @@ Repos copied from `chess-starter` or `poker-starter` need no patches: they take 
 
 ## Poker Variants
 
-Live since 2026-12-03 at `/poker/` (the picker path doesn't clash with Poker Simulator's `/play/poker/`). Members, in picker order: Texas Hold'em (`holdem`, built from `poker-starter`), Joker Hold'em, Communist Poker, Split or Steal Poker, and Poker Simulator as the coach and trainer entry. None needed patches.
+Live since 2026-12-03 at `/poker/` (the picker path doesn't clash with Poker Simulator's `/play/poker/`). Members, in picker order: Texas Hold'em (`holdem`, built from `poker-starter`), Joker Hold'em, Communist Poker, Split or Steal Poker, Pot-Limit Omaha, Crazy Pineapple, Bounty Hold'em, Short Deck Hold'em (added 2026-12-04), and Poker Simulator as the coach and trainer entry. None needed patches.
 
 Spades, Lanternfall, Smelt, Driftstack, Plummet and Lanternwick are standalone cards (no `family`).

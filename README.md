@@ -4,13 +4,13 @@
 
 **Live:** https://foundry-arcade.vercel.app
 
-**Status:** live. All 26 games are built into this site and play at `/play/<game>/`. 17 of them install as their own apps and work offline (every game except Hearts, Pastra, Poker Simulator, Handicap Duel, Hex Balance, the Knight/Remorse/Cooldown chess games and Floorwise). Planned: a custom domain and a shared high-score backend ([docs/API.md](docs/API.md)). "Foundry Arcade" is a working name.
+**Status:** live. All 42 games are built into this site and play at `/play/<game>/`. 33 of them install as their own apps and work offline (every game except Hearts, Pastra, Poker Simulator, Handicap Duel, Hex Balance, the Knight/Remorse/Cooldown chess games and Floorwise). Planned: a custom domain and a shared high-score backend ([docs/API.md](docs/API.md)). "Foundry Arcade" is a working name.
 
 ![The hub: a featured-game banner, tag filters and a grid of game cards](docs/hub.jpg)
 
 ## What's on it
 
-Firelight · Keystrokle · Order Up · Afterimage · Hearts · Pastra · Handicap Duel · Hex Balance · Knight Checkers · Spades · Lanternfall · Smelt · Driftstack · Plummet · Lanternwick, the **Poker Variants** tile (Texas Hold'em · Joker Hold'em · Communist Poker · Split or Steal Poker · Poker Simulator), the **Chess Variants** tile (Chess · Diplomatic Chess · Amnesia Chess · Remorse Chess · Cooldown Chess), plus Floorwise under Tools. The **arcade** filter picks out the quick games (Order Up, Smelt, Driftstack, Plummet, Lanternwick).
+Firelight · Keystrokle · Order Up · Afterimage · Hearts · Pastra · Handicap Duel · Hex Balance · Knight Checkers · Spades · Lanternfall · Smelt · Driftstack · Plummet · Lanternwick · Wyrmlet · Reefbreak · Kiteflight · Thin Ice · Cloudhopper · Tiertop, the **Poker Variants** tile (Texas Hold'em · Joker Hold'em · Communist Poker · Split or Steal Poker · Pot-Limit Omaha · Crazy Pineapple · Bounty Hold'em · Short Deck Hold'em · Poker Simulator), the **Chess Variants** tile (Chess · Diplomatic Chess · Amnesia Chess · Remorse Chess · Cooldown Chess · Chess 960 · King of the Hill · Three-Check · Atomic · Fog of War · Horde), plus Floorwise under Tools. The **arcade** filter picks out the quick games (Order Up, Smelt, Driftstack, Plummet, Lanternwick, Wyrmlet, Reefbreak, Kiteflight, Thin Ice, Cloudhopper, Tiertop).
 
 A family of variants shows as one tile that opens a picker page (`/poker/`, `/chess/`) with a card per variant. How families work, and the plan for Poker Variants, is in [docs/FAMILIES.md](docs/FAMILIES.md).
 
@@ -34,7 +34,7 @@ To ship a game update: `node scripts/pins.mjs` lists pinned vs latest commits; `
 | Firelight | Its service worker only deletes its own caches (it used to clear every cache on the site) and recognises the music path under a sub-path. |
 | Keystrokle | Share text links to `/play/keystrokle/`, not the bare domain. |
 
-They're harmless at a site root too, so they can be moved into the game repos whenever those projects want. Games built since the hub launched (the chess and poker starters and their variants, Spades, Lanternfall, Smelt, Driftstack, Plummet, Lanternwick) need no patches: they take `--base` and ship their own scoped offline workers.
+They're harmless at a site root too, so they can be moved into the game repos whenever those projects want. Games built since the hub launched (the chess and poker starters and their variants, Spades, Lanternfall and the arcade games) need no patches: they take `--base` and ship their own scoped offline workers.
 
 **Overlays** (`overlays/<id>/`) add files to a built game: the app manifest and icons for installable games, made by `node scripts/game-apps.mjs` from each game's own favicon.
 

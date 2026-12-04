@@ -7,9 +7,11 @@ import path from 'node:path';
 const reg = JSON.parse(fs.readFileSync('public/games.json', 'utf8'));
 const fam = reg.families.find(f => f.id === process.argv[2]);
 if (!fam) { console.error('usage: node scripts/family-thumb.mjs <family-id>'); process.exit(1); }
-const n = fam.members.length;
+// Fans at most 5 cards so each stays readable: the family's optional `fan` list, else its first 5 members.
+const shown = (fam.fan || fam.members).slice(0, 5);
+const n = shown.length;
 const img = id => 'data:image/webp;base64,' + fs.readFileSync(`public/thumbs/${id}.webp`).toString('base64');
-const cards = fam.members.map((id, i) => {
+const cards = shown.map((id, i) => {
   const t = n === 1 ? 0 : i / (n - 1) - 0.5;          // -0.5 … 0.5
   return `<img src="${img(id)}" style="transform: translate(${t * 300}px, ${Math.abs(t) * 46}px) rotate(${t * 22}deg); z-index:${i}">`;
 }).join('');

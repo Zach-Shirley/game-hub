@@ -219,6 +219,98 @@
       "twist": "Heads-up on the river, you each secretly pick SPLIT or STEAL before the showdown."
     },
     {
+      "id": "omaha-poker",
+      "name": "Pot-Limit Omaha",
+      "section": "games",
+      "url": "https://omaha-poker.vercel.app",
+      "repo": "https://github.com/Zach-Shirley/omaha-poker",
+      "pitch": "Four hole cards, use exactly two of them, and no raise can top the pot.",
+      "tags": [
+        "card",
+        "bots"
+      ],
+      "accent": "#2ecc71",
+      "status": "live",
+      "installable": true,
+      "play": "/play/omaha-poker/",
+      "source": {
+        "kind": "vite",
+        "ref": "a3edc0038e81a40e88dcaf2d991f392fdeaedba9"
+      },
+      "pwa": "own",
+      "family": "poker-variants",
+      "twist": "Four hole cards, use exactly two of them, and no raise can top the pot."
+    },
+    {
+      "id": "crazy-pineapple-poker",
+      "name": "Crazy Pineapple",
+      "section": "games",
+      "url": "https://crazy-pineapple-poker.vercel.app",
+      "repo": "https://github.com/Zach-Shirley/crazy-pineapple-poker",
+      "pitch": "Three hole cards; after the flop everyone secretly throws one away.",
+      "tags": [
+        "card",
+        "bots"
+      ],
+      "accent": "#2ecc71",
+      "status": "live",
+      "installable": true,
+      "play": "/play/crazy-pineapple-poker/",
+      "source": {
+        "kind": "vite",
+        "ref": "a7c12b431c82848fbfea64b969b1558528b7c388"
+      },
+      "pwa": "own",
+      "family": "poker-variants",
+      "twist": "Three hole cards; after the flop everyone secretly throws one away."
+    },
+    {
+      "id": "bounty-holdem",
+      "name": "Bounty Hold’em",
+      "section": "games",
+      "url": "https://bounty-holdem.vercel.app",
+      "repo": "https://github.com/Zach-Shirley/bounty-holdem",
+      "pitch": "A bounty on every head. Knock a player out to collect it, and become a bigger target.",
+      "tags": [
+        "card",
+        "bots"
+      ],
+      "accent": "#2ecc71",
+      "status": "live",
+      "installable": true,
+      "play": "/play/bounty-holdem/",
+      "source": {
+        "kind": "vite",
+        "ref": "08ffdbffcc9df4cdb9572a138e845d19e1aded6b"
+      },
+      "pwa": "own",
+      "family": "poker-variants",
+      "twist": "A bounty on every head. Knock a player out to collect it, and become a bigger target."
+    },
+    {
+      "id": "short-deck-holdem",
+      "name": "Short Deck Hold’em",
+      "section": "games",
+      "url": "https://short-deck-holdem.vercel.app",
+      "repo": "https://github.com/Zach-Shirley/short-deck-holdem",
+      "pitch": "36 cards, six through ace. A flush beats a full house, and A-6-7-8-9 is a straight.",
+      "tags": [
+        "card",
+        "bots"
+      ],
+      "accent": "#2ecc71",
+      "status": "live",
+      "installable": true,
+      "play": "/play/short-deck-holdem/",
+      "source": {
+        "kind": "vite",
+        "ref": "7cfd367a96fd8ac840592ac0c5303f800a0ba7ac"
+      },
+      "pwa": "own",
+      "family": "poker-variants",
+      "twist": "36 cards, six through ace. A flush beats a full house, and A-6-7-8-9 is a straight."
+    },
+    {
       "id": "poker",
       "name": "Poker Simulator",
       "section": "games",
@@ -428,6 +520,127 @@
       "pwa": "own"
     },
     {
+      "id": "wyrmlet",
+      "name": "Wyrmlet",
+      "section": "games",
+      "url": "https://wyrmlet.vercel.app",
+      "repo": "https://github.com/Zach-Shirley/wyrmlet",
+      "pitch": "Guide a baby sky dragon through sunset cloud gardens. Eat starfruit, grow longer, don’t bump your tail.",
+      "tags": [
+        "arcade"
+      ],
+      "accent": "#a06bff",
+      "status": "live",
+      "installable": true,
+      "play": "/play/wyrmlet/",
+      "source": {
+        "kind": "vite",
+        "ref": "62ff04e75329589c527c34039a7cc7f50c54bdf3"
+      },
+      "pwa": "own"
+    },
+    {
+      "id": "reefbreak",
+      "name": "Reefbreak",
+      "section": "games",
+      "url": "https://reefbreak.vercel.app",
+      "repo": "https://github.com/Zach-Shirley/reefbreak",
+      "pitch": "Bounce a pearl off a clam-shell paddle and crack coral across ten sunlit reefs.",
+      "tags": [
+        "arcade"
+      ],
+      "accent": "#1fb5c9",
+      "status": "live",
+      "installable": true,
+      "play": "/play/reefbreak/",
+      "source": {
+        "kind": "vite",
+        "ref": "01e519f42947336e0f604d448a86996918970c4c"
+      },
+      "pwa": "own"
+    },
+    {
+      "id": "kiteflight",
+      "name": "Kiteflight",
+      "section": "games",
+      "url": "https://kiteflight.vercel.app",
+      "repo": "https://github.com/Zach-Shirley/kiteflight",
+      "pitch": "Tap to lift a paper kite through bamboo gates over a dawn valley. Six flights, then endless.",
+      "tags": [
+        "arcade"
+      ],
+      "accent": "#6fa8dc",
+      "status": "live",
+      "installable": true,
+      "play": "/play/kiteflight/",
+      "source": {
+        "kind": "vite",
+        "ref": "f9cb6b2ecd33cbf613324ba85ce337a74bca4a12"
+      },
+      "pwa": "own"
+    },
+    {
+      "id": "thin-ice",
+      "name": "Thin Ice",
+      "section": "games",
+      "url": "https://thin-ice-lake.vercel.app",
+      "repo": "https://github.com/Zach-Shirley/thin-ice",
+      "pitch": "A no-guess frozen-lake logic puzzle, with a fox for company.",
+      "tags": [
+        "arcade",
+        "puzzle"
+      ],
+      "accent": "#5fb4ff",
+      "status": "live",
+      "installable": true,
+      "play": "/play/thin-ice/",
+      "source": {
+        "kind": "vite",
+        "ref": "3774f646c26f56eaf1f2481f557a085af49b8c27"
+      },
+      "pwa": "own"
+    },
+    {
+      "id": "cloudhopper",
+      "name": "Cloudhopper",
+      "section": "games",
+      "url": "https://cloudhopper-eight.vercel.app",
+      "repo": "https://github.com/Zach-Shirley/cloudhopper",
+      "pitch": "Steer a springy bun up an endless sky of clouds, balloons and stars.",
+      "tags": [
+        "arcade"
+      ],
+      "accent": "#8fd3ff",
+      "status": "live",
+      "installable": true,
+      "play": "/play/cloudhopper/",
+      "source": {
+        "kind": "vite",
+        "ref": "2b76200b1dfa5a3d4c508decb2906aa239cc3c35"
+      },
+      "pwa": "own"
+    },
+    {
+      "id": "tiertop",
+      "name": "Tiertop",
+      "section": "games",
+      "url": "https://tiertop.vercel.app",
+      "repo": "https://github.com/Zach-Shirley/tiertop",
+      "pitch": "Time your taps to stack sliding cake tiers in a cosy bakery.",
+      "tags": [
+        "arcade"
+      ],
+      "accent": "#f2a7b8",
+      "status": "live",
+      "installable": true,
+      "play": "/play/tiertop/",
+      "source": {
+        "kind": "vite",
+        "ref": "8e67a4e4a25ba51c7d401ed2db84c8242cd3bc61"
+      },
+      "pwa": "own"
+    },
+    {
       "id": "chess",
       "name": "Chess",
       "section": "games",
@@ -541,6 +754,144 @@
       "twist": "No turns. Move any piece whose cooldown is ready; first to take the king wins."
     },
     {
+      "id": "chess-960",
+      "name": "Chess 960",
+      "section": "games",
+      "url": "https://chess-960-foundry.vercel.app",
+      "repo": "https://github.com/Zach-Shirley/chess-960",
+      "pitch": "Fischer Random: the back rank is shuffled every game, so openings go out the window. Full 960 castling.",
+      "tags": [
+        "strategy",
+        "bots"
+      ],
+      "accent": "#d9b26a",
+      "status": "live",
+      "installable": true,
+      "play": "/play/chess-960/",
+      "source": {
+        "kind": "vite",
+        "ref": "be0f16c084175f63e83ab929a2f119d38050203c"
+      },
+      "pwa": "own",
+      "family": "chess-variants",
+      "twist": "Fischer Random: the back rank is shuffled every game, so openings go out the window. Full 960 castling."
+    },
+    {
+      "id": "king-of-the-hill-chess",
+      "name": "King of the Hill",
+      "section": "games",
+      "url": "https://king-of-the-hill-chess.vercel.app",
+      "repo": "https://github.com/Zach-Shirley/king-of-the-hill-chess",
+      "pitch": "Checkmate wins, or march your king onto one of the four centre squares.",
+      "tags": [
+        "strategy",
+        "bots"
+      ],
+      "accent": "#d9b26a",
+      "status": "live",
+      "installable": true,
+      "play": "/play/king-of-the-hill-chess/",
+      "source": {
+        "kind": "vite",
+        "ref": "a534d036852396ec38343e688874324645e986ce"
+      },
+      "pwa": "own",
+      "family": "chess-variants",
+      "twist": "Checkmate wins, or march your king onto one of the four centre squares."
+    },
+    {
+      "id": "three-check-chess",
+      "name": "Three-Check Chess",
+      "section": "games",
+      "url": "https://three-check-chess.vercel.app",
+      "repo": "https://github.com/Zach-Shirley/three-check-chess",
+      "pitch": "Checkmate wins, or check the enemy king three times.",
+      "tags": [
+        "strategy",
+        "bots"
+      ],
+      "accent": "#d9b26a",
+      "status": "live",
+      "installable": true,
+      "play": "/play/three-check-chess/",
+      "source": {
+        "kind": "vite",
+        "ref": "119a6141e5ff5e920829c8861fdd1fc1dd26af47"
+      },
+      "pwa": "own",
+      "family": "chess-variants",
+      "twist": "Checkmate wins, or check the enemy king three times."
+    },
+    {
+      "id": "atomic-chess",
+      "name": "Atomic Chess",
+      "section": "games",
+      "url": "https://atomic-chess-one.vercel.app",
+      "repo": "https://github.com/Zach-Shirley/atomic-chess",
+      "pitch": "Every capture explodes and takes out the pieces around it. Blow up the enemy king to win.",
+      "tags": [
+        "strategy",
+        "bots"
+      ],
+      "accent": "#d9b26a",
+      "status": "live",
+      "installable": true,
+      "play": "/play/atomic-chess/",
+      "source": {
+        "kind": "vite",
+        "ref": "207b0991df01d82c0f89e1b5eac83831598d26bf"
+      },
+      "pwa": "own",
+      "family": "chess-variants",
+      "twist": "Every capture explodes and takes out the pieces around it. Blow up the enemy king to win."
+    },
+    {
+      "id": "fog-of-war-chess",
+      "name": "Fog of War Chess",
+      "section": "games",
+      "url": "https://fog-of-war-chess-game.vercel.app",
+      "repo": "https://github.com/Zach-Shirley/fog-of-war-chess",
+      "pitch": "You only see the squares your pieces can reach. No check, no mate: capture the king.",
+      "tags": [
+        "strategy",
+        "bots"
+      ],
+      "accent": "#d9b26a",
+      "status": "live",
+      "installable": true,
+      "play": "/play/fog-of-war-chess/",
+      "source": {
+        "kind": "vite",
+        "ref": "5030399bdb0334ece16e46b94b5fd77c400ea871"
+      },
+      "pwa": "own",
+      "family": "chess-variants",
+      "twist": "You only see the squares your pieces can reach. No check, no mate: capture the king."
+    },
+    {
+      "id": "horde-chess",
+      "name": "Horde Chess",
+      "section": "games",
+      "url": "https://horde-chess.vercel.app",
+      "repo": "https://github.com/Zach-Shirley/horde-chess",
+      "pitch": "36 white pawns against a full black army. Black wins by wiping out the horde.",
+      "tags": [
+        "strategy",
+        "bots"
+      ],
+      "accent": "#d9b26a",
+      "status": "live",
+      "installable": true,
+      "play": "/play/horde-chess/",
+      "source": {
+        "kind": "vite",
+        "ref": "a1ee2d33b16e3a1a1bb7efff9ff58fe8c7c0f97a"
+      },
+      "pwa": "own",
+      "family": "chess-variants",
+      "twist": "36 white pawns against a full black army. Black wins by wiping out the horde."
+    },
+    {
       "id": "floorwise",
       "name": "Floorwise",
       "section": "tools",
@@ -566,7 +917,7 @@
       "name": "Chess Variants",
       "section": "games",
       "page": "/chess/",
-      "pitch": "Five takes on chess, from the classic to a king who can't be captured and a turn you can't remember.",
+      "pitch": "Eleven takes on chess: the classic, Chess 960, exploding captures, fog of war, a pawn horde, a king you can’t capture and more.",
       "tags": [
         "strategy",
         "multiplayer",
@@ -574,12 +925,25 @@
       ],
       "accent": "#d9b26a",
       "thumb": "/thumbs/chess-variants.webp",
+      "fan": [
+        "amnesia-chess",
+        "fog-of-war-chess",
+        "three-check-chess",
+        "horde-chess",
+        "remorse-chess"
+      ],
       "members": [
         "chess",
         "diplomatic-chess",
         "amnesia-chess",
         "remorse-chess",
-        "cooldown-chess"
+        "cooldown-chess",
+        "chess-960",
+        "king-of-the-hill-chess",
+        "three-check-chess",
+        "atomic-chess",
+        "fog-of-war-chess",
+        "horde-chess"
       ]
     },
     {
@@ -587,7 +951,7 @@
       "name": "Poker Variants",
       "section": "games",
       "page": "/poker/",
-      "pitch": "Five tables of Hold'em: the classic, a wild Joker, a tax on the chip leader, a split-or-steal river, and a coach.",
+      "pitch": "Nine poker tables: Hold’em, Omaha, Short Deck, Crazy Pineapple, bounties, a wild Joker, a chip-leader tax, a split-or-steal river, and a coach.",
       "tags": [
         "card",
         "strategy",
@@ -595,11 +959,22 @@
       ],
       "accent": "#2ecc71",
       "thumb": "/thumbs/poker-variants.webp",
+      "fan": [
+        "joker-holdem",
+        "omaha-poker",
+        "crazy-pineapple-poker",
+        "bounty-holdem",
+        "poker"
+      ],
       "members": [
         "holdem",
         "joker-holdem",
         "communist-poker",
         "split-or-steal-poker",
+        "omaha-poker",
+        "crazy-pineapple-poker",
+        "bounty-holdem",
+        "short-deck-holdem",
         "poker"
       ]
     }

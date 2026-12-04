@@ -27,6 +27,30 @@
     {
       "source": "/play/amnesia-chess/:path*",
       "destination": "/play/amnesia-chess/index.html"
+    },
+    {
+      "source": "/play/chess-960/:path*",
+      "destination": "/play/chess-960/index.html"
+    },
+    {
+      "source": "/play/king-of-the-hill-chess/:path*",
+      "destination": "/play/king-of-the-hill-chess/index.html"
+    },
+    {
+      "source": "/play/three-check-chess/:path*",
+      "destination": "/play/three-check-chess/index.html"
+    },
+    {
+      "source": "/play/atomic-chess/:path*",
+      "destination": "/play/atomic-chess/index.html"
+    },
+    {
+      "source": "/play/fog-of-war-chess/:path*",
+      "destination": "/play/fog-of-war-chess/index.html"
+    },
+    {
+      "source": "/play/horde-chess/:path*",
+      "destination": "/play/horde-chess/index.html"
     }
   ],
   "headers": [
