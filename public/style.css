@@ -186,3 +186,14 @@ main { padding: 0 clamp(16px, 4vw, 48px); max-width: 1440px; margin: 0 auto; }
   .install span { display: none; }
   .grid { grid-template-columns: 1fr; }
 }
+
+/* Family tiles (one card for a group of variants) and their picker pages */
+.card.family { box-shadow: 8px 8px 0 -2px color-mix(in srgb, var(--accent) 22%, var(--panel-solid)), 16px 16px 0 -4px color-mix(in srgb, var(--accent) 12%, var(--panel-solid)); }
+.card.family:hover { box-shadow: 8px 8px 0 -2px color-mix(in srgb, var(--accent) 30%, var(--panel-solid)), 16px 16px 0 -4px color-mix(in srgb, var(--accent) 18%, var(--panel-solid)), 0 24px 50px -22px color-mix(in srgb, var(--accent) 70%, transparent); }
+.card.family .play-orb { font-family: var(--display); font-weight: 800; padding-left: 0; }
+a.ghost { text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
+.family-head { position: relative; margin: 26px 0 8px; padding: clamp(24px, 4vw, 44px); border-radius: 28px; border: 1px solid var(--line); background: var(--panel); overflow: hidden; }
+.family-head::before { content: ""; position: absolute; inset: 0; background: radial-gradient(600px 260px at 85% 40%, var(--accent, var(--red)) 0%, transparent 70%); opacity: .2; pointer-events: none; }
+.family-head .kicker { font-size: 12px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--accent, var(--red)); }
+.family-head h1 { font-family: var(--display); font-weight: 800; font-size: clamp(32px, 5vw, 60px); line-height: 1; margin: 10px 0 12px; letter-spacing: -.02em; }
+.family-head p { color: var(--muted); font-size: clamp(15px, 1.4vw, 18px); max-width: 52ch; margin: 0; }

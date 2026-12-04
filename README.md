@@ -4,13 +4,15 @@
 
 **Live:** https://foundry-arcade.vercel.app
 
-**Status:** live. All 13 games are built into this site and play at `/play/<game>/`. Firelight, Keystrokle, Order Up and Afterimage install as apps and work offline. Planned: a custom domain and a shared high-score backend ([docs/API.md](docs/API.md)). "Foundry Arcade" is a working name.
+**Status:** live. All 16 games are built into this site and play at `/play/<game>/`. Firelight, Keystrokle, Order Up, Afterimage, Chess, Diplomatic Chess and Amnesia Chess install as apps and work offline. Planned: a custom domain and a shared high-score backend ([docs/API.md](docs/API.md)). "Foundry Arcade" is a working name.
 
 ![The hub: a featured-game banner, tag filters and a grid of game cards](docs/hub.jpg)
 
 ## What's on it
 
-Firelight · Keystrokle · Order Up · Afterimage · Hearts · Pastra · Poker Simulator · Handicap Duel · Hex Balance · Knight Checkers · Remorse Chess · Cooldown Chess, plus Floorwise under Tools.
+Firelight · Keystrokle · Order Up · Afterimage · Hearts · Pastra · Poker Simulator · Handicap Duel · Hex Balance · Knight Checkers, the **Chess Variants** tile (Chess · Diplomatic Chess · Amnesia Chess · Remorse Chess · Cooldown Chess), plus Floorwise under Tools.
+
+A family of variants shows as one tile that opens a picker page (`/chess/`) with a card per variant. How families work, and the plan for Poker Variants, is in [docs/FAMILIES.md](docs/FAMILIES.md).
 
 Each card has a real screenshot, a one-line pitch, tags and a Play button that opens the game on this site. Features: a rotating featured banner, tag filters, search, "Surprise me", a "Jump back in" row (stored only in your browser), and an install button. Inside the installed arcade app, games show a small "◂ Arcade" pill to get back.
 
@@ -32,7 +34,7 @@ To ship a game update: `node scripts/pins.mjs` lists pinned vs latest commits; `
 | Firelight | Its service worker only deletes its own caches (it used to clear every cache on the site) and recognises the music path under a sub-path. |
 | Keystrokle | Share text links to `/play/keystrokle/`, not the bare domain. |
 
-They're harmless at a site root too, so they can be moved into the game repos whenever those projects want.
+They're harmless at a site root too, so they can be moved into the game repos whenever those projects want. Games copied from `chess-starter` or `poker-starter` need no patches; those starters already support a sub-path.
 
 **Overlays** (`overlays/<id>/`) add files to a built game: the app manifest and icons for installable games, made by `node scripts/game-apps.mjs` from each game's own favicon.
 
@@ -47,7 +49,7 @@ They're harmless at a site root too, so they can be moved into the game repos wh
 2. Add a 640×400 screenshot at `public/thumbs/new-game.webp` (`node scripts/shoot.mjs new-game` takes one from `url`; convert with `ffmpeg -i shots/new-game.png -vf scale=640:400 public/thumbs/new-game.webp`).
 3. `node scripts/build.mjs new-game`, serve, and run `node scripts/verify-live.mjs http://localhost:5340`. Fix anything that assumes the site root with a patch.
 
-Fields: `section` is `games` or `tools`; `status` is `live` or `broken` (shown with a "Down right now" label); `featured: true` puts it first in the banner; `installable: true` shows a "Works offline" badge; `pwa` is `own` (the game ships its own manifest and worker) or `arcade` (the build adds them); `source.kind` is `vite` or `static`; `source.env` passes build-time variables. `url` is the game's original site, used only for screenshots.
+Fields: `section` is `games` or `tools`; `family` and `twist` put a game under a family tile (see [docs/FAMILIES.md](docs/FAMILIES.md)); `status` is `live` or `broken` (shown with a "Down right now" label); `featured: true` puts it first in the banner; `installable: true` shows a "Works offline" badge; `pwa` is `own` (the game ships its own manifest and worker) or `arcade` (the build adds them); `source.kind` is `vite` or `static`; `source.env` passes build-time variables. `url` is the game's original site, used only for screenshots.
 
 ## Install as an app
 
@@ -70,7 +72,7 @@ node scripts/serve.mjs 5340    # serves dist/, with the same fallbacks as vercel
 
 ## Verification
 
-- `node scripts/verify-live.mjs [url]` checks a local or live build: every card points at this site's `/play/<id>/`; every game loads from its card with a title, visible text, no page errors and no failed requests; the chess games' in-game routes stay under their path and a deep link reloads; the hub and the four installable games report no installability errors, register a worker scoped to their path, and reload with the network off.
+- `node scripts/verify-live.mjs [url]` checks a local or live build: every card points at this site's `/play/<id>/`; family tiles open a picker that lists exactly their members, and every game has a card somewhere; every game loads from its card with a title, visible text, no page errors and no failed requests; the chess games' in-game routes stay under their path and a deep link reloads; the hub and the seven installable games report no installability errors, register a worker scoped to their path, and reload with the network off.
 - `node scripts/check.mjs [url]` loads the hub at desktop (1440 px) and phone (390 px) width and checks for sideways scrolling and errors.
 - Not tested: clicking Install and pinning by hand (automation can't click the browser's install prompt), Safari and iPhone, Firefox, real phones and Chromebooks, screen readers.
 

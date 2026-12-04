@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "games": [
     {
       "id": "firelight",
@@ -206,6 +206,75 @@
       }
     },
     {
+      "id": "chess",
+      "name": "Chess",
+      "section": "games",
+      "url": "https://chess-starter.vercel.app",
+      "repo": "https://github.com/Zach-Shirley/chess-starter",
+      "pitch": "The classic, on a cinematic board. Three bot strengths, or a friend on the same screen.",
+      "twist": "The classic, on a cinematic board. Three bot strengths, or a friend on the same screen.",
+      "tags": [
+        "strategy",
+        "bots"
+      ],
+      "accent": "#d9b26a",
+      "status": "live",
+      "family": "chess-variants",
+      "installable": true,
+      "play": "/play/chess/",
+      "source": {
+        "kind": "vite",
+        "ref": "c3c7979375a330cf89e28a1e1b8776d800bebef7"
+      },
+      "pwa": "own"
+    },
+    {
+      "id": "diplomatic-chess",
+      "name": "Diplomatic Chess",
+      "section": "games",
+      "url": "https://diplomatic-chess.vercel.app",
+      "repo": "https://github.com/Zach-Shirley/diplomatic-chess",
+      "pitch": "Your king is an untouchable diplomat. Walk it to the far rank with your queen beside it to win.",
+      "twist": "Your king is an untouchable diplomat. Walk it to the far rank with your queen beside it to win.",
+      "tags": [
+        "strategy",
+        "bots"
+      ],
+      "accent": "#4fa3ff",
+      "status": "live",
+      "family": "chess-variants",
+      "installable": true,
+      "play": "/play/diplomatic-chess/",
+      "source": {
+        "kind": "vite",
+        "ref": "1767506fee5606eec652a0e9c76990b790a0f182"
+      },
+      "pwa": "own"
+    },
+    {
+      "id": "amnesia-chess",
+      "name": "Amnesia Chess",
+      "section": "games",
+      "url": "https://amnesia-chess.vercel.app",
+      "repo": "https://github.com/Zach-Shirley/amnesia-chess",
+      "pitch": "You forget your opponent's last move: you see the real one and a decoy, and find out which was real a turn later.",
+      "twist": "You forget your opponent's last move: you see the real one and a decoy, and find out which was real a turn later.",
+      "tags": [
+        "strategy",
+        "bots"
+      ],
+      "accent": "#36d1c4",
+      "status": "live",
+      "family": "chess-variants",
+      "installable": true,
+      "play": "/play/amnesia-chess/",
+      "source": {
+        "kind": "vite",
+        "ref": "ffe1e7b4c10d2b616b89e8a430a1402dea30d3a9"
+      },
+      "pwa": "own"
+    },
+    {
       "id": "remorse-chess",
       "name": "Remorse Chess",
       "section": "games",
@@ -223,7 +292,9 @@
       "source": {
         "kind": "vite",
         "ref": "c823b94ff6063c9628845d812bfb75d014ab83fd"
-      }
+      },
+      "family": "chess-variants",
+      "twist": "Every capture weighs on the piece that made it: it may turn pacifist, freeze, or hunger for more."
     },
     {
       "id": "cooldown-chess",
@@ -243,7 +314,9 @@
       "source": {
         "kind": "vite",
         "ref": "6e19ea4399aa03f95db7d01aaa075b6725af9605"
-      }
+      },
+      "family": "chess-variants",
+      "twist": "No turns. Move any piece whose cooldown is ready; first to take the king wins."
     },
     {
       "id": "floorwise",
@@ -263,6 +336,29 @@
         "kind": "vite",
         "ref": "fc23cce1856572653b05feafd50d1c307fdcfd5e"
       }
+    }
+  ],
+  "families": [
+    {
+      "id": "chess-variants",
+      "name": "Chess Variants",
+      "section": "games",
+      "page": "/chess/",
+      "pitch": "Five takes on chess, from the classic to a king who can't be captured and a turn you can't remember.",
+      "tags": [
+        "strategy",
+        "multiplayer",
+        "bots"
+      ],
+      "accent": "#d9b26a",
+      "thumb": "/thumbs/chess-variants.webp",
+      "members": [
+        "chess",
+        "diplomatic-chess",
+        "amnesia-chess",
+        "remorse-chess",
+        "cooldown-chess"
+      ]
     }
   ]
 }

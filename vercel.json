@@ -15,6 +15,18 @@
     {
       "source": "/play/cooldown-chess/:path*",
       "destination": "/play/cooldown-chess/index.html"
+    },
+    {
+      "source": "/play/chess/:path*",
+      "destination": "/play/chess/index.html"
+    },
+    {
+      "source": "/play/diplomatic-chess/:path*",
+      "destination": "/play/diplomatic-chess/index.html"
+    },
+    {
+      "source": "/play/amnesia-chess/:path*",
+      "destination": "/play/amnesia-chess/index.html"
     }
   ],
   "headers": [

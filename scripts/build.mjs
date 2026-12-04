@@ -1,6 +1,7 @@
 // Builds the whole arcade into dist/:
 //   dist/              the hub (copied from public/)
 //   dist/play/<id>/    each game, built from its own GitHub repo at the commit pinned in games.json
+//   dist/<family>/     a picker page per family of variants (e.g. /chess/)
 //
 // Per game: fetch the pinned commit into a cache, apply patches/<id>/*.patch, install, build with
 // base /play/<id>/, copy overlays/<id>/ on top (PWA manifest, service worker, icons), and inject the
@@ -159,14 +160,25 @@ function injectArcade(g, out) {
   fs.writeFileSync(file, html);
 }
 
+// One picker page per family in games.json (e.g. dist/chess/index.html), from templates/family.html.
+// The page itself is static; app.js fills in the variant cards from games.json.
+function writeFamilyPages() {
+  const tpl = fs.readFileSync(path.join(ROOT, 'templates', 'family.html'), 'utf8');
+  const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  for (const f of registry.families || []) {
+    if (!/^\/[a-z0-9-]+\/$/.test(f.page)) throw new Error(`family ${f.id}: page must look like /name/, got ${f.page}`);
+    const html = tpl.replaceAll('__ID__', esc(f.id)).replaceAll('__NAME__', esc(f.name))
+      .replaceAll('__PITCH__', esc(f.pitch)).replaceAll('__THUMB__', esc(f.thumb || ''));
+    fs.mkdirSync(path.join(DIST, f.page), { recursive: true });
+    fs.writeFileSync(path.join(DIST, f.page, 'index.html'), html);
+  }
+}
+
 async function main() {
   const t0 = Date.now();
-  if (!only.length) {
-    fs.rmSync(DIST, { recursive: true, force: true });
-    copyDir(path.join(ROOT, 'public'), DIST);
-  } else {
-    copyDir(path.join(ROOT, 'public'), DIST);
-  }
+  if (!only.length) fs.rmSync(DIST, { recursive: true, force: true });
+  copyDir(path.join(ROOT, 'public'), DIST);
+  writeFamilyPages();
   fs.mkdirSync(CACHE, { recursive: true });
   const queue = [...games];
   const n = Math.max(1, +process.env.ARCADE_CONCURRENCY || 3);

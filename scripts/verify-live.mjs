@@ -1,5 +1,6 @@
 // End-to-end check of the arcade, local or live:  node scripts/verify-live.mjs [url]
-// 1. Every card on the hub points at this site's /play/<id>/ (no other domains).
+// 1. Every card on the hub points at this site's /play/<id>/ (no other domains); family tiles open their
+//    picker page, which lists exactly the family's members, and every game in games.json has a card somewhere.
 // 2. Every game page loads from the card: title, visible text, no page errors, no failed same-origin requests.
 // 3. Chess games: in-app navigation stays under /play/<id>/, and a deep link reloads correctly.
 // 4. Installable games and the hub: Chrome reports no installability errors, and they reload with the network off.
@@ -18,10 +19,36 @@ async function freshContext() { return b.newContext({ viewport: { width: 1440, h
 {
   const ctx = await freshContext();
   const page = await ctx.newPage();
+  const reg = await (await fetch(base + '/games.json')).json();
   await page.goto(base + '/', { waitUntil: 'networkidle' });
-  const cards = await page.$$eval('.card', cs => cs.map(c => ({ id: c.dataset.id, href: c.querySelector('.play').href, target: c.querySelector('.play').target })));
-  console.log(`hub: ${cards.length} cards`);
-  for (const c of cards) {
+  const read = () => page.$$eval('.card', cs => cs.map(c => ({ id: c.dataset.id, family: c.classList.contains('family'), href: c.querySelector('.play').href })));
+  const hubCards = await read();
+  console.log(`hub: ${hubCards.length} cards (${hubCards.filter(c => c.family).length} family tiles)`);
+  // Every game card to click, with the page it sits on: the hub, or a family's picker page.
+  const targets = [];
+  for (const c of hubCards) {
+    if (!c.family) { targets.push({ ...c, from: base + '/' }); continue; }
+    const fam = reg.families.find(f => f.id === c.id);
+    const u = new URL(c.href);
+    if (u.origin !== origin || u.pathname !== fam?.page) { bad(c.id, 'family tile points at', c.href); continue; }
+    const errs = []; const onErr = e => errs.push(e.message.slice(0, 140));
+    page.on('pageerror', onErr);
+    await page.click(`.card[data-id="${c.id}"] .play`);
+    await page.waitForLoadState('networkidle').catch(() => {});
+    await page.waitForSelector('#games .card', { timeout: 10000 }).catch(() => {});
+    page.off('pageerror', onErr);
+    const members = await read();
+    await page.screenshot({ path: `shots/verify/family-${c.id}.png`, fullPage: true });
+    console.log(`${c.id.padEnd(16)} ${u.pathname.padEnd(26)} picker with ${members.length} variants: ${members.map(m => m.id).join(', ')}`);
+    if (JSON.stringify(members.map(m => m.id)) !== JSON.stringify(fam.members)) bad(c.id, 'picker shows', members.map(m => m.id), 'expected', fam.members);
+    if (errs.length) bad(c.id, 'picker page errors:', errs);
+    for (const m of members) targets.push({ ...m, from: c.href });
+    await page.goto(base + '/', { waitUntil: 'networkidle' });
+  }
+  const listed = new Set(targets.map(t => t.id));
+  for (const g of reg.games) if (!listed.has(g.id)) bad(g.id, 'no card for this game on the hub or a picker');
+  for (const c of targets) {
+    if (page.url() !== c.from) { await page.goto(c.from, { waitUntil: 'networkidle' }); await page.waitForSelector('#games .card').catch(() => {}); }
     if (new URL(c.href).origin !== origin || !new URL(c.href).pathname.startsWith(`/play/${c.id}/`)) bad(c.id, 'card points off-site:', c.href);
     const errs = [], failed = [];
     const onErr = e => errs.push(e.message.slice(0, 140));
@@ -40,13 +67,12 @@ async function freshContext() { return b.newContext({ viewport: { width: 1440, h
     if (errs.length) bad(c.id, 'page errors:', errs);
     if (failed.length) bad(c.id, 'failed requests:', failed);
     page.off('pageerror', onErr); page.off('response', onResp);
-    await page.goto(base + '/', { waitUntil: 'networkidle' });
   }
   await ctx.close();
 }
 
 // 3
-for (const id of ['knight-checkers', 'remorse-chess', 'cooldown-chess']) {
+for (const id of ['knight-checkers', 'remorse-chess', 'cooldown-chess', 'chess', 'diplomatic-chess', 'amnesia-chess']) {
   const ctx = await freshContext();
   const page = await ctx.newPage();
   await page.goto(`${base}/play/${id}/`, { waitUntil: 'networkidle' });
@@ -65,7 +91,7 @@ for (const id of ['knight-checkers', 'remorse-chess', 'cooldown-chess']) {
 }
 
 // 4
-for (const id of ['', 'firelight', 'keystrokle', 'order-up', 'afterimage']) {
+for (const id of ['', 'firelight', 'keystrokle', 'order-up', 'afterimage', 'chess', 'diplomatic-chess', 'amnesia-chess']) {
   const ctx = await freshContext();
   const page = await ctx.newPage();
   const url = id ? `${base}/play/${id}/` : `${base}/`;

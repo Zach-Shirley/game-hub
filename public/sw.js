@@ -1,7 +1,7 @@
 // Foundry Arcade hub service worker. Scope is the whole site, but it only handles the hub's own
 // files: games under /play/ are left alone (installable games have their own workers scoped to
 // /play/<id>/), and it only ever deletes its own "arcade-" caches.
-const VERSION = 'arcade-v3';
+const VERSION = 'arcade-v4';
 const SHELL = ['/', '/index.html', '/style.css', '/app.js', '/games.json', '/manifest.webmanifest', '/icons/icon.svg', '/icons/icon-192.png', '/arcade/game.js'];
 
 self.addEventListener('install', e => {
