@@ -211,9 +211,10 @@ a.ghost { text-decoration: none; display: inline-flex; align-items: center; gap:
 .shelf.cat h2 { font-size: clamp(20px, 2.2vw, 24px); margin-bottom: 4px; padding-left: 14px; border-left: 4px solid var(--red); line-height: 1.15; }
 .cat-blurb { margin: 0 0 16px 18px; color: var(--muted); font-size: 14px; }
 @media (max-width: 820px) {
-  .chips { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 6px; margin: 0 -4px; scrollbar-width: thin; }
+  .chips { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 6px; min-width: 0; max-width: 100%; scrollbar-width: thin; }
   .chips a.chip { flex: none; }
-  .controls { flex-direction: column; align-items: stretch; }
+  .controls { flex-direction: column; align-items: stretch; min-width: 0; }
+  .controls > * { min-width: 0; max-width: 100%; }
   .shelf.cat { margin-top: 34px; }
 }
 .dots[hidden] { display: none; }
