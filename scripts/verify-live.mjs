@@ -3,11 +3,12 @@
 //    picker page, which lists exactly the family's members, and every game in games.json has a card somewhere.
 // 2. Every game page loads from the card: title, visible text, no page errors, no failed same-origin requests.
 // 3. Chess games: in-app navigation stays under /play/<id>/, and a deep link reloads correctly.
-// 4. Installable games and the hub: Chrome reports no installability errors, and they reload with the network off.
+// 4. Every game marked installable in games.json, and the hub: Chrome reports no installability errors, and they reload with the network off.
 import { chromium } from 'playwright';
 import fs from 'node:fs';
 const base = (process.argv[2] || 'https://foundry-arcade.vercel.app').replace(/\/$/, '');
 const origin = new URL(base).origin;
+const reg = await (await fetch(base + '/games.json')).json();
 fs.mkdirSync('shots/verify', { recursive: true });
 const b = await chromium.launch();
 let problems = 0;
@@ -19,7 +20,6 @@ async function freshContext() { return b.newContext({ viewport: { width: 1440, h
 {
   const ctx = await freshContext();
   const page = await ctx.newPage();
-  const reg = await (await fetch(base + '/games.json')).json();
   await page.goto(base + '/', { waitUntil: 'networkidle' });
   const read = () => page.$$eval('.card', cs => cs.map(c => ({ id: c.dataset.id, family: c.classList.contains('family'), href: c.querySelector('.play').href })));
   const hubCards = await read();
@@ -91,7 +91,7 @@ for (const id of ['knight-checkers', 'remorse-chess', 'cooldown-chess', 'chess',
 }
 
 // 4
-for (const id of ['', 'firelight', 'keystrokle', 'order-up', 'afterimage', 'chess', 'diplomatic-chess', 'amnesia-chess']) {
+for (const id of reg.games.filter(g => g.installable).map(g => g.id).concat('').sort()) {
   const ctx = await freshContext();
   const page = await ctx.newPage();
   const url = id ? `${base}/play/${id}/` : `${base}/`;

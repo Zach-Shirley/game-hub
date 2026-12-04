@@ -18,6 +18,9 @@ To install: open the game on the arcade in Chrome or Edge, then click the instal
 | Order Up | Yes | `"pwa": "arcade"` |
 | Afterimage | Yes | `"pwa": "arcade"` |
 | Chess, Diplomatic Chess, Amnesia Chess | Yes | Their own manifest and worker from the chess-starter template: relative paths, caches named by scope, storage keys prefixed by variant id. No patches. |
+| Texas Hold'em, Joker Hold'em, Communist Poker, Split or Steal Poker | Yes | Their own manifest and worker from the poker-starter template (cache names carry the package name and base; storage keyed by variant id). No patches. |
+| Spades, Lanternfall | Yes | Their own manifest and worker (scope-relative; caches prefixed by game). Online rooms need the network; bots work offline. No patches. |
+| Smelt, Driftstack, Plummet, Lanternwick | Yes | Their own manifest and a generated worker that precaches the build (caches prefixed by game id). No patches. |
 | The arcade itself | Yes | `public/manifest.webmanifest` + `public/sw.js` (hub pages only; it ignores `/play/`) |
 
 The other games run on the arcade but aren't installable yet. To make one installable: add `"pwa": "arcade"` to its entry, run `node scripts/build.mjs <id>` then `node scripts/game-apps.mjs` (makes the manifest and icons from its favicon), rebuild, and check with `node scripts/verify-live.mjs`. Good next candidates: Pastra, Poker Simulator, Hex Balance (bots work offline). Online modes still need the internet.

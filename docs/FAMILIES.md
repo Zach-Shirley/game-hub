@@ -2,7 +2,7 @@
 
 Some games come in families: one starter repo and several variants, each its own repo and its own site. The hub shows a family as **one tile** that opens a **picker page** with a card per variant. Every variant still plays at its own `/play/<id>/` like any other game.
 
-Live now: **Chess Variants** at `/chess/` (Chess, Diplomatic Chess, Amnesia Chess, Remorse Chess, Cooldown Chess). Knight Checkers stays a separate card.
+Live now: **Chess Variants** at `/chess/` (Chess, Diplomatic Chess, Amnesia Chess, Remorse Chess, Cooldown Chess; Knight Checkers stays a separate card) and **Poker Variants** at `/poker/`.
 
 ## How it works
 
@@ -24,26 +24,8 @@ Live now: **Chess Variants** at `/chess/` (Chess, Diplomatic Chess, Amnesia Ches
 
 Repos copied from `chess-starter` or `poker-starter` need no patches: they take `--base`, use relative manifests, name their caches by scope and prefix their storage keys with the variant id. Rename the variant id when copying a starter, or two variants share saves.
 
-## Plan: Poker Variants (batch 2)
+## Poker Variants
 
-Same pattern, no new code:
+Live since 2026-12-03 at `/poker/` (the picker path doesn't clash with Poker Simulator's `/play/poker/`). Members, in picker order: Texas Hold'em (`holdem`, built from `poker-starter`), Joker Hold'em, Communist Poker, Split or Steal Poker, and Poker Simulator as the coach and trainer entry. None needed patches.
 
-| Field | Value |
-| --- | --- |
-| family id | `poker-variants` |
-| page | `/poker-variants/` (`/play/poker/` is already Poker Simulator, so the picker gets a distinct path) |
-| members | `holdem` (from `poker-starter`, shown as "Texas Hold'em"), `joker-holdem`, `communist-poker`, `split-or-steal` |
-| tags | `card`, `bots` (plus `multiplayer` if any variant ships online play) |
-
-Steps when the repos exist:
-
-1. For each repo: pin it (`source.kind: "vite"`, `pwa: "own"`, `installable: true` if it keeps the starter's worker), give it a `twist`, take a thumbnail.
-2. Add the `poker-variants` family and run `node scripts/family-thumb.mjs poker-variants`.
-3. Add each variant to the offline list in `verify-live.mjs` if it is installable.
-4. Build, verify locally, push, verify live.
-
-Checked 2026-12-03: `poker-starter` already builds under a sub-path, writes its own scoped offline worker, and keys its settings storage per game name.
-
-**Open question for Zach:** Poker Simulator (No-Limit Hold'em with a coach) is not a starter copy. The plan keeps it as its own card. It could join the family as a fifth tile if he would rather have all poker in one place.
-
-**Later standalone cards:** Spades and Lanternfall (the Catan-style game) are normal entries with no `family`.
+Spades, Lanternfall, Smelt, Driftstack, Plummet and Lanternwick are standalone cards (no `family`).

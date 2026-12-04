@@ -4,15 +4,15 @@
 
 **Live:** https://foundry-arcade.vercel.app
 
-**Status:** live. All 16 games are built into this site and play at `/play/<game>/`. Firelight, Keystrokle, Order Up, Afterimage, Chess, Diplomatic Chess and Amnesia Chess install as apps and work offline. Planned: a custom domain and a shared high-score backend ([docs/API.md](docs/API.md)). "Foundry Arcade" is a working name.
+**Status:** live. All 26 games are built into this site and play at `/play/<game>/`. 17 of them install as their own apps and work offline (every game except Hearts, Pastra, Poker Simulator, Handicap Duel, Hex Balance, the Knight/Remorse/Cooldown chess games and Floorwise). Planned: a custom domain and a shared high-score backend ([docs/API.md](docs/API.md)). "Foundry Arcade" is a working name.
 
 ![The hub: a featured-game banner, tag filters and a grid of game cards](docs/hub.jpg)
 
 ## What's on it
 
-Firelight · Keystrokle · Order Up · Afterimage · Hearts · Pastra · Poker Simulator · Handicap Duel · Hex Balance · Knight Checkers, the **Chess Variants** tile (Chess · Diplomatic Chess · Amnesia Chess · Remorse Chess · Cooldown Chess), plus Floorwise under Tools.
+Firelight · Keystrokle · Order Up · Afterimage · Hearts · Pastra · Handicap Duel · Hex Balance · Knight Checkers · Spades · Lanternfall · Smelt · Driftstack · Plummet · Lanternwick, the **Poker Variants** tile (Texas Hold'em · Joker Hold'em · Communist Poker · Split or Steal Poker · Poker Simulator), the **Chess Variants** tile (Chess · Diplomatic Chess · Amnesia Chess · Remorse Chess · Cooldown Chess), plus Floorwise under Tools. The **arcade** filter picks out the quick games (Order Up, Smelt, Driftstack, Plummet, Lanternwick).
 
-A family of variants shows as one tile that opens a picker page (`/chess/`) with a card per variant. How families work, and the plan for Poker Variants, is in [docs/FAMILIES.md](docs/FAMILIES.md).
+A family of variants shows as one tile that opens a picker page (`/poker/`, `/chess/`) with a card per variant. How families work, and the plan for Poker Variants, is in [docs/FAMILIES.md](docs/FAMILIES.md).
 
 Each card has a real screenshot, a one-line pitch, tags and a Play button that opens the game on this site. Features: a rotating featured banner, tag filters, search, "Surprise me", a "Jump back in" row (stored only in your browser), and an install button. Inside the installed arcade app, games show a small "◂ Arcade" pill to get back.
 
@@ -34,7 +34,7 @@ To ship a game update: `node scripts/pins.mjs` lists pinned vs latest commits; `
 | Firelight | Its service worker only deletes its own caches (it used to clear every cache on the site) and recognises the music path under a sub-path. |
 | Keystrokle | Share text links to `/play/keystrokle/`, not the bare domain. |
 
-They're harmless at a site root too, so they can be moved into the game repos whenever those projects want. Games copied from `chess-starter` or `poker-starter` need no patches; those starters already support a sub-path.
+They're harmless at a site root too, so they can be moved into the game repos whenever those projects want. Games built since the hub launched (the chess and poker starters and their variants, Spades, Lanternfall, Smelt, Driftstack, Plummet, Lanternwick) need no patches: they take `--base` and ship their own scoped offline workers.
 
 **Overlays** (`overlays/<id>/`) add files to a built game: the app manifest and icons for installable games, made by `node scripts/game-apps.mjs` from each game's own favicon.
 
@@ -59,6 +59,7 @@ In Chrome or Edge, open the arcade and click **Install app** in the top bar. For
 
 Bot, solo, hot-seat and same-screen modes need no server. Online modes still connect to outside services:
 
+- Spades and Lanternfall rooms use their own Render servers (`spades-server-qm2i`, `lanternfall-server-rncg`), which already list `https://foundry-arcade.vercel.app` in `CLIENT_ORIGINS`, so both the WebSocket and the fallback connection work from the arcade.
 - Hearts, Knight Checkers, Remorse Chess and Cooldown Chess rooms use each game's own Render server (`*.onrender.com`; the free tier sleeps, so the first connection can take up to a minute). Rooms work from the arcade (tested 2026-12-02) because these games connect over WebSocket first, which the servers' allowed-origin list (`CLIENT_ORIGINS`) doesn't restrict. Their fallback connection (HTTP long-polling, used when a network blocks WebSockets) would be refused, because the list doesn't include the arcade yet. Adding `https://foundry-arcade.vercel.app` to `CLIENT_ORIGINS` closes that gap.
 - Handicap Duel and Hex Balance online use the public PeerJS broker, which accepts any site.
 
@@ -72,7 +73,7 @@ node scripts/serve.mjs 5340    # serves dist/, with the same fallbacks as vercel
 
 ## Verification
 
-- `node scripts/verify-live.mjs [url]` checks a local or live build: every card points at this site's `/play/<id>/`; family tiles open a picker that lists exactly their members, and every game has a card somewhere; every game loads from its card with a title, visible text, no page errors and no failed requests; the chess games' in-game routes stay under their path and a deep link reloads; the hub and the seven installable games report no installability errors, register a worker scoped to their path, and reload with the network off.
+- `node scripts/verify-live.mjs [url]` checks a local or live build: every card points at this site's `/play/<id>/`; family tiles open a picker that lists exactly their members, and every game has a card somewhere; every game loads from its card with a title, visible text, no page errors and no failed requests; the chess games' in-game routes stay under their path and a deep link reloads; the hub and every game marked `installable` report no installability errors, register a worker scoped to their path, and reload with the network off.
 - `node scripts/check.mjs [url]` loads the hub at desktop (1440 px) and phone (390 px) width and checks for sideways scrolling and errors.
 - Not tested: clicking Install and pinning by hand (automation can't click the browser's install prompt), Safari and iPhone, Firefox, real phones and Chromebooks, screen readers.
 

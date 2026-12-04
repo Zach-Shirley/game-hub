@@ -1,6 +1,6 @@
 // Foundry Arcade: everything on the page is driven by games.json.
 const $ = (s, r = document) => r.querySelector(s);
-const FILTER_TAGS = ['all', 'daily', 'multiplayer', 'card', 'memory', 'horror', 'strategy', 'physics'];
+const FILTER_TAGS = ['all', 'arcade', 'daily', 'multiplayer', 'card', 'memory', 'horror', 'strategy', 'physics'];
 
 // Launched as the installed hub app: remember it for this window so game pages can show a way back.
 try { if (new URLSearchParams(location.search).get('source') === 'pwa') sessionStorage.setItem('arcade:hub-app', '1'); } catch { /* storage blocked */ }

@@ -127,6 +127,98 @@
       }
     },
     {
+      "id": "holdem",
+      "name": "Texas Hold'em",
+      "section": "games",
+      "url": "https://poker-starter.vercel.app",
+      "repo": "https://github.com/Zach-Shirley/poker-starter",
+      "pitch": "The classic: No-Limit Hold'em for 2 to 6 seats against bots or friends on one screen.",
+      "tags": [
+        "card",
+        "bots"
+      ],
+      "accent": "#2ecc71",
+      "status": "live",
+      "installable": true,
+      "play": "/play/holdem/",
+      "source": {
+        "kind": "vite",
+        "ref": "0d80ba11d823a00cc04db0b37f919218c178e725"
+      },
+      "pwa": "own",
+      "family": "poker-variants",
+      "twist": "The classic: No-Limit Hold'em for 2 to 6 seats against bots or friends on one screen."
+    },
+    {
+      "id": "joker-holdem",
+      "name": "Joker Hold'em",
+      "section": "games",
+      "url": "https://joker-holdem.vercel.app",
+      "repo": "https://github.com/Zach-Shirley/joker-holdem",
+      "pitch": "One wild Joker in the deck, and five of a kind beats a royal flush.",
+      "tags": [
+        "card",
+        "bots"
+      ],
+      "accent": "#c86bff",
+      "status": "live",
+      "installable": true,
+      "play": "/play/joker-holdem/",
+      "source": {
+        "kind": "vite",
+        "ref": "a34af73908e5cdf2201b129397be3d5bdcd6d5ad"
+      },
+      "pwa": "own",
+      "family": "poker-variants",
+      "twist": "One wild Joker in the deck, and five of a kind beats a royal flush."
+    },
+    {
+      "id": "communist-poker",
+      "name": "Communist Poker",
+      "section": "games",
+      "url": "https://communist-poker.vercel.app",
+      "repo": "https://github.com/Zach-Shirley/communist-poker",
+      "pitch": "The chip leader is taxed 20% into the next pot, so nobody stays rich for long.",
+      "tags": [
+        "card",
+        "bots"
+      ],
+      "accent": "#ff3b3b",
+      "status": "live",
+      "installable": true,
+      "play": "/play/communist-poker/",
+      "source": {
+        "kind": "vite",
+        "ref": "aedd352983572e12cfa8a6419440de60107bfb11"
+      },
+      "pwa": "own",
+      "family": "poker-variants",
+      "twist": "The chip leader is taxed 20% into the next pot, so nobody stays rich for long."
+    },
+    {
+      "id": "split-or-steal-poker",
+      "name": "Split or Steal Poker",
+      "section": "games",
+      "url": "https://split-or-steal-poker.vercel.app",
+      "repo": "https://github.com/Zach-Shirley/split-or-steal-poker",
+      "pitch": "Heads-up on the river, you each secretly pick SPLIT or STEAL before the showdown.",
+      "tags": [
+        "card",
+        "bots"
+      ],
+      "accent": "#ffb627",
+      "status": "live",
+      "installable": true,
+      "play": "/play/split-or-steal-poker/",
+      "source": {
+        "kind": "vite",
+        "ref": "a0677a89f82b407e5ab270be16cf1d030fecdef9"
+      },
+      "pwa": "own",
+      "family": "poker-variants",
+      "twist": "Heads-up on the river, you each secretly pick SPLIT or STEAL before the showdown."
+    },
+    {
       "id": "poker",
       "name": "Poker Simulator",
       "section": "games",
@@ -144,7 +236,9 @@
       "source": {
         "kind": "vite",
         "ref": "1608e67ff5c7c2e0cfc5d909b7ce4eca39dfdcee"
-      }
+      },
+      "family": "poker-variants",
+      "twist": "The trainer: Hold'em against up to eight bots, with a coach that grades every move you make."
     },
     {
       "id": "handicap-duel",
@@ -204,6 +298,134 @@
         "kind": "vite",
         "ref": "dbd28e34326d2e39a2d58e04b3b81f659cf24da3"
       }
+    },
+    {
+      "id": "spades",
+      "name": "Spades",
+      "section": "games",
+      "url": "https://spades-iota-liard.vercel.app",
+      "repo": "https://github.com/Zach-Shirley/spades",
+      "pitch": "The classic partnership card game, with nil, blind nil and bags. Smart bots offline, or friends online.",
+      "tags": [
+        "card",
+        "multiplayer",
+        "bots"
+      ],
+      "accent": "#5b8cff",
+      "status": "live",
+      "installable": true,
+      "play": "/play/spades/",
+      "source": {
+        "kind": "vite",
+        "ref": "2eee8af475642f82b69639a16aecb94514353c1e"
+      },
+      "pwa": "own"
+    },
+    {
+      "id": "lanternfall",
+      "name": "Lanternfall",
+      "section": "games",
+      "url": "https://lanternfall-seven.vercel.app",
+      "repo": "https://github.com/Zach-Shirley/lanternfall",
+      "pitch": "Settle, trade and build across a dark archipelago. Play bots, friends on one screen, or online.",
+      "tags": [
+        "strategy",
+        "multiplayer",
+        "bots"
+      ],
+      "accent": "#ffa53d",
+      "status": "live",
+      "installable": true,
+      "play": "/play/lanternfall/",
+      "source": {
+        "kind": "vite",
+        "ref": "d34a44ad33f8bac35fbadfc23a43fb36aa0e9a87"
+      },
+      "pwa": "own"
+    },
+    {
+      "id": "smelt",
+      "name": "Smelt",
+      "section": "games",
+      "url": "https://smelt-forge.vercel.app",
+      "repo": "https://github.com/Zach-Shirley/smelt",
+      "pitch": "Slide glowing ingots together on the anvil and fuse them up the metal ladder, from Tin to Sunsteel.",
+      "tags": [
+        "arcade",
+        "puzzle"
+      ],
+      "accent": "#ff7a2e",
+      "status": "live",
+      "installable": true,
+      "play": "/play/smelt/",
+      "source": {
+        "kind": "vite",
+        "ref": "ee5c705b30c61e58e24fdbeb3a967a89ce4bf135"
+      },
+      "pwa": "own"
+    },
+    {
+      "id": "driftstack",
+      "name": "Driftstack",
+      "section": "games",
+      "url": "https://driftstack.vercel.app",
+      "repo": "https://github.com/Zach-Shirley/driftstack",
+      "pitch": "Crystal shards drift down an ice cave. Fill solid rows to shatter them and set off avalanches.",
+      "tags": [
+        "arcade",
+        "puzzle"
+      ],
+      "accent": "#5fd4ff",
+      "status": "live",
+      "installable": true,
+      "play": "/play/driftstack/",
+      "source": {
+        "kind": "vite",
+        "ref": "1266538c954927ead217433fc42a1e5c7d27760c"
+      },
+      "pwa": "own"
+    },
+    {
+      "id": "plummet",
+      "name": "Plummet",
+      "section": "games",
+      "url": "https://plummet-orb.vercel.app",
+      "repo": "https://github.com/Zach-Shirley/plummet",
+      "pitch": "Steer a chrome orb down a neon canyon. Dodge pillars, jump gaps, hit ramps and grab sparks.",
+      "tags": [
+        "arcade",
+        "3d"
+      ],
+      "accent": "#ff3fa4",
+      "status": "live",
+      "installable": true,
+      "play": "/play/plummet/",
+      "source": {
+        "kind": "vite",
+        "ref": "6ac2f44fa037b39ffe9e9c6fab5014f8b0832ce3"
+      },
+      "pwa": "own"
+    },
+    {
+      "id": "lanternwick",
+      "name": "Lanternwick",
+      "section": "games",
+      "url": "https://lanternwick-game.vercel.app",
+      "repo": "https://github.com/Zach-Shirley/lanternwick",
+      "pitch": "Guide Wick, a little candle sprite, through a moonlit paper-lantern forest. Your light reveals hidden paths.",
+      "tags": [
+        "arcade",
+        "platformer"
+      ],
+      "accent": "#ffd36b",
+      "status": "live",
+      "installable": true,
+      "play": "/play/lanternwick/",
+      "source": {
+        "kind": "vite",
+        "ref": "17e4c75979132c01a2de46479c6f86aaa6dcd04c"
+      },
+      "pwa": "own"
     },
     {
       "id": "chess",
@@ -358,6 +580,27 @@
         "amnesia-chess",
         "remorse-chess",
         "cooldown-chess"
+      ]
+    },
+    {
+      "id": "poker-variants",
+      "name": "Poker Variants",
+      "section": "games",
+      "page": "/poker/",
+      "pitch": "Five tables of Hold'em: the classic, a wild Joker, a tax on the chip leader, a split-or-steal river, and a coach.",
+      "tags": [
+        "card",
+        "strategy",
+        "bots"
+      ],
+      "accent": "#2ecc71",
+      "thumb": "/thumbs/poker-variants.webp",
+      "members": [
+        "holdem",
+        "joker-holdem",
+        "communist-poker",
+        "split-or-steal-poker",
+        "poker"
       ]
     }
   ]
