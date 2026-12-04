@@ -4,13 +4,13 @@
 
 **Live:** https://foundry-arcade.vercel.app
 
-**Status:** live. All 42 games are built into this site and play at `/play/<game>/`. 33 of them install as their own apps and work offline (every game except Hearts, Pastra, Poker Simulator, Handicap Duel, Hex Balance, the Knight/Remorse/Cooldown chess games and Floorwise). Planned: a custom domain and a shared high-score backend ([docs/API.md](docs/API.md)). "Foundry Arcade" is a working name.
+**Status:** live. All 66 games are built into this site and play at `/play/<game>/`. 57 of them install as their own apps and work offline (every game except Hearts, Pastra, Poker Simulator, Handicap Duel, Hex Balance, the Knight/Remorse/Cooldown chess games and Floorwise). Planned: a custom domain and a shared high-score backend ([docs/API.md](docs/API.md)). "Foundry Arcade" is a working name.
 
 ![The hub: a featured-game banner, tag filters and a grid of game cards](docs/hub.jpg)
 
 ## What's on it
 
-Firelight · Keystrokle · Order Up · Afterimage · Hearts · Pastra · Handicap Duel · Hex Balance · Knight Checkers · Spades · Lanternfall · Smelt · Driftstack · Plummet · Lanternwick · Wyrmlet · Reefbreak · Kiteflight · Thin Ice · Cloudhopper · Tiertop, the **Poker Variants** tile (Texas Hold'em · Joker Hold'em · Communist Poker · Split or Steal Poker · Pot-Limit Omaha · Crazy Pineapple · Bounty Hold'em · Short Deck Hold'em · Poker Simulator), the **Chess Variants** tile (Chess · Diplomatic Chess · Amnesia Chess · Remorse Chess · Cooldown Chess · Chess 960 · King of the Hill · Three-Check · Atomic · Fog of War · Horde), plus Floorwise under Tools. The **arcade** filter picks out the quick games (Order Up, Smelt, Driftstack, Plummet, Lanternwick, Wyrmlet, Reefbreak, Kiteflight, Thin Ice, Cloudhopper, Tiertop).
+66 games, listed in `public/games.json`. Cards use plain genre names (Snake, Brick Breaker, Merge 2048, Hex Settlers, Solitaire, Space Cargo Trader…) with each game's own title as a small subtitle. Family tiles: **Poker Variants** (9 tables, including Poker Coach) and **Chess Variants** (12, from the classic to Dice Chess and Horde). Classic games (Checkers, Dominoes, Tic-Tac-Toe, Hangman, Solitaire, Cutthroat and Mirror Spades) sit beside Hearts, Spades and Pastra; filter chips pick out arcade, classic, puzzle, card, strategy and more. Floorwise (House Planner) is under Tools. Every game page has a small "← Arcade" pill back to the hub.
 
 A family of variants shows as one tile that opens a picker page (`/poker/`, `/chess/`) with a card per variant. How families work, and the plan for Poker Variants, is in [docs/FAMILIES.md](docs/FAMILIES.md).
 
@@ -34,7 +34,7 @@ To ship a game update: `node scripts/pins.mjs` lists pinned vs latest commits; `
 | Firelight | Its service worker only deletes its own caches (it used to clear every cache on the site) and recognises the music path under a sub-path. |
 | Keystrokle | Share text links to `/play/keystrokle/`, not the bare domain. |
 
-They're harmless at a site root too, so they can be moved into the game repos whenever those projects want. Games built since the hub launched (the chess and poker starters and their variants, Spades, Lanternfall and the arcade games) need no patches: they take `--base` and ship their own scoped offline workers.
+They're harmless at a site root too, so they can be moved into the game repos whenever those projects want. Games built since the hub launched (the chess and poker starters and their variants, Spades, Lanternfall and the arcade games) need no patches: they take `--base` and ship their own scoped offline workers. The one exception is Goose Clicker (`honk-empire`), whose worker cleared every cache on the site.
 
 **Overlays** (`overlays/<id>/`) add files to a built game: the app manifest and icons for installable games, made by `node scripts/game-apps.mjs` from each game's own favicon.
 
@@ -50,6 +50,8 @@ They're harmless at a site root too, so they can be moved into the game repos wh
 3. `node scripts/build.mjs new-game`, serve, and run `node scripts/verify-live.mjs http://localhost:5340`. Fix anything that assumes the site root with a patch.
 
 Fields: `section` is `games` or `tools`; `family` and `twist` put a game under a family tile (see [docs/FAMILIES.md](docs/FAMILIES.md)); `status` is `live` or `broken` (shown with a "Down right now" label); `featured: true` puts it first in the banner; `installable: true` shows a "Works offline" badge; `pwa` is `own` (the game ships its own manifest and worker) or `arcade` (the build adds them); `source.kind` is `vite` or `static`; `source.env` passes build-time variables. `url` is the game's original site, used only for screenshots.
+
+`name` is a plain genre name that says what the game is ("Snake", "Brick Breaker", "Hex Settlers"); `aka` keeps the game's own title as a small subtitle on the card. Don't use near-copies of trademarked titles. `back` places the "← Arcade" pill that the build adds to every game page (`{"pos": "tl|tr|bl|br|tc", "x": 0, "y": 50}`; offsets in px from that edge, default top-left). Check a new game with `node scripts/back-check.mjs http://localhost:5340 new-game`, which reports what sits under the pill on desktop and phone.
 
 ## Install as an app
 

@@ -51,6 +51,10 @@
     {
       "source": "/play/horde-chess/:path*",
       "destination": "/play/horde-chess/index.html"
+    },
+    {
+      "source": "/play/dice-chess/:path*",
+      "destination": "/play/dice-chess/index.html"
     }
   ],
   "headers": [

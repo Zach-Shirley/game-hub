@@ -197,3 +197,5 @@ a.ghost { text-decoration: none; display: inline-flex; align-items: center; gap:
 .family-head .kicker { font-size: 12px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--accent, var(--red)); }
 .family-head h1 { font-family: var(--display); font-weight: 800; font-size: clamp(32px, 5vw, 60px); line-height: 1; margin: 10px 0 12px; letter-spacing: -.02em; }
 .family-head p { color: var(--muted); font-size: clamp(15px, 1.4vw, 18px); max-width: 52ch; margin: 0; }
+/* Original game name, shown small under the plain genre name (games.json "aka"). */
+.body h3 .aka { display: block; margin-top: 3px; font-family: "Inter", system-ui, sans-serif; font-weight: 500; font-size: 12px; letter-spacing: .02em; color: var(--muted); }

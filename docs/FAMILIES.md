@@ -2,7 +2,7 @@
 
 Some games come in families: one starter repo and several variants, each its own repo and its own site. The hub shows a family as **one tile** that opens a **picker page** with a card per variant. Every variant still plays at its own `/play/<id>/` like any other game.
 
-Live now: **Chess Variants** at `/chess/` (Chess, Diplomatic, Amnesia, Remorse, Cooldown, Chess 960, King of the Hill, Three-Check, Atomic, Fog of War, Horde; Knight Checkers stays a separate card) and **Poker Variants** at `/poker/`.
+Live now: **Chess Variants** at `/chess/` (Chess, Diplomatic, Amnesia, Remorse, Cooldown, Chess 960, King of the Hill, Three-Check, Atomic, Fog of War, Horde, Dice Chess; Knight Checkers stays a separate card) and **Poker Variants** at `/poker/`.
 
 ## How it works
 

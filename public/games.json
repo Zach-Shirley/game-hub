@@ -3,7 +3,8 @@
   "games": [
     {
       "id": "firelight",
-      "name": "Firelight",
+      "name": "Night Watch Horror",
+      "aka": "Firelight",
       "section": "games",
       "url": "https://firelight-topaz.vercel.app",
       "repo": "https://github.com/Zach-Shirley/firelight",
@@ -25,7 +26,8 @@
     },
     {
       "id": "keystrokle",
-      "name": "Keystrokle",
+      "name": "Daily Keyboard Guess",
+      "aka": "Keystrokle",
       "section": "games",
       "url": "https://keystrokle.vercel.app",
       "repo": "https://github.com/Zach-Shirley/keystrokle",
@@ -42,11 +44,16 @@
         "ref": "2ef54a20b235f9319af18a4a4e053f9a94285832"
       },
       "pwa": "arcade",
-      "installable": true
+      "installable": true,
+      "back": {
+        "pos": "tl",
+        "y": 48
+      }
     },
     {
       "id": "order-up",
-      "name": "Order Up",
+      "name": "Sandwich Memory",
+      "aka": "Order Up",
       "section": "games",
       "url": "https://order-up-game.vercel.app",
       "repo": "https://github.com/Zach-Shirley/order-up",
@@ -63,11 +70,16 @@
         "ref": "039ae6f0dd086289cd98ecf18a1039842aa28aa0"
       },
       "pwa": "arcade",
-      "installable": true
+      "installable": true,
+      "back": {
+        "pos": "tl",
+        "y": 102
+      }
     },
     {
       "id": "afterimage",
-      "name": "Afterimage",
+      "name": "Spot the Change",
+      "aka": "Afterimage",
       "section": "games",
       "url": "https://afterimage-room.vercel.app",
       "repo": "https://github.com/Zach-Shirley/afterimage",
@@ -84,7 +96,11 @@
         "ref": "e4da837a3ab376997a0f5d2fb100faa75de0ed94"
       },
       "pwa": "arcade",
-      "installable": true
+      "installable": true,
+      "back": {
+        "pos": "tl",
+        "y": 44
+      }
     },
     {
       "id": "hearts",
@@ -105,6 +121,10 @@
       "source": {
         "kind": "vite",
         "ref": "98a4902b068fc1c5a029e491fbefa3b1367a40a3"
+      },
+      "back": {
+        "pos": "tl",
+        "y": 92
       }
     },
     {
@@ -124,6 +144,9 @@
       "source": {
         "kind": "vite",
         "ref": "8efb434b45b49f3e90f665cdd12845ce2c57a5f2"
+      },
+      "back": {
+        "pos": "br"
       }
     },
     {
@@ -147,7 +170,11 @@
       },
       "pwa": "own",
       "family": "poker-variants",
-      "twist": "The classic: No-Limit Hold'em for 2 to 6 seats against bots or friends on one screen."
+      "twist": "The classic: No-Limit Hold'em for 2 to 6 seats against bots or friends on one screen.",
+      "back": {
+        "pos": "tl",
+        "y": 50
+      }
     },
     {
       "id": "joker-holdem",
@@ -170,7 +197,11 @@
       },
       "pwa": "own",
       "family": "poker-variants",
-      "twist": "One wild Joker in the deck, and five of a kind beats a royal flush."
+      "twist": "One wild Joker in the deck, and five of a kind beats a royal flush.",
+      "back": {
+        "pos": "tl",
+        "y": 50
+      }
     },
     {
       "id": "communist-poker",
@@ -193,7 +224,11 @@
       },
       "pwa": "own",
       "family": "poker-variants",
-      "twist": "The chip leader is taxed 20% into the next pot, so nobody stays rich for long."
+      "twist": "The chip leader is taxed 20% into the next pot, so nobody stays rich for long.",
+      "back": {
+        "pos": "tl",
+        "y": 50
+      }
     },
     {
       "id": "split-or-steal-poker",
@@ -216,7 +251,11 @@
       },
       "pwa": "own",
       "family": "poker-variants",
-      "twist": "Heads-up on the river, you each secretly pick SPLIT or STEAL before the showdown."
+      "twist": "Heads-up on the river, you each secretly pick SPLIT or STEAL before the showdown.",
+      "back": {
+        "pos": "tl",
+        "y": 50
+      }
     },
     {
       "id": "omaha-poker",
@@ -239,7 +278,11 @@
       },
       "pwa": "own",
       "family": "poker-variants",
-      "twist": "Four hole cards, use exactly two of them, and no raise can top the pot."
+      "twist": "Four hole cards, use exactly two of them, and no raise can top the pot.",
+      "back": {
+        "pos": "tl",
+        "y": 50
+      }
     },
     {
       "id": "crazy-pineapple-poker",
@@ -262,7 +305,11 @@
       },
       "pwa": "own",
       "family": "poker-variants",
-      "twist": "Three hole cards; after the flop everyone secretly throws one away."
+      "twist": "Three hole cards; after the flop everyone secretly throws one away.",
+      "back": {
+        "pos": "tl",
+        "y": 50
+      }
     },
     {
       "id": "bounty-holdem",
@@ -285,7 +332,11 @@
       },
       "pwa": "own",
       "family": "poker-variants",
-      "twist": "A bounty on every head. Knock a player out to collect it, and become a bigger target."
+      "twist": "A bounty on every head. Knock a player out to collect it, and become a bigger target.",
+      "back": {
+        "pos": "tl",
+        "y": 50
+      }
     },
     {
       "id": "short-deck-holdem",
@@ -308,11 +359,16 @@
       },
       "pwa": "own",
       "family": "poker-variants",
-      "twist": "36 cards, six through ace. A flush beats a full house, and A-6-7-8-9 is a straight."
+      "twist": "36 cards, six through ace. A flush beats a full house, and A-6-7-8-9 is a straight.",
+      "back": {
+        "pos": "tl",
+        "y": 50
+      }
     },
     {
       "id": "poker",
-      "name": "Poker Simulator",
+      "name": "Poker Coach",
+      "aka": "Poker Simulator",
       "section": "games",
       "url": "https://poker-simulator-alpha.vercel.app",
       "repo": "https://github.com/Zach-Shirley/poker-simulator",
@@ -330,11 +386,16 @@
         "ref": "1608e67ff5c7c2e0cfc5d909b7ce4eca39dfdcee"
       },
       "family": "poker-variants",
-      "twist": "The trainer: Hold'em against up to eight bots, with a coach that grades every move you make."
+      "twist": "The trainer: Hold'em against up to eight bots, with a coach that grades every move you make.",
+      "back": {
+        "pos": "tl",
+        "y": 66
+      }
     },
     {
       "id": "handicap-duel",
-      "name": "Handicap Duel",
+      "name": "Party Duel",
+      "aka": "Handicap Duel",
       "section": "games",
       "url": "https://handicap-duel.vercel.app",
       "repo": "https://github.com/Zach-Shirley/handicap-duel",
@@ -349,11 +410,15 @@
       "source": {
         "kind": "vite",
         "ref": "25b430bff74d0f5437688e050a7dc251e12fc091"
+      },
+      "back": {
+        "pos": "tc"
       }
     },
     {
       "id": "hex-balance",
-      "name": "Hex Balance",
+      "name": "Balance Plate",
+      "aka": "Hex Balance",
       "section": "games",
       "url": "https://hex-balance.vercel.app",
       "repo": "https://github.com/Zach-Shirley/hex-balance",
@@ -369,6 +434,10 @@
       "source": {
         "kind": "vite",
         "ref": "6c86933799911a87354484255b83a440ece0c1a1"
+      },
+      "back": {
+        "pos": "br",
+        "y": 105
       }
     },
     {
@@ -389,6 +458,9 @@
       "source": {
         "kind": "vite",
         "ref": "dbd28e34326d2e39a2d58e04b3b81f659cf24da3"
+      },
+      "back": {
+        "pos": "tc"
       }
     },
     {
@@ -411,11 +483,192 @@
         "kind": "vite",
         "ref": "2eee8af475642f82b69639a16aecb94514353c1e"
       },
-      "pwa": "own"
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 92
+      }
+    },
+    {
+      "id": "cutthroat-spades",
+      "name": "Cutthroat Spades",
+      "section": "games",
+      "url": "https://zach-shirley.github.io/cutthroat-spades/",
+      "repo": "https://github.com/Zach-Shirley/cutthroat-spades",
+      "pitch": "Three players, no partners, 17 cards each. Every trick is yours alone.",
+      "tags": [
+        "card",
+        "bots"
+      ],
+      "accent": "#4a7dff",
+      "status": "live",
+      "installable": true,
+      "play": "/play/cutthroat-spades/",
+      "source": {
+        "kind": "vite",
+        "ref": "ba7f044300d831bb87ae4f333381a91764623aef"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 104
+      }
+    },
+    {
+      "id": "mirror-spades",
+      "name": "Mirror Spades",
+      "section": "games",
+      "url": "https://zach-shirley.github.io/mirror-spades/",
+      "repo": "https://github.com/Zach-Shirley/mirror-spades",
+      "pitch": "Partnership Spades where your bid is always your spade count.",
+      "tags": [
+        "card",
+        "bots"
+      ],
+      "accent": "#5f8cff",
+      "status": "live",
+      "installable": true,
+      "play": "/play/mirror-spades/",
+      "source": {
+        "kind": "vite",
+        "ref": "d5eff746136727e47ec780a86e4364f7fba2a37b"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 104
+      }
+    },
+    {
+      "id": "solitaire",
+      "name": "Solitaire",
+      "aka": "Klondike",
+      "section": "games",
+      "url": "https://zach-shirley.github.io/solitaire/",
+      "repo": "https://github.com/Zach-Shirley/solitaire",
+      "pitch": "Klondike, draw 1 or 3, with undo, hints and auto-complete.",
+      "tags": [
+        "card",
+        "classic"
+      ],
+      "accent": "#2bb3a0",
+      "status": "live",
+      "installable": true,
+      "play": "/play/solitaire/",
+      "source": {
+        "kind": "vite",
+        "ref": "b56577fe70090d9b97d122c38c1625318a33daa5"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "bl"
+      }
+    },
+    {
+      "id": "checkers",
+      "name": "Checkers",
+      "section": "games",
+      "url": "https://zach-shirley.github.io/checkers/",
+      "repo": "https://github.com/Zach-Shirley/checkers",
+      "pitch": "American checkers with forced captures, kings and multi-jumps. Three bot levels or a friend.",
+      "tags": [
+        "classic",
+        "strategy",
+        "bots"
+      ],
+      "accent": "#e0444f",
+      "status": "live",
+      "installable": true,
+      "play": "/play/checkers/",
+      "source": {
+        "kind": "vite",
+        "ref": "172358978b848754e634e59c638be2de940d91c5"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 100
+      }
+    },
+    {
+      "id": "dominoes",
+      "name": "Dominoes",
+      "section": "games",
+      "url": "https://zach-shirley.github.io/dominoes/",
+      "repo": "https://github.com/Zach-Shirley/dominoes",
+      "pitch": "Block and Draw dominoes, double-six, for 2 to 4 players with bots.",
+      "tags": [
+        "classic",
+        "bots"
+      ],
+      "accent": "#e8d9b8",
+      "status": "live",
+      "installable": true,
+      "play": "/play/dominoes/",
+      "source": {
+        "kind": "vite",
+        "ref": "ae15158f5b9b15661a6a1b62062d2f300a9d95ec"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 100
+      }
+    },
+    {
+      "id": "tic-tac-toe",
+      "name": "Tic-Tac-Toe",
+      "section": "games",
+      "url": "https://zach-shirley.github.io/tic-tac-toe/",
+      "repo": "https://github.com/Zach-Shirley/tic-tac-toe",
+      "pitch": "Classic and Ultimate tic-tac-toe, with three bot levels or a friend.",
+      "tags": [
+        "classic",
+        "bots"
+      ],
+      "accent": "#ff4fd8",
+      "status": "live",
+      "installable": true,
+      "play": "/play/tic-tac-toe/",
+      "source": {
+        "kind": "vite",
+        "ref": "22d877b2d38f28d04def22ed16399c0f212eca9e"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 100
+      }
+    },
+    {
+      "id": "hangman",
+      "name": "Hangman",
+      "aka": "Meltdown",
+      "section": "games",
+      "url": "https://zach-shirley.github.io/hangman/",
+      "repo": "https://github.com/Zach-Shirley/hangman",
+      "pitch": "Guess the word before the snowman melts. Against a bot or pass and play.",
+      "tags": [
+        "classic",
+        "word"
+      ],
+      "accent": "#7cc4ff",
+      "status": "live",
+      "installable": true,
+      "play": "/play/hangman/",
+      "source": {
+        "kind": "vite",
+        "ref": "a37cfece541c691b7e8f17ff55bca6fa03655b3f"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "br"
+      }
     },
     {
       "id": "lanternfall",
-      "name": "Lanternfall",
+      "name": "Hex Settlers",
+      "aka": "Lanternfall",
       "section": "games",
       "url": "https://lanternfall-seven.vercel.app",
       "repo": "https://github.com/Zach-Shirley/lanternfall",
@@ -433,11 +686,16 @@
         "kind": "vite",
         "ref": "d34a44ad33f8bac35fbadfc23a43fb36aa0e9a87"
       },
-      "pwa": "own"
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 84
+      }
     },
     {
       "id": "smelt",
-      "name": "Smelt",
+      "name": "Merge 2048",
+      "aka": "Smelt",
       "section": "games",
       "url": "https://smelt-forge.vercel.app",
       "repo": "https://github.com/Zach-Shirley/smelt",
@@ -454,11 +712,16 @@
         "kind": "vite",
         "ref": "ee5c705b30c61e58e24fdbeb3a967a89ce4bf135"
       },
-      "pwa": "own"
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 112
+      }
     },
     {
       "id": "driftstack",
-      "name": "Driftstack",
+      "name": "Falling Blocks",
+      "aka": "Driftstack",
       "section": "games",
       "url": "https://driftstack.vercel.app",
       "repo": "https://github.com/Zach-Shirley/driftstack",
@@ -475,11 +738,16 @@
         "kind": "vite",
         "ref": "1266538c954927ead217433fc42a1e5c7d27760c"
       },
-      "pwa": "own"
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 50
+      }
     },
     {
       "id": "plummet",
-      "name": "Plummet",
+      "name": "Slope Run",
+      "aka": "Plummet",
       "section": "games",
       "url": "https://plummet-orb.vercel.app",
       "repo": "https://github.com/Zach-Shirley/plummet",
@@ -496,11 +764,16 @@
         "kind": "vite",
         "ref": "6ac2f44fa037b39ffe9e9c6fab5014f8b0832ce3"
       },
-      "pwa": "own"
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 52
+      }
     },
     {
       "id": "lanternwick",
-      "name": "Lanternwick",
+      "name": "Lantern Platformer",
+      "aka": "Lanternwick",
       "section": "games",
       "url": "https://lanternwick-game.vercel.app",
       "repo": "https://github.com/Zach-Shirley/lanternwick",
@@ -517,11 +790,16 @@
         "kind": "vite",
         "ref": "17e4c75979132c01a2de46479c6f86aaa6dcd04c"
       },
-      "pwa": "own"
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 52
+      }
     },
     {
       "id": "wyrmlet",
-      "name": "Wyrmlet",
+      "name": "Snake",
+      "aka": "Wyrmlet",
       "section": "games",
       "url": "https://wyrmlet.vercel.app",
       "repo": "https://github.com/Zach-Shirley/wyrmlet",
@@ -537,11 +815,16 @@
         "kind": "vite",
         "ref": "62ff04e75329589c527c34039a7cc7f50c54bdf3"
       },
-      "pwa": "own"
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 52
+      }
     },
     {
       "id": "reefbreak",
-      "name": "Reefbreak",
+      "name": "Brick Breaker",
+      "aka": "Reefbreak",
       "section": "games",
       "url": "https://reefbreak.vercel.app",
       "repo": "https://github.com/Zach-Shirley/reefbreak",
@@ -557,11 +840,16 @@
         "kind": "vite",
         "ref": "01e519f42947336e0f604d448a86996918970c4c"
       },
-      "pwa": "own"
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 52
+      }
     },
     {
       "id": "kiteflight",
-      "name": "Kiteflight",
+      "name": "Flappy Kite",
+      "aka": "Kiteflight",
       "section": "games",
       "url": "https://kiteflight.vercel.app",
       "repo": "https://github.com/Zach-Shirley/kiteflight",
@@ -577,11 +865,16 @@
         "kind": "vite",
         "ref": "f9cb6b2ecd33cbf613324ba85ce337a74bca4a12"
       },
-      "pwa": "own"
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 52
+      }
     },
     {
       "id": "thin-ice",
-      "name": "Thin Ice",
+      "name": "Mine Grid",
+      "aka": "Thin Ice",
       "section": "games",
       "url": "https://thin-ice-lake.vercel.app",
       "repo": "https://github.com/Zach-Shirley/thin-ice",
@@ -598,11 +891,16 @@
         "kind": "vite",
         "ref": "3774f646c26f56eaf1f2481f557a085af49b8c27"
       },
-      "pwa": "own"
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 50
+      }
     },
     {
       "id": "cloudhopper",
-      "name": "Cloudhopper",
+      "name": "Sky Jumper",
+      "aka": "Cloudhopper",
       "section": "games",
       "url": "https://cloudhopper-eight.vercel.app",
       "repo": "https://github.com/Zach-Shirley/cloudhopper",
@@ -618,11 +916,16 @@
         "kind": "vite",
         "ref": "2b76200b1dfa5a3d4c508decb2906aa239cc3c35"
       },
-      "pwa": "own"
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 52
+      }
     },
     {
       "id": "tiertop",
-      "name": "Tiertop",
+      "name": "Tower Stack",
+      "aka": "Tiertop",
       "section": "games",
       "url": "https://tiertop.vercel.app",
       "repo": "https://github.com/Zach-Shirley/tiertop",
@@ -638,7 +941,405 @@
         "kind": "vite",
         "ref": "8e67a4e4a25ba51c7d401ed2db84c8242cd3bc61"
       },
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 52
+      }
+    },
+    {
+      "id": "hookfall",
+      "name": "Deep Sea Fishing",
+      "aka": "Hookfall",
+      "section": "games",
+      "url": "https://zach-shirley.github.io/hookfall/",
+      "repo": "https://github.com/Zach-Shirley/hookfall",
+      "pitch": "Drop deep, dodge everything, reel up rich, and upgrade your line.",
+      "tags": [
+        "arcade"
+      ],
+      "accent": "#ff5fa2",
+      "status": "live",
+      "installable": true,
+      "play": "/play/hookfall/",
+      "source": {
+        "kind": "vite",
+        "ref": "84136f0aea1b23f7330e6cf48bf2d1fb9a954cd3"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 40
+      }
+    },
+    {
+      "id": "honk-empire",
+      "name": "Goose Clicker",
+      "aka": "Honk Empire",
+      "section": "games",
+      "url": "https://zach-shirley.github.io/honk-empire/",
+      "repo": "https://github.com/Zach-Shirley/honk-empire",
+      "pitch": "An idle clicker about a very loud goose. Honk, upgrade, take over.",
+      "tags": [
+        "arcade",
+        "idle"
+      ],
+      "accent": "#ffd23f",
+      "status": "live",
+      "installable": true,
+      "play": "/play/honk-empire/",
+      "source": {
+        "kind": "vite",
+        "ref": "a7672e121de7697a1c353f10a7127b27fd1c98b5"
+      },
       "pwa": "own"
+    },
+    {
+      "id": "rope-cut-puzzle",
+      "name": "Rope Cut Puzzle",
+      "section": "games",
+      "url": "https://zach-shirley.github.io/rope-cut-puzzle/",
+      "repo": "https://github.com/Zach-Shirley/rope-cut-puzzle",
+      "pitch": "Cut ropes, swing a glowing berry and feed a hungry little shadow. 24 physics puzzles.",
+      "tags": [
+        "arcade",
+        "puzzle",
+        "physics"
+      ],
+      "accent": "#ff6b8b",
+      "status": "live",
+      "installable": true,
+      "play": "/play/rope-cut-puzzle/",
+      "source": {
+        "kind": "vite",
+        "ref": "5e450ae9f26a2f99e10bab0b3904a10f654ced15"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 44
+      }
+    },
+    {
+      "id": "upend",
+      "name": "Roll the Block",
+      "aka": "Upend",
+      "section": "games",
+      "url": "https://zach-shirley.github.io/upend/",
+      "repo": "https://github.com/Zach-Shirley/upend",
+      "pitch": "Tip a block across floating platforms into the goal. 30 3D puzzles.",
+      "tags": [
+        "arcade",
+        "puzzle",
+        "3d"
+      ],
+      "accent": "#ff7b54",
+      "status": "live",
+      "installable": true,
+      "play": "/play/upend/",
+      "source": {
+        "kind": "vite",
+        "ref": "ca491dbfceddb98a6738c09614556bc74bf2b85a"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 64
+      }
+    },
+    {
+      "id": "glowcoil",
+      "name": "Snake Arena",
+      "aka": "Glowcoil",
+      "section": "games",
+      "url": "https://zach-shirley.github.io/glowcoil/",
+      "repo": "https://github.com/Zach-Shirley/glowcoil",
+      "pitch": "A neon snake arena against 15 to 30 bots. Eat, grow, cut them off.",
+      "tags": [
+        "arcade"
+      ],
+      "accent": "#b44dff",
+      "status": "live",
+      "installable": true,
+      "play": "/play/glowcoil/",
+      "source": {
+        "kind": "vite",
+        "ref": "6af4ea9ddfbe7925d0b222f8b70d5a37a6a082a2"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 82
+      }
+    },
+    {
+      "id": "hexlume",
+      "name": "Hex Territory",
+      "aka": "Hexlume",
+      "section": "games",
+      "url": "https://zach-shirley.github.io/hexlume/",
+      "repo": "https://github.com/Zach-Shirley/hexlume",
+      "pitch": "Draw loops of light on a hex field, claim the land inside, and cut rivals’ trails.",
+      "tags": [
+        "arcade",
+        "strategy"
+      ],
+      "accent": "#38e1ff",
+      "status": "live",
+      "installable": true,
+      "play": "/play/hexlume/",
+      "source": {
+        "kind": "vite",
+        "ref": "1c29f88b554b66779bec6a2fdac7098d79a1db21"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "tc"
+      }
+    },
+    {
+      "id": "nebula-haul",
+      "name": "Space Cargo Trader",
+      "aka": "Nebula Haul",
+      "section": "games",
+      "url": "https://zach-shirley.github.io/nebula-haul/",
+      "repo": "https://github.com/Zach-Shirley/nebula-haul",
+      "pitch": "Buy low, fly fast, sell high before the days run out. Pirates, storms and loans.",
+      "tags": [
+        "arcade",
+        "strategy"
+      ],
+      "accent": "#7a6bff",
+      "status": "live",
+      "installable": true,
+      "play": "/play/nebula-haul/",
+      "source": {
+        "kind": "vite",
+        "ref": "1bcb076fd660b22b83f99e6fcaafb611d0070aea"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 58
+      }
+    },
+    {
+      "id": "paddle-duel",
+      "name": "Paddle Duel",
+      "aka": "Afterglow",
+      "section": "games",
+      "url": "https://zach-shirley.github.io/paddle-duel/",
+      "repo": "https://github.com/Zach-Shirley/paddle-duel",
+      "pitch": "A neon paddle-and-ball duel against a bot or a friend.",
+      "tags": [
+        "arcade",
+        "multiplayer"
+      ],
+      "accent": "#ff3fa4",
+      "status": "live",
+      "installable": true,
+      "play": "/play/paddle-duel/",
+      "source": {
+        "kind": "vite",
+        "ref": "9027385839904edbf7018f55a8dbe230eb667d12"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 40
+      }
+    },
+    {
+      "id": "dune-dash",
+      "name": "Endless Runner",
+      "aka": "Dune Dash",
+      "section": "games",
+      "url": "https://zach-shirley.github.io/dune-dash/",
+      "repo": "https://github.com/Zach-Shirley/dune-dash",
+      "pitch": "Jump, duck and outrun the dunes in a moonlit desert.",
+      "tags": [
+        "arcade"
+      ],
+      "accent": "#c792ff",
+      "status": "live",
+      "installable": true,
+      "play": "/play/dune-dash/",
+      "source": {
+        "kind": "vite",
+        "ref": "2b520ee183eb7dc7ac5f3502c6bf97e7c9dd332b"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 60
+      }
+    },
+    {
+      "id": "lumen-deep",
+      "name": "Merge Drop",
+      "aka": "Lumen Deep",
+      "section": "games",
+      "url": "https://zach-shirley.github.io/lumen-deep/",
+      "repo": "https://github.com/Zach-Shirley/lumen-deep",
+      "pitch": "Drop glowing orbs, merge matching ones, and don’t let the jar overflow.",
+      "tags": [
+        "arcade",
+        "puzzle",
+        "physics"
+      ],
+      "accent": "#3fd0ff",
+      "status": "live",
+      "installable": true,
+      "play": "/play/lumen-deep/",
+      "source": {
+        "kind": "vite",
+        "ref": "db8243137c8deacc3ea37f5c6cf060ab98a1bb02"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 66
+      }
+    },
+    {
+      "id": "glowpop",
+      "name": "Firefly Catch",
+      "aka": "Glowpop",
+      "section": "games",
+      "url": "https://glowpop-tau.vercel.app",
+      "repo": "https://github.com/Zach-Shirley/glowpop",
+      "pitch": "Catch fireflies in a night garden: a quick-reflex tap game.",
+      "tags": [
+        "arcade"
+      ],
+      "accent": "#ffe066",
+      "status": "live",
+      "installable": true,
+      "play": "/play/glowpop/",
+      "source": {
+        "kind": "vite",
+        "ref": "3105c33c378f5dc1c7baaa883fd18df8e049f8a4"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 56
+      }
+    },
+    {
+      "id": "inkspill",
+      "name": "Color Flood",
+      "aka": "Inkspill",
+      "section": "games",
+      "url": "https://inkspill-rust.vercel.app",
+      "repo": "https://github.com/Zach-Shirley/inkspill",
+      "pitch": "Pick a colour and soak up the page before the ink runs out.",
+      "tags": [
+        "arcade",
+        "puzzle"
+      ],
+      "accent": "#3d7bd9",
+      "status": "live",
+      "installable": true,
+      "play": "/play/inkspill/",
+      "source": {
+        "kind": "vite",
+        "ref": "077cbfcd0c0306a8b7623665c9453e44eaad8a59"
+      },
+      "pwa": "own"
+    },
+    {
+      "id": "slidestone",
+      "name": "Sliding Puzzle",
+      "aka": "Slidestone",
+      "section": "games",
+      "url": "https://slidestone.vercel.app",
+      "repo": "https://github.com/Zach-Shirley/slidestone",
+      "pitch": "Slide the stones back in order in a hidden temple, from 3x3 to 5x5.",
+      "tags": [
+        "arcade",
+        "puzzle"
+      ],
+      "accent": "#3fb59a",
+      "status": "live",
+      "installable": true,
+      "play": "/play/slidestone/",
+      "source": {
+        "kind": "vite",
+        "ref": "4a81d9790c20284957e7a16bd350fd14ced78596"
+      },
+      "pwa": "own"
+    },
+    {
+      "id": "tidepeek",
+      "name": "Memory Match",
+      "aka": "Tidepeek",
+      "section": "games",
+      "url": "https://tidepeek.vercel.app",
+      "repo": "https://github.com/Zach-Shirley/tidepeek",
+      "pitch": "Flip tide-pool cards and match fifteen hand-drawn sea creatures.",
+      "tags": [
+        "arcade",
+        "memory"
+      ],
+      "accent": "#2ec4c4",
+      "status": "live",
+      "installable": true,
+      "play": "/play/tidepeek/",
+      "source": {
+        "kind": "vite",
+        "ref": "f07b26d59ed5a88a1204f21c8d929913dc995df2"
+      },
+      "pwa": "own"
+    },
+    {
+      "id": "traffic-dodge",
+      "name": "Traffic Dodge",
+      "section": "games",
+      "url": "https://zach-shirley.github.io/traffic-dodge/",
+      "repo": "https://github.com/Zach-Shirley/traffic-dodge",
+      "pitch": "Weave a scooter through traffic, grab parcels and ride from morning into night.",
+      "tags": [
+        "arcade"
+      ],
+      "accent": "#ffb020",
+      "status": "live",
+      "installable": true,
+      "play": "/play/traffic-dodge/",
+      "source": {
+        "kind": "vite",
+        "ref": "6c2fb247df407d5b1cd2d926b47ac7f39af628ab"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 50
+      }
+    },
+    {
+      "id": "rhythm-tap",
+      "name": "Rhythm Tap",
+      "section": "games",
+      "url": "https://zach-shirley.github.io/rhythm-tap/",
+      "repo": "https://github.com/Zach-Shirley/rhythm-tap",
+      "pitch": "A four-lane rhythm game with three original songs.",
+      "tags": [
+        "arcade",
+        "music"
+      ],
+      "accent": "#ff4f7b",
+      "status": "live",
+      "installable": true,
+      "play": "/play/rhythm-tap/",
+      "source": {
+        "kind": "vite",
+        "ref": "ce856228e8a5f8b87d49e7c2ae1171e3f04e076d"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "tr",
+        "x": 58
+      }
     },
     {
       "id": "chess",
@@ -661,7 +1362,10 @@
         "kind": "vite",
         "ref": "c3c7979375a330cf89e28a1e1b8776d800bebef7"
       },
-      "pwa": "own"
+      "pwa": "own",
+      "back": {
+        "pos": "tc"
+      }
     },
     {
       "id": "diplomatic-chess",
@@ -684,7 +1388,10 @@
         "kind": "vite",
         "ref": "1767506fee5606eec652a0e9c76990b790a0f182"
       },
-      "pwa": "own"
+      "pwa": "own",
+      "back": {
+        "pos": "tc"
+      }
     },
     {
       "id": "amnesia-chess",
@@ -707,7 +1414,10 @@
         "kind": "vite",
         "ref": "ffe1e7b4c10d2b616b89e8a430a1402dea30d3a9"
       },
-      "pwa": "own"
+      "pwa": "own",
+      "back": {
+        "pos": "tc"
+      }
     },
     {
       "id": "remorse-chess",
@@ -729,7 +1439,10 @@
         "ref": "c823b94ff6063c9628845d812bfb75d014ab83fd"
       },
       "family": "chess-variants",
-      "twist": "Every capture weighs on the piece that made it: it may turn pacifist, freeze, or hunger for more."
+      "twist": "Every capture weighs on the piece that made it: it may turn pacifist, freeze, or hunger for more.",
+      "back": {
+        "pos": "tc"
+      }
     },
     {
       "id": "cooldown-chess",
@@ -751,7 +1464,10 @@
         "ref": "6e19ea4399aa03f95db7d01aaa075b6725af9605"
       },
       "family": "chess-variants",
-      "twist": "No turns. Move any piece whose cooldown is ready; first to take the king wins."
+      "twist": "No turns. Move any piece whose cooldown is ready; first to take the king wins.",
+      "back": {
+        "pos": "tc"
+      }
     },
     {
       "id": "chess-960",
@@ -774,7 +1490,10 @@
       },
       "pwa": "own",
       "family": "chess-variants",
-      "twist": "Fischer Random: the back rank is shuffled every game, so openings go out the window. Full 960 castling."
+      "twist": "Fischer Random: the back rank is shuffled every game, so openings go out the window. Full 960 castling.",
+      "back": {
+        "pos": "tc"
+      }
     },
     {
       "id": "king-of-the-hill-chess",
@@ -797,7 +1516,10 @@
       },
       "pwa": "own",
       "family": "chess-variants",
-      "twist": "Checkmate wins, or march your king onto one of the four centre squares."
+      "twist": "Checkmate wins, or march your king onto one of the four centre squares.",
+      "back": {
+        "pos": "tc"
+      }
     },
     {
       "id": "three-check-chess",
@@ -820,7 +1542,10 @@
       },
       "pwa": "own",
       "family": "chess-variants",
-      "twist": "Checkmate wins, or check the enemy king three times."
+      "twist": "Checkmate wins, or check the enemy king three times.",
+      "back": {
+        "pos": "tc"
+      }
     },
     {
       "id": "atomic-chess",
@@ -843,7 +1568,10 @@
       },
       "pwa": "own",
       "family": "chess-variants",
-      "twist": "Every capture explodes and takes out the pieces around it. Blow up the enemy king to win."
+      "twist": "Every capture explodes and takes out the pieces around it. Blow up the enemy king to win.",
+      "back": {
+        "pos": "tc"
+      }
     },
     {
       "id": "fog-of-war-chess",
@@ -866,7 +1594,10 @@
       },
       "pwa": "own",
       "family": "chess-variants",
-      "twist": "You only see the squares your pieces can reach. No check, no mate: capture the king."
+      "twist": "You only see the squares your pieces can reach. No check, no mate: capture the king.",
+      "back": {
+        "pos": "tc"
+      }
     },
     {
       "id": "horde-chess",
@@ -889,11 +1620,41 @@
       },
       "pwa": "own",
       "family": "chess-variants",
-      "twist": "36 white pawns against a full black army. Black wins by wiping out the horde."
+      "twist": "36 white pawns against a full black army. Black wins by wiping out the horde.",
+      "back": {
+        "pos": "tc"
+      }
+    },
+    {
+      "id": "dice-chess",
+      "name": "Dice Chess",
+      "section": "games",
+      "url": "https://zach-shirley.github.io/dice-chess/",
+      "repo": "https://github.com/Zach-Shirley/dice-chess",
+      "pitch": "Roll the die and move the piece it names. Capture the king to win.",
+      "tags": [
+        "strategy",
+        "bots"
+      ],
+      "accent": "#d9b26a",
+      "status": "live",
+      "installable": true,
+      "play": "/play/dice-chess/",
+      "source": {
+        "kind": "vite",
+        "ref": "f92f541b90c08cd182fbecb2f6c969735efa6871"
+      },
+      "pwa": "own",
+      "family": "chess-variants",
+      "twist": "Roll the die and move the piece it names. Capture the king to win.",
+      "back": {
+        "pos": "tc"
+      }
     },
     {
       "id": "floorwise",
-      "name": "Floorwise",
+      "name": "House Planner",
+      "aka": "Floorwise",
       "section": "tools",
       "url": "https://floorwise-seven.vercel.app",
       "repo": "https://github.com/Zach-Shirley/floorwise",
@@ -908,6 +1669,9 @@
       "source": {
         "kind": "vite",
         "ref": "fc23cce1856572653b05feafd50d1c307fdcfd5e"
+      },
+      "back": {
+        "pos": "br"
       }
     }
   ],
@@ -917,7 +1681,7 @@
       "name": "Chess Variants",
       "section": "games",
       "page": "/chess/",
-      "pitch": "Eleven takes on chess: the classic, Chess 960, exploding captures, fog of war, a pawn horde, a king you can’t capture and more.",
+      "pitch": "Twelve takes on chess: the classic, Chess 960, dice, exploding captures, fog of war, a pawn horde and more.",
       "tags": [
         "strategy",
         "multiplayer",
@@ -943,7 +1707,8 @@
         "three-check-chess",
         "atomic-chess",
         "fog-of-war-chess",
-        "horde-chess"
+        "horde-chess",
+        "dice-chess"
       ]
     },
     {

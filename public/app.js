@@ -1,6 +1,6 @@
 // Foundry Arcade: everything on the page is driven by games.json.
 const $ = (s, r = document) => r.querySelector(s);
-const FILTER_TAGS = ['all', 'arcade', 'daily', 'multiplayer', 'card', 'memory', 'horror', 'strategy', 'physics'];
+const FILTER_TAGS = ['all', 'arcade', 'daily', 'multiplayer', 'card', 'classic', 'puzzle', 'memory', 'horror', 'strategy', 'physics'];
 
 // Launched as the installed hub app: remember it for this window so game pages can show a way back.
 try { if (new URLSearchParams(location.search).get('source') === 'pwa') sessionStorage.setItem('arcade:hub-app', '1'); } catch { /* storage blocked */ }
@@ -80,6 +80,7 @@ function card(g, { variant = false } = {}) {
   node.querySelector('.thumb').setAttribute('aria-label', `Play ${g.name}`);
   node.querySelector('img').src = thumb(g);
   node.querySelector('h3').textContent = g.name;
+  if (g.aka) { const k = document.createElement('span'); k.className = 'aka'; k.textContent = g.aka; node.querySelector('h3').append(k); }
   node.querySelector('.pitch').textContent = variant && g.twist ? g.twist : g.pitch;
   node.querySelector('.play').textContent = g.isFamily ? `Choose from ${g.list.length}` : g.section === 'tools' ? 'Open' : 'Play';
   const code = node.querySelector('.code');
@@ -114,7 +115,7 @@ function matches(g) {
   if (filter !== 'all' && !g.tags.includes(filter)) return false;
   if (!query) return true;
   // A family tile also matches when any of its variants does, so searching "amnesia" finds Chess Variants.
-  const text = x => `${x.name} ${x.pitch} ${x.twist || ''} ${x.tags.join(' ')}`;
+  const text = x => `${x.name} ${x.aka || ''} ${x.pitch} ${x.twist || ''} ${x.tags.join(' ')}`;
   const hay = (g.isFamily ? [g, ...g.list].map(text).join(' ') : text(g)).toLowerCase();
   return hay.includes(query);
 }

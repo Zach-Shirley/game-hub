@@ -72,7 +72,7 @@ async function freshContext() { return b.newContext({ viewport: { width: 1440, h
 }
 
 // 3
-for (const id of ['knight-checkers', 'remorse-chess', 'cooldown-chess', 'chess', 'diplomatic-chess', 'amnesia-chess', 'chess-960', 'king-of-the-hill-chess', 'three-check-chess', 'atomic-chess', 'fog-of-war-chess', 'horde-chess']) {
+for (const id of ['knight-checkers', 'remorse-chess', 'cooldown-chess', 'chess', 'diplomatic-chess', 'amnesia-chess', 'chess-960', 'king-of-the-hill-chess', 'three-check-chess', 'atomic-chess', 'fog-of-war-chess', 'horde-chess', 'dice-chess']) {
   const ctx = await freshContext();
   const page = await ctx.newPage();
   await page.goto(`${base}/play/${id}/`, { waitUntil: 'networkidle' });

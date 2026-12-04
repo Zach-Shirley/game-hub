@@ -145,14 +145,15 @@ function writeGameWorker(g, out) {
 
 const ARCADE_JS = fs.readFileSync(path.join(ROOT, 'public', 'arcade', 'game.js'), 'utf8').replace(/^\/\/.*\r?\n/gm, '').trim();
 
-// Every game page gets public/arcade/game.js inlined (back-to-arcade pill in the installed hub app),
+// Every game page gets public/arcade/game.js inlined (the "← Arcade" pill; games.json "back" places it),
 // plus a manifest link and service worker registration when overlays/<id>/ provides them.
 function injectArcade(g, out) {
   const file = path.join(out, 'index.html');
   let html = fs.readFileSync(file, 'utf8');
   if (html.includes('data-arcade')) return;
   // Inlined rather than linked, so a game's own offline worker never has to fetch a file outside its scope.
-  let tags = `<script data-arcade="${g.id}">${ARCADE_JS}</script>`;
+  const back = g.back ? ` data-back='${JSON.stringify(g.back).replace(/'/g, '&#39;')}'` : '';
+  let tags = `<script data-arcade="${g.id}"${back}>${ARCADE_JS}</script>`;
   if (g.pwa === 'arcade' && fs.existsSync(path.join(out, 'manifest.webmanifest'))) {
     html = html.replace(/<link[^>]+rel=["']manifest["'][^>]*>\s*/gi, '');
     tags += `<link rel="manifest" href="/play/${g.id}/manifest.webmanifest">`;
