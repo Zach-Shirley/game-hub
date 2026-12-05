@@ -71,7 +71,7 @@
       "play": "/play/joker-holdem/",
       "source": {
         "kind": "vite",
-        "ref": "f0bb9e39b60c5898832a2e49fd3d5377e861284c"
+        "ref": "b98ac93027474d9e308dd2d67f0961b34be0400e"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -99,7 +99,7 @@
       "play": "/play/communist-poker/",
       "source": {
         "kind": "vite",
-        "ref": "1f1903eeee177630d83f2be286d58347e8e50a85"
+        "ref": "5f194c0831f8436988a4a3b6186c795d8d430e78"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -127,7 +127,7 @@
       "play": "/play/split-or-steal-poker/",
       "source": {
         "kind": "vite",
-        "ref": "c85b32d778d78d3e0bbba608dde9d9ca40fe9244"
+        "ref": "704488a574f255773a736907dae4e8355adcec27"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -155,7 +155,7 @@
       "play": "/play/omaha-poker/",
       "source": {
         "kind": "vite",
-        "ref": "5da1620052e65a421f33e9d64108f2f14fb48f42"
+        "ref": "0906553fa599afc662135c7a9e66fba1c94ed5fd"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -183,7 +183,7 @@
       "play": "/play/crazy-pineapple-poker/",
       "source": {
         "kind": "vite",
-        "ref": "4579a532b30961e0ce02509658dbcb15e9aed1c7"
+        "ref": "c9648a09ed8c8b9e544c0c2992c7fe48dcd3d352"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -211,7 +211,7 @@
       "play": "/play/bounty-holdem/",
       "source": {
         "kind": "vite",
-        "ref": "2e36a51d4e084b39bfccf6f9ac307f409b4b3848"
+        "ref": "cb9a6a6d5852c1ab96794d12abf83596333d8bc3"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -239,7 +239,7 @@
       "play": "/play/short-deck-holdem/",
       "source": {
         "kind": "vite",
-        "ref": "5527a4ef08d35b88c890f058a93dd6d0a568ddef"
+        "ref": "7725f4829ae65fc01b89f2c815fc8a66eaebd79b"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -324,7 +324,7 @@
       "play": "/play/diplomatic-chess/",
       "source": {
         "kind": "vite",
-        "ref": "49b920098f1073b606df3e6e90389a2dfbd3377e"
+        "ref": "c3481506e8258f0d608c2012d3a915a34b02d7de"
       },
       "pwa": "own",
       "back": {
@@ -351,7 +351,7 @@
       "play": "/play/amnesia-chess/",
       "source": {
         "kind": "vite",
-        "ref": "dc054e5a8e0ff21612c7d578f2ec485f1533000a"
+        "ref": "233f83dd1c187005eb120b2daaf9308cdae907d6"
       },
       "pwa": "own",
       "back": {
@@ -428,7 +428,7 @@
       "play": "/play/chess-960/",
       "source": {
         "kind": "vite",
-        "ref": "4a0c7fe84cc8dd2a8481863b64b5646df0ca8018"
+        "ref": "253e313cfbe3cdcaed6988801269512111777ced"
       },
       "pwa": "own",
       "family": "chess-variants",
@@ -455,7 +455,7 @@
       "play": "/play/king-of-the-hill-chess/",
       "source": {
         "kind": "vite",
-        "ref": "324913f85468aeace2fc8066ae490bb700cc279a"
+        "ref": "f6ed019d23186dba6d0db48db7769ba828cb3ab0"
       },
       "pwa": "own",
       "family": "chess-variants",
@@ -482,7 +482,7 @@
       "play": "/play/three-check-chess/",
       "source": {
         "kind": "vite",
-        "ref": "a9b0a24b457b9db58df0e4eef6ab166934513d25"
+        "ref": "3a0d9ee24ef5b3b1d72a4edafc398fed9645dc5a"
       },
       "pwa": "own",
       "family": "chess-variants",
@@ -509,7 +509,7 @@
       "play": "/play/atomic-chess/",
       "source": {
         "kind": "vite",
-        "ref": "914ada45e4c961f913851ce1cb7ce2be1bf1ec8e"
+        "ref": "877b7680c612f088c4441292e3f0ad363de84a28"
       },
       "pwa": "own",
       "family": "chess-variants",
@@ -536,7 +536,7 @@
       "play": "/play/fog-of-war-chess/",
       "source": {
         "kind": "vite",
-        "ref": "fe29bcfba8631b50decefa47c78d5062a90e8812"
+        "ref": "4553d48c8004f3e445a3c52b1727c716278bedc5"
       },
       "pwa": "own",
       "family": "chess-variants",
@@ -563,7 +563,7 @@
       "play": "/play/horde-chess/",
       "source": {
         "kind": "vite",
-        "ref": "10fa8ce0f65f9334c97ecc1e2b93413bbb5732d7"
+        "ref": "22a57221083dfc954df2f7c8bbc5bed4d61d0517"
       },
       "pwa": "own",
       "family": "chess-variants",
@@ -590,7 +590,7 @@
       "play": "/play/dice-chess/",
       "source": {
         "kind": "vite",
-        "ref": "8aa94db5d4bce57428364478f158e1eecb60552e"
+        "ref": "538f73cb876f268e875e68aff9181e0bddde1583"
       },
       "pwa": "own",
       "family": "chess-variants",
@@ -618,7 +618,7 @@
       "play": "/play/spades/",
       "source": {
         "kind": "vite",
-        "ref": "c293d1374dbc2f572020fb4a6d496f4a337e4026"
+        "ref": "ff9c8c269bde7acc24a1332318237ca3b4477c30"
       },
       "pwa": "own",
       "back": {
@@ -644,7 +644,7 @@
       "play": "/play/cutthroat-spades/",
       "source": {
         "kind": "vite",
-        "ref": "13aaaeb4d56e7218f304e565dcb5f92b3df218bf"
+        "ref": "912212107e12d10dd4e9f93ef068437498589e90"
       },
       "pwa": "own",
       "back": {
@@ -670,7 +670,7 @@
       "play": "/play/mirror-spades/",
       "source": {
         "kind": "vite",
-        "ref": "deed617ca35d25a273a8e084243475a0f0621bd7"
+        "ref": "ba6626e623f05a50c86ccff17bedee6fdd06d988"
       },
       "pwa": "own",
       "back": {
@@ -772,7 +772,7 @@
       "play": "/play/checkers/",
       "source": {
         "kind": "vite",
-        "ref": "7ae6a458504782384c6b7679c357fdcf6708c5b7"
+        "ref": "b6e15e76a1b7079d7e94081f820bbaedad44621f"
       },
       "pwa": "own",
       "back": {
@@ -798,7 +798,7 @@
       "play": "/play/dominoes/",
       "source": {
         "kind": "vite",
-        "ref": "9fe10ed0dd52e907931d21d637858d14fe599de2"
+        "ref": "f38691dec420f395a7cbdacd829fd5d9f43d74df"
       },
       "pwa": "own",
       "back": {
@@ -826,7 +826,7 @@
       "play": "/play/lanternfall/",
       "source": {
         "kind": "vite",
-        "ref": "8a70d7dae6c9e8ae79088d4f81d16774a76ef6cb"
+        "ref": "634a5cf0bd85b896983d099a67234d76c393e147"
       },
       "pwa": "own",
       "back": {
@@ -885,6 +885,27 @@
       }
     },
     {
+      "id": "four-in-a-row",
+      "name": "Four in a Row",
+      "section": "games",
+      "category": "card-board",
+      "url": "https://zach-shirley.github.io/four-in-a-row/",
+      "repo": "https://github.com/Zach-Shirley/four-in-a-row",
+      "pitch": "Drop discs and line up four. Three computer levels or two players on one screen.",
+      "tags": [
+        "board"
+      ],
+      "accent": "#d9443f",
+      "status": "live",
+      "installable": true,
+      "play": "/play/four-in-a-row/",
+      "source": {
+        "kind": "vite",
+        "ref": "0d081c35a3456e8783b75260e5a5f07d0c13c221"
+      },
+      "pwa": "own"
+    },
+    {
       "id": "tic-tac-toe",
       "name": "Tic-Tac-Toe",
       "section": "games",
@@ -902,7 +923,7 @@
       "play": "/play/tic-tac-toe/",
       "source": {
         "kind": "vite",
-        "ref": "22d877b2d38f28d04def22ed16399c0f212eca9e"
+        "ref": "7c5bc634f34c78778f951c2d2af66c104bd1f04c"
       },
       "pwa": "own",
       "back": {
@@ -929,7 +950,7 @@
       "play": "/play/hangman/",
       "source": {
         "kind": "vite",
-        "ref": "a37cfece541c691b7e8f17ff55bca6fa03655b3f"
+        "ref": "11cfddbd154f37f52f8476a8c654dd74b73e5e52"
       },
       "pwa": "own",
       "back": {
@@ -1087,7 +1108,7 @@
       "play": "/play/paddle-duel/",
       "source": {
         "kind": "vite",
-        "ref": "1e4b1d8d985d785d5e65b6626af3397767cff0e5"
+        "ref": "4cb5d46bc12d364593a815bc60e52e203104efec"
       },
       "pwa": "own",
       "back": {
@@ -1113,7 +1134,7 @@
       "play": "/play/dune-dash/",
       "source": {
         "kind": "vite",
-        "ref": "7d274f3315fad230f56ed80dedf1601e20165d60"
+        "ref": "3668a82465f14a9b033f4995b7a340dc0b2b5099"
       },
       "pwa": "own",
       "back": {
@@ -1139,7 +1160,7 @@
       "play": "/play/glowcoil/",
       "source": {
         "kind": "vite",
-        "ref": "f33853f88850c06a63252a18fb7532cdcbbf7c71"
+        "ref": "b87d7276fe91371832c344ace7c80eb321e2c921"
       },
       "pwa": "own",
       "back": {
@@ -1166,7 +1187,7 @@
       "play": "/play/hexlume/",
       "source": {
         "kind": "vite",
-        "ref": "313cb6b323081be5ee4a941c113ea255f8a48ee6"
+        "ref": "b1166d0d6f9db0419e1146f4c84fa0c78b8ff533"
       },
       "pwa": "own",
       "back": {
@@ -1192,7 +1213,7 @@
       "play": "/play/rope-cut-puzzle/",
       "source": {
         "kind": "vite",
-        "ref": "9e2f44185ae996ee43c2e6aa491a2efae8ed591b"
+        "ref": "87fc6c9465b62e5131e3cd561cd4308986f79c0d"
       },
       "pwa": "own",
       "back": {
@@ -1220,7 +1241,7 @@
       "play": "/play/upend/",
       "source": {
         "kind": "vite",
-        "ref": "33753613a60ffb08987a9ce6bc94838bd96a4bc4"
+        "ref": "2204101ca128b9c6752142ed09b94659a84df23e"
       },
       "pwa": "own",
       "back": {
@@ -1248,7 +1269,7 @@
       "play": "/play/lumen-deep/",
       "source": {
         "kind": "vite",
-        "ref": "8f21bd0e45bab694abd126b887273907da25c90a"
+        "ref": "9c386b988b8fe46696ea3af8b4e467d62202424c"
       },
       "pwa": "own",
       "back": {
@@ -1483,6 +1504,48 @@
         "pos": "tl",
         "y": 44
       }
+    },
+    {
+      "id": "box-pusher",
+      "name": "Box Pusher",
+      "section": "games",
+      "category": "puzzle",
+      "url": "https://zach-shirley.github.io/box-pusher/",
+      "repo": "https://github.com/Zach-Shirley/box-pusher",
+      "pitch": "Push every crate onto a glowing pad. 24 warehouse puzzles, each with an exact par.",
+      "tags": [
+        "puzzle"
+      ],
+      "accent": "#c98a3f",
+      "status": "live",
+      "installable": true,
+      "play": "/play/box-pusher/",
+      "source": {
+        "kind": "vite",
+        "ref": "56a1135ebe0741b06f260b829e26f2a395cdc4b4"
+      },
+      "pwa": "own"
+    },
+    {
+      "id": "light-flip",
+      "name": "Light Flip",
+      "section": "games",
+      "category": "puzzle",
+      "url": "https://zach-shirley.github.io/light-flip/",
+      "repo": "https://github.com/Zach-Shirley/light-flip",
+      "pitch": "Switch every lamp off. Each press flips a lamp and its neighbours. 30 puzzles with par.",
+      "tags": [
+        "puzzle"
+      ],
+      "accent": "#e8c547",
+      "status": "live",
+      "installable": true,
+      "play": "/play/light-flip/",
+      "source": {
+        "kind": "vite",
+        "ref": "91df604a102a9fce7e066a62e0e143efd0125e7d"
+      },
+      "pwa": "own"
     },
     {
       "id": "clingshot",
@@ -1840,6 +1903,69 @@
       }
     },
     {
+      "id": "bubble-shooter",
+      "name": "Bubble Shooter",
+      "section": "games",
+      "category": "action",
+      "url": "https://zach-shirley.github.io/bubble-shooter/",
+      "repo": "https://github.com/Zach-Shirley/bubble-shooter",
+      "pitch": "Aim, bounce and pop: match three of a colour before the bubbles reach the line.",
+      "tags": [
+        "arcade"
+      ],
+      "accent": "#4aa8e0",
+      "status": "live",
+      "installable": true,
+      "play": "/play/bubble-shooter/",
+      "source": {
+        "kind": "vite",
+        "ref": "0d46a20e035d6af14be9041187d2a90e736b9a99"
+      },
+      "pwa": "own"
+    },
+    {
+      "id": "moon-lander",
+      "name": "Moon Lander",
+      "section": "games",
+      "category": "action",
+      "url": "https://zach-shirley.github.io/moon-lander/",
+      "repo": "https://github.com/Zach-Shirley/moon-lander",
+      "pitch": "Steer a little lander onto the pads. 12 missions with wind, gravity and fuel.",
+      "tags": [
+        "arcade"
+      ],
+      "accent": "#9aa3b5",
+      "status": "live",
+      "installable": true,
+      "play": "/play/moon-lander/",
+      "source": {
+        "kind": "vite",
+        "ref": "1b98644b8424d31aabcb9c377680d488b0cbe1bb"
+      },
+      "pwa": "own"
+    },
+    {
+      "id": "mini-golf",
+      "name": "Mini Golf",
+      "section": "games",
+      "category": "action",
+      "url": "https://zach-shirley.github.io/mini-golf/",
+      "repo": "https://github.com/Zach-Shirley/mini-golf",
+      "pitch": "Nine holes with bumpers, sand, water, slopes and a spinning gate. Pull back and putt.",
+      "tags": [
+        "arcade"
+      ],
+      "accent": "#4fb35a",
+      "status": "live",
+      "installable": true,
+      "play": "/play/mini-golf/",
+      "source": {
+        "kind": "vite",
+        "ref": "b725bc31aad07e9177885269f6ac3d6f949cb1b6"
+      },
+      "pwa": "own"
+    },
+    {
       "id": "honk-empire",
       "name": "Goose Clicker",
       "aka": "Honk Empire",
@@ -1907,7 +2033,7 @@
       "play": "/play/nebula-haul/",
       "source": {
         "kind": "vite",
-        "ref": "93cc1e70bf0e9d6191cda4819f86b5b9e239498e"
+        "ref": "cd69953892e6e03c6608c2a376ed43faae7b0a24"
       },
       "pwa": "own",
       "back": {
