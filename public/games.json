@@ -99,7 +99,7 @@
       "play": "/play/communist-poker/",
       "source": {
         "kind": "vite",
-        "ref": "47fb3e24d5ac13de4603cae21b9e1f208649a82a"
+        "ref": "c188d0281fba2c67c7f0e5d7f2961ac0dab97a38"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -127,7 +127,7 @@
       "play": "/play/split-or-steal-poker/",
       "source": {
         "kind": "vite",
-        "ref": "8684b8f5e8f404dbf2d80a3132997ac7f10fe40a"
+        "ref": "3c00db1c6776b92298a7481225c75f2ae05dbec5"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -183,7 +183,7 @@
       "play": "/play/crazy-pineapple-poker/",
       "source": {
         "kind": "vite",
-        "ref": "0fb48029e5e962c338ede7671452ca4f91dad039"
+        "ref": "401f0e9489cdbbdcf383cade6cf2f1c717fd9a89"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -211,7 +211,7 @@
       "play": "/play/bounty-holdem/",
       "source": {
         "kind": "vite",
-        "ref": "aa2a385efad04100d41a70eba0f1754f1f785251"
+        "ref": "2b6215fe0856594a251c48ca41706515501583be"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -324,7 +324,7 @@
       "play": "/play/diplomatic-chess/",
       "source": {
         "kind": "vite",
-        "ref": "1d7abaa2b42c5a44fde8949d04d1b5121bfffba6"
+        "ref": "3f6b59f3fd1e78a0a73d05cddad0841f309d33e2"
       },
       "pwa": "own",
       "back": {
@@ -428,7 +428,7 @@
       "play": "/play/chess-960/",
       "source": {
         "kind": "vite",
-        "ref": "b82683a14db989f656e362241be4f7aff19ea8c7"
+        "ref": "b651e68efb2d4542aec4c140ed95fc92895b20f5"
       },
       "pwa": "own",
       "family": "chess-variants",
@@ -455,7 +455,7 @@
       "play": "/play/king-of-the-hill-chess/",
       "source": {
         "kind": "vite",
-        "ref": "d336f50eb90410cd92ae714472488880d2c5e1e4"
+        "ref": "9e3d596a2864b676956b2016281d94d78aa4d43a"
       },
       "pwa": "own",
       "family": "chess-variants",
@@ -482,7 +482,7 @@
       "play": "/play/three-check-chess/",
       "source": {
         "kind": "vite",
-        "ref": "7b4bd097e084de6ef375fd35bce7240623eb1f00"
+        "ref": "c6fdddde5633fada54f9fcafdc58f61590d73755"
       },
       "pwa": "own",
       "family": "chess-variants",
@@ -590,7 +590,7 @@
       "play": "/play/dice-chess/",
       "source": {
         "kind": "vite",
-        "ref": "27f0c14bf26c87493785e5083c8ba3d90dcdfebc"
+        "ref": "e8ce4f5e6be46c5e758a4b20e3a70591b22227a4"
       },
       "pwa": "own",
       "family": "chess-variants",
@@ -618,7 +618,7 @@
       "play": "/play/spades/",
       "source": {
         "kind": "vite",
-        "ref": "b0aa58443212be8d6f8a3f8f64ce9a5a5d967303"
+        "ref": "c1884d6c1a548c482d3cc174a3957c349335f7a7"
       },
       "pwa": "own",
       "back": {
@@ -644,7 +644,7 @@
       "play": "/play/cutthroat-spades/",
       "source": {
         "kind": "vite",
-        "ref": "df47f5c8930165c0f9fbeeea56960a882c74c378"
+        "ref": "670ffe7937ff59f7ea10981980ea4e1b52a49bfe"
       },
       "pwa": "own",
       "back": {
@@ -670,7 +670,7 @@
       "play": "/play/mirror-spades/",
       "source": {
         "kind": "vite",
-        "ref": "587ecf2ea91abd3e4b6dd475237ca25f21dce8a7"
+        "ref": "f1852de00ea08bf31dcddaa536be98b16912cbf3"
       },
       "pwa": "own",
       "back": {
@@ -746,7 +746,7 @@
       "play": "/play/solitaire/",
       "source": {
         "kind": "vite",
-        "ref": "b56577fe70090d9b97d122c38c1625318a33daa5"
+        "ref": "4dc786a59af4db3da3d8c6c376a2b10ec4085077"
       },
       "pwa": "own",
       "back": {
@@ -826,7 +826,7 @@
       "play": "/play/lanternfall/",
       "source": {
         "kind": "vite",
-        "ref": "49acadc7485e23b15bc9eb37d392d9c3264b9f28"
+        "ref": "8a761258288b27c649f0e1e6cd0c6e8b5b76db04"
       },
       "pwa": "own",
       "back": {
@@ -1087,7 +1087,7 @@
       "play": "/play/paddle-duel/",
       "source": {
         "kind": "vite",
-        "ref": "9027385839904edbf7018f55a8dbe230eb667d12"
+        "ref": "1e4b1d8d985d785d5e65b6626af3397767cff0e5"
       },
       "pwa": "own",
       "back": {
@@ -1113,7 +1113,7 @@
       "play": "/play/dune-dash/",
       "source": {
         "kind": "vite",
-        "ref": "2b520ee183eb7dc7ac5f3502c6bf97e7c9dd332b"
+        "ref": "7d274f3315fad230f56ed80dedf1601e20165d60"
       },
       "pwa": "own",
       "back": {
@@ -1139,7 +1139,7 @@
       "play": "/play/glowcoil/",
       "source": {
         "kind": "vite",
-        "ref": "8f4a544bc07661411ca041f7200e982f13fc8ad8"
+        "ref": "2a68544d1df378f3f903ba58294c754a6c93f595"
       },
       "pwa": "own",
       "back": {
@@ -1166,7 +1166,7 @@
       "play": "/play/hexlume/",
       "source": {
         "kind": "vite",
-        "ref": "5524313634a9ad20ec30018fd98f8ce954021041"
+        "ref": "8acb4ad65ba3c61114363b6f214c077b14a7db71"
       },
       "pwa": "own",
       "back": {
@@ -1192,7 +1192,7 @@
       "play": "/play/rope-cut-puzzle/",
       "source": {
         "kind": "vite",
-        "ref": "04439f27f5ebd86d99c1c9966cc96e924673a202"
+        "ref": "0201e0b56db209f83659ce650dbd4d021e95ce85"
       },
       "pwa": "own",
       "back": {
@@ -1220,7 +1220,7 @@
       "play": "/play/upend/",
       "source": {
         "kind": "vite",
-        "ref": "ca491dbfceddb98a6738c09614556bc74bf2b85a"
+        "ref": "6092e4fa1af976272d326c6951b1b4fe178ba1a4"
       },
       "pwa": "own",
       "back": {
@@ -1248,7 +1248,7 @@
       "play": "/play/lumen-deep/",
       "source": {
         "kind": "vite",
-        "ref": "db8243137c8deacc3ea37f5c6cf060ab98a1bb02"
+        "ref": "5f97432e12f1e09975b5e507f799bb17bb6e4687"
       },
       "pwa": "own",
       "back": {
@@ -1460,6 +1460,31 @@
       }
     },
     {
+      "id": "match-three",
+      "name": "Match Three",
+      "section": "games",
+      "category": "puzzle",
+      "url": "https://zach-shirley.github.io/match-three/",
+      "repo": "https://github.com/Zach-Shirley/match-three",
+      "pitch": "Swap sea-glass gems to make rows of three. 12 levels, ice to break and a 90-second Rush.",
+      "tags": [
+        "puzzle"
+      ],
+      "accent": "#3fb8c9",
+      "status": "live",
+      "installable": true,
+      "play": "/play/match-three/",
+      "source": {
+        "kind": "vite",
+        "ref": "350147577a35662470ab1dadbaa00d2e690dd44a"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 44
+      }
+    },
+    {
       "id": "clingshot",
       "name": "Sticky Jump Ninja",
       "aka": "Clingshot",
@@ -1478,7 +1503,7 @@
       "play": "/play/clingshot/",
       "source": {
         "kind": "vite",
-        "ref": "f4759d15ded1f677ba695a03f85a8b33d46f4206"
+        "ref": "65bee80b79242c200b6aa716f9414cb9849fa701"
       },
       "pwa": "own",
       "back": {
@@ -1741,6 +1766,80 @@
       }
     },
     {
+      "id": "space-rock-shooter",
+      "name": "Space Rock Shooter",
+      "section": "games",
+      "category": "action",
+      "url": "https://zach-shirley.github.io/space-rock-shooter/",
+      "repo": "https://github.com/Zach-Shirley/space-rock-shooter",
+      "pitch": "A wrap-around space shooter. Blast drifting rocks, dodge drones, survive the waves.",
+      "tags": [
+        "arcade"
+      ],
+      "accent": "#7a6cff",
+      "status": "live",
+      "installable": true,
+      "play": "/play/space-rock-shooter/",
+      "source": {
+        "kind": "vite",
+        "ref": "3a669c18f974efb972e80d6398337fc64a7e55c8"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 44
+      }
+    },
+    {
+      "id": "block-tower",
+      "name": "Block Tower",
+      "section": "games",
+      "category": "action",
+      "url": "https://zach-shirley.github.io/block-tower/",
+      "repo": "https://github.com/Zach-Shirley/block-tower",
+      "pitch": "Drop wobbly toy blocks from a crane and stack them as high as you can. Real physics.",
+      "tags": [
+        "arcade"
+      ],
+      "accent": "#e0913a",
+      "status": "live",
+      "installable": true,
+      "play": "/play/block-tower/",
+      "source": {
+        "kind": "vite",
+        "ref": "6eced7fd75761b9f2336af3700c3d67f212b4826"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "bl"
+      }
+    },
+    {
+      "id": "time-trial-racer",
+      "name": "Time Trial Racer",
+      "section": "games",
+      "category": "action",
+      "url": "https://zach-shirley.github.io/time-trial-racer/",
+      "repo": "https://github.com/Zach-Shirley/time-trial-racer",
+      "pitch": "Top-down time trials: four tracks, three laps, medals and a ghost of your best run.",
+      "tags": [
+        "arcade"
+      ],
+      "accent": "#d94a4a",
+      "status": "live",
+      "installable": true,
+      "play": "/play/time-trial-racer/",
+      "source": {
+        "kind": "vite",
+        "ref": "ac3f13ddef8929517dbd7a9290cc985e5fc5daa0"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 44
+      }
+    },
+    {
       "id": "honk-empire",
       "name": "Goose Clicker",
       "aka": "Honk Empire",
@@ -1759,7 +1858,7 @@
       "play": "/play/honk-empire/",
       "source": {
         "kind": "vite",
-        "ref": "a7672e121de7697a1c353f10a7127b27fd1c98b5"
+        "ref": "c6f2879c7bea01df8840ad73a757b9f199d61bcf"
       },
       "pwa": "own"
     },
@@ -1781,7 +1880,7 @@
       "play": "/play/hookfall/",
       "source": {
         "kind": "vite",
-        "ref": "84136f0aea1b23f7330e6cf48bf2d1fb9a954cd3"
+        "ref": "2b9115c4dca96068e58314409809702f36759db7"
       },
       "pwa": "own",
       "back": {
@@ -1808,7 +1907,7 @@
       "play": "/play/nebula-haul/",
       "source": {
         "kind": "vite",
-        "ref": "1bcb076fd660b22b83f99e6fcaafb611d0070aea"
+        "ref": "80c0a509d51704f1a02f776c64d9ad54ea07d749"
       },
       "pwa": "own",
       "back": {

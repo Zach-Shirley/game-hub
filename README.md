@@ -4,13 +4,13 @@
 
 **Live:** https://foundry-arcade.vercel.app
 
-**Status:** live. All 69 games are built into this site and play at `/play/<game>/`. 62 of them install as their own apps and work offline (every game except Hearts, Pastra, Poker Simulator, Hex Balance and the Knight/Remorse/Cooldown chess games). Planned: a custom domain and a shared high-score backend ([docs/API.md](docs/API.md)). "Foundry Arcade" is a working name.
+**Status:** live. All 73 games are built into this site and play at `/play/<game>/`. 66 of them install as their own apps and work offline (every game except Hearts, Pastra, Poker Simulator, Hex Balance and the Knight/Remorse/Cooldown chess games). Planned: a custom domain and a shared high-score backend ([docs/API.md](docs/API.md)). "Foundry Arcade" is a working name.
 
 ![The hub: the Featured banner, a category jump bar and category sections of game cards](docs/hub.jpg)
 
 ## What's on it
 
-69 games, listed in `public/games.json`. The page opens with **Featured**: the games Zach develops in depth (`"featured": true`; Firelight for now). Below it, every other game sits in a category section, in the order of the `categories` list: Chess & Poker Variants (two family tiles), Card & Board, Classics, .io Arenas, Puzzle, Arcade & Action, Idle & Sim. A jump bar links to each section and search filters across all of them. Cards use plain genre names with each game's own title as a small subtitle. Every game page has a small "← Arcade" pill back to the hub. Handicap Duel and Floorwise were taken off the hub on 2026-12-04 (not arcade games); their repos are unchanged.
+73 games, listed in `public/games.json`. The page opens with **Featured**: the games Zach develops in depth (`"featured": true`; Firelight for now). Below it, every other game sits in a category section, in the order of the `categories` list: Chess & Poker Variants (two family tiles), Card & Board, Classics, .io Arenas, Puzzle, Arcade & Action, Idle & Sim. A jump bar links to each section and search filters across all of them. Cards use plain genre names with each game's own title as a small subtitle. Every game page has a small "← Arcade" pill back to the hub. Handicap Duel and Floorwise were taken off the hub on 2026-12-04 (not arcade games); their repos are unchanged.
 
 A family of variants shows as one tile that opens a picker page (`/poker/`, `/chess/`) with a card per variant. How families work, and the plan for Poker Variants, is in [docs/FAMILIES.md](docs/FAMILIES.md).
 
