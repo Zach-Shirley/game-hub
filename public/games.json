@@ -903,7 +903,11 @@
         "kind": "vite",
         "ref": "0d081c35a3456e8783b75260e5a5f07d0c13c221"
       },
-      "pwa": "own"
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 44
+      }
     },
     {
       "id": "tic-tac-toe",
@@ -1524,7 +1528,11 @@
         "kind": "vite",
         "ref": "56a1135ebe0741b06f260b829e26f2a395cdc4b4"
       },
-      "pwa": "own"
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 44
+      }
     },
     {
       "id": "light-flip",
@@ -1545,7 +1553,11 @@
         "kind": "vite",
         "ref": "91df604a102a9fce7e066a62e0e143efd0125e7d"
       },
-      "pwa": "own"
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 44
+      }
     },
     {
       "id": "clingshot",
@@ -1921,7 +1933,11 @@
         "kind": "vite",
         "ref": "0d46a20e035d6af14be9041187d2a90e736b9a99"
       },
-      "pwa": "own"
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 44
+      }
     },
     {
       "id": "moon-lander",
@@ -1942,7 +1958,11 @@
         "kind": "vite",
         "ref": "1b98644b8424d31aabcb9c377680d488b0cbe1bb"
       },
-      "pwa": "own"
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 44
+      }
     },
     {
       "id": "mini-golf",
@@ -1963,7 +1983,11 @@
         "kind": "vite",
         "ref": "b725bc31aad07e9177885269f6ac3d6f949cb1b6"
       },
-      "pwa": "own"
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 44
+      }
     },
     {
       "id": "honk-empire",
@@ -2033,7 +2057,7 @@
       "play": "/play/nebula-haul/",
       "source": {
         "kind": "vite",
-        "ref": "cd69953892e6e03c6608c2a376ed43faae7b0a24"
+        "ref": "84e91fc6797344ce679a3627b012a529ef7eb647"
       },
       "pwa": "own",
       "back": {
