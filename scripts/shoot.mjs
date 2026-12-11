@@ -2,7 +2,7 @@ import { chromium } from 'playwright';
 import fs from 'node:fs';
 const games = JSON.parse(fs.readFileSync('public/games.json','utf8')).games;
 const only = process.argv.slice(2);
-const browser = await chromium.launch();
+const browser = await chromium.launch({ args: ['--mute-audio'] });
 const report = [];
 for (const g of games) {
   if (only.length && !only.includes(g.id)) continue;

@@ -8,7 +8,7 @@ const base = /^https?:/.test(args[0] || '') ? args.shift() : 'http://localhost:5
 const reg = JSON.parse(fs.readFileSync('public/games.json', 'utf8'));
 const ids = args.length ? args : reg.games.map(g => g.id);
 const views = { desk: { viewport: { width: 1280, height: 800 } }, phone: { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true } };
-const b = await chromium.launch();
+const b = await chromium.launch({ args: ['--mute-audio'] });
 let bad = 0;
 for (const id of ids) {
   for (const [vn, opt] of Object.entries(views)) {

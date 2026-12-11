@@ -1,7 +1,7 @@
 // Renders the SVG icons to PNGs, and builds og.jpg from the hub itself.
 import { chromium } from 'playwright';
 import fs from 'node:fs';
-const b = await chromium.launch();
+const b = await chromium.launch({ args: ['--mute-audio'] });
 async function png(svg, size, out) {
   const p = await b.newPage({ viewport: { width: size, height: size } });
   await p.setContent(`<style>html,body{margin:0;background:transparent}</style><img src="data:image/svg+xml;base64,${Buffer.from(fs.readFileSync(svg)).toString('base64')}" width="${size}" height="${size}">`);

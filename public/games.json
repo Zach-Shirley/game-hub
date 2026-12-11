@@ -43,7 +43,7 @@
       "play": "/play/holdem/",
       "source": {
         "kind": "vite",
-        "ref": "0d80ba11d823a00cc04db0b37f919218c178e725"
+        "ref": "c7b27f5dc6c3c4af71dd98f976686f6af936dc3b"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -71,7 +71,7 @@
       "play": "/play/joker-holdem/",
       "source": {
         "kind": "vite",
-        "ref": "b98ac93027474d9e308dd2d67f0961b34be0400e"
+        "ref": "bea7baca9960374a73db501bd88cae5b2022309f"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -99,7 +99,7 @@
       "play": "/play/communist-poker/",
       "source": {
         "kind": "vite",
-        "ref": "5f194c0831f8436988a4a3b6186c795d8d430e78"
+        "ref": "86f9719731ddfa49041b149277bbf66ab2320e0f"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -127,7 +127,7 @@
       "play": "/play/split-or-steal-poker/",
       "source": {
         "kind": "vite",
-        "ref": "704488a574f255773a736907dae4e8355adcec27"
+        "ref": "a1cdf9e6005c05bdb783b6ece632d953f28e88d7"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -155,7 +155,7 @@
       "play": "/play/omaha-poker/",
       "source": {
         "kind": "vite",
-        "ref": "0906553fa599afc662135c7a9e66fba1c94ed5fd"
+        "ref": "820cf818ce56c34caebd542517dcf42f0768c8cd"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -183,7 +183,7 @@
       "play": "/play/crazy-pineapple-poker/",
       "source": {
         "kind": "vite",
-        "ref": "c9648a09ed8c8b9e544c0c2992c7fe48dcd3d352"
+        "ref": "1d284899a99ebd7b4bd5694c7ccd636172b0a117"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -211,7 +211,7 @@
       "play": "/play/bounty-holdem/",
       "source": {
         "kind": "vite",
-        "ref": "cb9a6a6d5852c1ab96794d12abf83596333d8bc3"
+        "ref": "e0a3e68fbb5df43beb85d5ac7581ef65ddb4c174"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -239,7 +239,7 @@
       "play": "/play/short-deck-holdem/",
       "source": {
         "kind": "vite",
-        "ref": "7725f4829ae65fc01b89f2c815fc8a66eaebd79b"
+        "ref": "fab13cc0dd55e91b6df2a208d5aae2972fd7bab8"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -268,7 +268,7 @@
       "play": "/play/poker/",
       "source": {
         "kind": "vite",
-        "ref": "1608e67ff5c7c2e0cfc5d909b7ce4eca39dfdcee"
+        "ref": "bca11abcc3e43453a79502ec0542c5d633cbf880"
       },
       "family": "poker-variants",
       "twist": "The trainer: Hold'em against up to eight bots, with a coach that grades every move you make.",
@@ -297,7 +297,7 @@
       "play": "/play/chess/",
       "source": {
         "kind": "vite",
-        "ref": "c3c7979375a330cf89e28a1e1b8776d800bebef7"
+        "ref": "faf5c07f1f5abd4c0762931deaa61959e03eafd4"
       },
       "pwa": "own",
       "back": {
@@ -324,7 +324,7 @@
       "play": "/play/diplomatic-chess/",
       "source": {
         "kind": "vite",
-        "ref": "c3481506e8258f0d608c2012d3a915a34b02d7de"
+        "ref": "6d03830c4871032c438b0efc9d2f5c7d81c527a7"
       },
       "pwa": "own",
       "back": {
@@ -351,7 +351,7 @@
       "play": "/play/amnesia-chess/",
       "source": {
         "kind": "vite",
-        "ref": "233f83dd1c187005eb120b2daaf9308cdae907d6"
+        "ref": "5692f14052ba5a38278e45d81a78564eef9bbd6b"
       },
       "pwa": "own",
       "back": {
@@ -428,7 +428,7 @@
       "play": "/play/chess-960/",
       "source": {
         "kind": "vite",
-        "ref": "253e313cfbe3cdcaed6988801269512111777ced"
+        "ref": "820dd598e4442ea828c43529035926ae91b3b5af"
       },
       "pwa": "own",
       "family": "chess-variants",
@@ -455,7 +455,7 @@
       "play": "/play/king-of-the-hill-chess/",
       "source": {
         "kind": "vite",
-        "ref": "f6ed019d23186dba6d0db48db7769ba828cb3ab0"
+        "ref": "d4006356da1baad4f70defe97c0a7ae10085591a"
       },
       "pwa": "own",
       "family": "chess-variants",
@@ -482,7 +482,7 @@
       "play": "/play/three-check-chess/",
       "source": {
         "kind": "vite",
-        "ref": "3a0d9ee24ef5b3b1d72a4edafc398fed9645dc5a"
+        "ref": "8376bd84a972bd2282548564378fdeb0249fb0c1"
       },
       "pwa": "own",
       "family": "chess-variants",
@@ -509,7 +509,7 @@
       "play": "/play/atomic-chess/",
       "source": {
         "kind": "vite",
-        "ref": "877b7680c612f088c4441292e3f0ad363de84a28"
+        "ref": "39a0178ac479a05fae772101c02c3f85f4b4d9b2"
       },
       "pwa": "own",
       "family": "chess-variants",
@@ -536,7 +536,7 @@
       "play": "/play/fog-of-war-chess/",
       "source": {
         "kind": "vite",
-        "ref": "4553d48c8004f3e445a3c52b1727c716278bedc5"
+        "ref": "d758ac8fbc7c18f0033f2e34fbc9fc05211d59bd"
       },
       "pwa": "own",
       "family": "chess-variants",
@@ -563,7 +563,7 @@
       "play": "/play/horde-chess/",
       "source": {
         "kind": "vite",
-        "ref": "22a57221083dfc954df2f7c8bbc5bed4d61d0517"
+        "ref": "b1121e67e7e5c908417a90d681b3633ae3e88f4a"
       },
       "pwa": "own",
       "family": "chess-variants",
@@ -590,7 +590,7 @@
       "play": "/play/dice-chess/",
       "source": {
         "kind": "vite",
-        "ref": "538f73cb876f268e875e68aff9181e0bddde1583"
+        "ref": "f916213d93916813a49c346840a7ed04f00ccdbe"
       },
       "pwa": "own",
       "family": "chess-variants",
@@ -618,7 +618,7 @@
       "play": "/play/spades/",
       "source": {
         "kind": "vite",
-        "ref": "ff9c8c269bde7acc24a1332318237ca3b4477c30"
+        "ref": "f5c4c940618e852e0e8e4b88b1b5d56c61e6de5a"
       },
       "pwa": "own",
       "back": {
@@ -644,7 +644,7 @@
       "play": "/play/cutthroat-spades/",
       "source": {
         "kind": "vite",
-        "ref": "912212107e12d10dd4e9f93ef068437498589e90"
+        "ref": "bfd8d0f6fc3323a9137d719d31665b6bb6a859ce"
       },
       "pwa": "own",
       "back": {
@@ -670,7 +670,7 @@
       "play": "/play/mirror-spades/",
       "source": {
         "kind": "vite",
-        "ref": "ba6626e623f05a50c86ccff17bedee6fdd06d988"
+        "ref": "7709af27d9e44bb1601507ef72bbe3aeed99ff8e"
       },
       "pwa": "own",
       "back": {
@@ -697,7 +697,7 @@
       "play": "/play/hearts/",
       "source": {
         "kind": "vite",
-        "ref": "98a4902b068fc1c5a029e491fbefa3b1367a40a3"
+        "ref": "21bc9d1dd286971ad839b3a37d84ec5a21a99fd9"
       },
       "back": {
         "pos": "tl",
@@ -721,7 +721,7 @@
       "play": "/play/pastra/",
       "source": {
         "kind": "vite",
-        "ref": "8efb434b45b49f3e90f665cdd12845ce2c57a5f2"
+        "ref": "e9a08893dca22d009a7835095c555e70c054131b"
       },
       "back": {
         "pos": "br"
@@ -746,7 +746,7 @@
       "play": "/play/solitaire/",
       "source": {
         "kind": "vite",
-        "ref": "c70c149e6e2be92b8914d6693a59d6397b21c156"
+        "ref": "45d0d37d4950005343817e5bc138860457147528"
       },
       "pwa": "own",
       "back": {
@@ -772,7 +772,7 @@
       "play": "/play/checkers/",
       "source": {
         "kind": "vite",
-        "ref": "b6e15e76a1b7079d7e94081f820bbaedad44621f"
+        "ref": "ac79ddf3eaa7e03ede5edcc9d52e7fa3af6b2767"
       },
       "pwa": "own",
       "back": {
@@ -798,7 +798,7 @@
       "play": "/play/dominoes/",
       "source": {
         "kind": "vite",
-        "ref": "f38691dec420f395a7cbdacd829fd5d9f43d74df"
+        "ref": "e79a15a42907120bd3aee13256b2759ba7816e80"
       },
       "pwa": "own",
       "back": {
@@ -826,12 +826,12 @@
       "play": "/play/lanternfall/",
       "source": {
         "kind": "vite",
-        "ref": "634a5cf0bd85b896983d099a67234d76c393e147"
+        "ref": "3c8022fa1b17f140d58ae751b2f934aec7784ae2"
       },
       "pwa": "own",
       "back": {
         "pos": "tl",
-        "y": 84
+        "y": 126
       }
     },
     {
@@ -852,7 +852,7 @@
       "play": "/play/knight-checkers/",
       "source": {
         "kind": "vite",
-        "ref": "dbd28e34326d2e39a2d58e04b3b81f659cf24da3"
+        "ref": "9d161acc2c237ad10dd54a10ad2adff154c67090"
       },
       "back": {
         "pos": "tc"
@@ -877,7 +877,7 @@
       "play": "/play/hex-balance/",
       "source": {
         "kind": "vite",
-        "ref": "6c86933799911a87354484255b83a440ece0c1a1"
+        "ref": "2348b559d3bc224309f082d7c63b994370e3c12f"
       },
       "back": {
         "pos": "br",
@@ -901,7 +901,7 @@
       "play": "/play/four-in-a-row/",
       "source": {
         "kind": "vite",
-        "ref": "0d081c35a3456e8783b75260e5a5f07d0c13c221"
+        "ref": "539b802dad96eb6380725000d6f02b54533b2cc5"
       },
       "pwa": "own",
       "back": {
@@ -927,7 +927,7 @@
       "play": "/play/tic-tac-toe/",
       "source": {
         "kind": "vite",
-        "ref": "7c5bc634f34c78778f951c2d2af66c104bd1f04c"
+        "ref": "ff9a78803dd2ee69bff1eaf296566f3d0f6a21bc"
       },
       "pwa": "own",
       "back": {
@@ -954,7 +954,7 @@
       "play": "/play/hangman/",
       "source": {
         "kind": "vite",
-        "ref": "11cfddbd154f37f52f8476a8c654dd74b73e5e52"
+        "ref": "2101db46224f8b871caa47009fd9433de31706ee"
       },
       "pwa": "own",
       "back": {
@@ -979,7 +979,7 @@
       "play": "/play/wyrmlet/",
       "source": {
         "kind": "vite",
-        "ref": "62ff04e75329589c527c34039a7cc7f50c54bdf3"
+        "ref": "ec6e1e6824c44f02263a175cf0be0d93063446c0"
       },
       "pwa": "own",
       "back": {
@@ -1112,7 +1112,7 @@
       "play": "/play/paddle-duel/",
       "source": {
         "kind": "vite",
-        "ref": "4cb5d46bc12d364593a815bc60e52e203104efec"
+        "ref": "8852cfd5d317fa389e3263ae6b559de8c542fc6b"
       },
       "pwa": "own",
       "back": {
@@ -1138,7 +1138,7 @@
       "play": "/play/dune-dash/",
       "source": {
         "kind": "vite",
-        "ref": "3668a82465f14a9b033f4995b7a340dc0b2b5099"
+        "ref": "68abefc5b8c40943f30f351382f78bb89aaf8ac5"
       },
       "pwa": "own",
       "back": {
@@ -1164,7 +1164,7 @@
       "play": "/play/glowcoil/",
       "source": {
         "kind": "vite",
-        "ref": "b87d7276fe91371832c344ace7c80eb321e2c921"
+        "ref": "62b2244efacd244b01723822a7eee9e3eaee6603"
       },
       "pwa": "own",
       "back": {
@@ -1191,7 +1191,7 @@
       "play": "/play/hexlume/",
       "source": {
         "kind": "vite",
-        "ref": "b1166d0d6f9db0419e1146f4c84fa0c78b8ff533"
+        "ref": "d58161ef803379b6fb00cb70b2dc6e2a959b2cf8"
       },
       "pwa": "own",
       "back": {
@@ -1217,7 +1217,7 @@
       "play": "/play/rope-cut-puzzle/",
       "source": {
         "kind": "vite",
-        "ref": "87fc6c9465b62e5131e3cd561cd4308986f79c0d"
+        "ref": "7336037bdfaafc32c6d1e7697cc8398ff9fa1abf"
       },
       "pwa": "own",
       "back": {
@@ -1245,7 +1245,7 @@
       "play": "/play/upend/",
       "source": {
         "kind": "vite",
-        "ref": "2204101ca128b9c6752142ed09b94659a84df23e"
+        "ref": "4b6a782c9c246f602c56f2d6fbb409e124f85279"
       },
       "pwa": "own",
       "back": {
@@ -1273,7 +1273,7 @@
       "play": "/play/lumen-deep/",
       "source": {
         "kind": "vite",
-        "ref": "9c386b988b8fe46696ea3af8b4e467d62202424c"
+        "ref": "25d6fa0523aa4707985c49108b595bd019bdcdb7"
       },
       "pwa": "own",
       "back": {
@@ -1448,7 +1448,7 @@
       "play": "/play/afterimage/",
       "source": {
         "kind": "vite",
-        "ref": "e4da837a3ab376997a0f5d2fb100faa75de0ed94"
+        "ref": "873831787aacb208a5034a6418ddb5c61bfa015d"
       },
       "pwa": "arcade",
       "installable": true,
@@ -1475,7 +1475,7 @@
       "play": "/play/order-up/",
       "source": {
         "kind": "vite",
-        "ref": "039ae6f0dd086289cd98ecf18a1039842aa28aa0"
+        "ref": "df1cd32c2074222c7074bccd3834a5fd2ba7d91d"
       },
       "pwa": "arcade",
       "installable": true,
@@ -1526,7 +1526,7 @@
       "play": "/play/box-pusher/",
       "source": {
         "kind": "vite",
-        "ref": "56a1135ebe0741b06f260b829e26f2a395cdc4b4"
+        "ref": "a5a62aaac1ce76cd2b614230c64411a84bbc9c2b"
       },
       "pwa": "own",
       "back": {
@@ -1578,7 +1578,7 @@
       "play": "/play/clingshot/",
       "source": {
         "kind": "vite",
-        "ref": "65bee80b79242c200b6aa716f9414cb9849fa701"
+        "ref": "4d441c5ec8520fb8cd2352f72dfdcb49ddf293fc"
       },
       "pwa": "own",
       "back": {
@@ -1651,7 +1651,7 @@
       "play": "/play/tower-defense/",
       "source": {
         "kind": "vite",
-        "ref": "4ac0082df5ed067c583573244e5bae35111bf812"
+        "ref": "96d924c4784d4b7b3813e4f433081b43b837d9e6"
       },
       "pwa": "own",
       "back": {
@@ -1677,7 +1677,7 @@
       "play": "/play/mini-pinball/",
       "source": {
         "kind": "vite",
-        "ref": "2a13803f30401c635d80f6a90bcf2ed4f5c77735"
+        "ref": "af821af929c3f67998567fe18ba638d6f06f9070"
       },
       "pwa": "own",
       "back": {
@@ -1701,7 +1701,7 @@
       "play": "/play/traffic-dodge/",
       "source": {
         "kind": "vite",
-        "ref": "ce916455f8f18aa20b53daed7fc644a9b5a1e310"
+        "ref": "e63ed667a89d5a1ac5aa97be4ae533335572fa19"
       },
       "pwa": "own",
       "back": {
@@ -1727,7 +1727,7 @@
       "play": "/play/rhythm-tap/",
       "source": {
         "kind": "vite",
-        "ref": "2c86d652c1766a777fa4ab028add427b93585822"
+        "ref": "8009eb28231a505c8752aa97259429f1c3d6aa7e"
       },
       "pwa": "own",
       "back": {
@@ -1780,7 +1780,7 @@
       "play": "/play/cloudhopper/",
       "source": {
         "kind": "vite",
-        "ref": "2b76200b1dfa5a3d4c508decb2906aa239cc3c35"
+        "ref": "ca8e45abab7b4866ca161475635d1aae1759760a"
       },
       "pwa": "own",
       "back": {
@@ -2008,7 +2008,7 @@
       "play": "/play/honk-empire/",
       "source": {
         "kind": "vite",
-        "ref": "a3e76d932c152c46238ca449e1ad3ea0ee136d7e"
+        "ref": "766de25cc77b2ff3fbd8de2586ac01f062336a71"
       },
       "pwa": "own"
     },
@@ -2030,7 +2030,7 @@
       "play": "/play/hookfall/",
       "source": {
         "kind": "vite",
-        "ref": "2b9115c4dca96068e58314409809702f36759db7"
+        "ref": "c4b88408aa541c46ed246af2f604a2a4db1e359d"
       },
       "pwa": "own",
       "back": {
@@ -2057,7 +2057,7 @@
       "play": "/play/nebula-haul/",
       "source": {
         "kind": "vite",
-        "ref": "57109ed4e6ffe7ff836d1de5e4fce1640e7e9c63"
+        "ref": "6b1a7aea334104fd51ab3e548bb0f26f407e15ff"
       },
       "pwa": "own",
       "back": {

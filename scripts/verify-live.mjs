@@ -10,7 +10,7 @@ const base = (process.argv[2] || 'https://foundry-arcade.vercel.app').replace(/\
 const origin = new URL(base).origin;
 const reg = await (await fetch(base + '/games.json')).json();
 fs.mkdirSync('shots/verify', { recursive: true });
-const b = await chromium.launch();
+const b = await chromium.launch({ args: ['--mute-audio'] });
 let problems = 0;
 const bad = (...m) => { problems++; console.log('  ✗', ...m); };
 

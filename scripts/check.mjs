@@ -1,7 +1,7 @@
 // Screenshots the hub at desktop and phone width and reports errors. node scripts/check.mjs <url>
 import { chromium } from 'playwright';
 const url = process.argv[2] || 'http://localhost:5340';
-const b = await chromium.launch();
+const b = await chromium.launch({ args: ['--mute-audio'] });
 for (const [name, vp] of [['desktop', { width: 1440, height: 900 }], ['phone', { width: 390, height: 844 }]]) {
   const p = await b.newPage({ viewport: vp });
   const errs = [];

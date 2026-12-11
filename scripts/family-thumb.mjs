@@ -17,7 +17,7 @@ const cards = shown.map((id, i) => {
 }).join('');
 const html = `<html><body style="margin:0;width:640px;height:400px;overflow:hidden;background:radial-gradient(420px 260px at 50% 40%, ${fam.accent}44, #0b0507 75%);display:grid;place-items:center">
 <style>img{position:absolute;left:50%;top:50%;width:280px;height:175px;margin:-100px 0 0 -140px;border-radius:14px;object-fit:cover;box-shadow:0 18px 40px -8px #000c;border:1px solid #ffffff22;transform-origin:50% 120%}</style>${cards}</body></html>`;
-const b = await chromium.launch();
+const b = await chromium.launch({ args: ['--mute-audio'] });
 const p = await b.newPage({ viewport: { width: 640, height: 400 } });
 await p.setContent(html);
 const png = path.join('shots', `${fam.id}.png`);

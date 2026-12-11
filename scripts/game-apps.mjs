@@ -5,7 +5,7 @@ import { chromium } from 'playwright';
 import fs from 'node:fs';
 import path from 'node:path';
 const reg = JSON.parse(fs.readFileSync('public/games.json', 'utf8'));
-const b = await chromium.launch();
+const b = await chromium.launch({ args: ['--mute-audio'] });
 for (const g of reg.games.filter(x => x.pwa === 'arcade')) {
   const src = path.join('node_modules/.cache/arcade-src', g.id);
   const svg = fs.readFileSync(path.join(src, 'public/favicon.svg'), 'utf8');
