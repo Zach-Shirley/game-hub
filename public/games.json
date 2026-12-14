@@ -1309,7 +1309,7 @@
       "play": "/play/glowcoil/",
       "source": {
         "kind": "vite",
-        "ref": "62b2244efacd244b01723822a7eee9e3eaee6603"
+        "ref": "ae528ab406d6e42975176c6a665c2747ea795ca0"
       },
       "pwa": "own",
       "back": {
@@ -1336,7 +1336,7 @@
       "play": "/play/hexlume/",
       "source": {
         "kind": "vite",
-        "ref": "70d9bf4feb18e8952c86979e47bce8023bfa6eba"
+        "ref": "daecc0d1c31185fea9a6854da2b5d0d19c9f2196"
       },
       "pwa": "own",
       "back": {
@@ -1360,12 +1360,11 @@
       "play": "/play/blob-arena/",
       "source": {
         "kind": "vite",
-        "ref": "93cede8845f556329b04dd9e20180a7e34021937"
+        "ref": "4069a3626b75b11a5c70b78d8f5a1aed712cbbdd"
       },
       "pwa": "arcade",
       "back": {
-        "pos": "tl",
-        "y": 120
+        "pos": "tc"
       }
     },
     {
@@ -1400,7 +1399,7 @@
       "category": "io",
       "url": "https://zach-shirley.github.io/bumper-arena/",
       "repo": "https://github.com/Zach-Shirley/bumper-arena",
-      "pitch": "Knock seven bot bumpers off a shrinking platform. Each knock-out makes you heavier.",
+      "pitch": "Ram bots off shrinking arenas with a swinging grapple: four arenas, three modes, unlockable hats.",
       "tags": [
         "io"
       ],
@@ -1410,7 +1409,7 @@
       "play": "/play/bumper-arena/",
       "source": {
         "kind": "static",
-        "ref": "c2d1c51a3257b8fb5dad4de0c0cfd2cb51062796"
+        "ref": "22bdc27a6bcd8d44c61dfaec87ca08ece4d7d1a2"
       },
       "pwa": "arcade",
       "back": {
@@ -1435,7 +1434,7 @@
       "play": "/play/ship-battle/",
       "source": {
         "kind": "static",
-        "ref": "decc3a09bc486e98daddfb01dae3e21909b0d28b"
+        "ref": "56d88087542f2093016b904d24c2cc23e65c3d8a"
       },
       "pwa": "arcade",
       "back": {
@@ -1461,7 +1460,7 @@
       "play": "/play/rope-cut-puzzle/",
       "source": {
         "kind": "vite",
-        "ref": "1661d345a514a5300622a4da4c4d539fda4b81a0"
+        "ref": "e83e92edba1e3c002cd9f545e1b3b80f8caaeb7e"
       },
       "pwa": "own",
       "back": {
@@ -1489,7 +1488,7 @@
       "play": "/play/upend/",
       "source": {
         "kind": "vite",
-        "ref": "db53f52d426944ccbe396f0f46fd1f1ed3df2bcc"
+        "ref": "ba16e857a27f9bb0a4ffafb8cbfd395c22d6f3ac"
       },
       "pwa": "own",
       "back": {
@@ -1692,13 +1691,12 @@
       "play": "/play/afterimage/",
       "source": {
         "kind": "vite",
-        "ref": "7a54d6b67460d5e152e603b1f186ae11202043b6"
+        "ref": "fcb266c6124a07571df2ba56b5c09a0f31960104"
       },
       "pwa": "arcade",
       "installable": true,
       "back": {
-        "pos": "tl",
-        "y": 44
+        "pos": "bl"
       }
     },
     {
@@ -1745,7 +1743,7 @@
       "play": "/play/match-three/",
       "source": {
         "kind": "vite",
-        "ref": "350147577a35662470ab1dadbaa00d2e690dd44a"
+        "ref": "210f7ecdb066e3cf343a932d54599b46dbd455bb"
       },
       "pwa": "own",
       "back": {
@@ -2250,7 +2248,7 @@
       "play": "/play/moon-lander/",
       "source": {
         "kind": "vite",
-        "ref": "1b98644b8424d31aabcb9c377680d488b0cbe1bb"
+        "ref": "efc88c43378d134b32fff4ca442bac841868bb69"
       },
       "pwa": "own",
       "back": {
@@ -2275,7 +2273,7 @@
       "play": "/play/mini-golf/",
       "source": {
         "kind": "vite",
-        "ref": "b725bc31aad07e9177885269f6ac3d6f949cb1b6"
+        "ref": "7bb295d10b38b6dbec8df1cba4e2fa403810a54a"
       },
       "pwa": "own",
       "back": {
