@@ -1,0 +1,32 @@
+{
+  "id": "/play/backgammon/",
+  "name": "Backgammon",
+  "short_name": "Backgammon",
+  "description": "Backgammon against three bot levels, or two players on one screen. Saved as you go.",
+  "start_url": "/play/backgammon/?app",
+  "scope": "/play/backgammon/",
+  "display": "standalone",
+  "background_color": "#111118",
+  "theme_color": "#111118",
+  "categories": [
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "app-icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "app-icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "app-icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

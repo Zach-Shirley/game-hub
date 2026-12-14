@@ -43,7 +43,7 @@
       "play": "/play/holdem/",
       "source": {
         "kind": "vite",
-        "ref": "c7b27f5dc6c3c4af71dd98f976686f6af936dc3b"
+        "ref": "1b6d3c6cbb0a7fe02bb6528b6b5e1e4b1d51098a"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -71,7 +71,7 @@
       "play": "/play/joker-holdem/",
       "source": {
         "kind": "vite",
-        "ref": "bea7baca9960374a73db501bd88cae5b2022309f"
+        "ref": "66a81bf158083ca8c6253390be5937762faddeb7"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -99,7 +99,7 @@
       "play": "/play/communist-poker/",
       "source": {
         "kind": "vite",
-        "ref": "86f9719731ddfa49041b149277bbf66ab2320e0f"
+        "ref": "ba194e62e5b6beba8ddc5663d78e0c943ebe7c9e"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -127,7 +127,7 @@
       "play": "/play/split-or-steal-poker/",
       "source": {
         "kind": "vite",
-        "ref": "a1cdf9e6005c05bdb783b6ece632d953f28e88d7"
+        "ref": "9de07dceb9701de9128763f0fd2ef65a94741993"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -155,7 +155,7 @@
       "play": "/play/omaha-poker/",
       "source": {
         "kind": "vite",
-        "ref": "820cf818ce56c34caebd542517dcf42f0768c8cd"
+        "ref": "b6a54d06136e3e657b4ce2ab1b90da882ea8cf21"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -183,7 +183,7 @@
       "play": "/play/crazy-pineapple-poker/",
       "source": {
         "kind": "vite",
-        "ref": "1d284899a99ebd7b4bd5694c7ccd636172b0a117"
+        "ref": "52c489dc4a37fa4b34462ca1a90db7144eaf5f50"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -211,7 +211,7 @@
       "play": "/play/bounty-holdem/",
       "source": {
         "kind": "vite",
-        "ref": "e0a3e68fbb5df43beb85d5ac7581ef65ddb4c174"
+        "ref": "dc06c5402d359f06dd179bc3f4a2ce8b81f4b08f"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -239,7 +239,7 @@
       "play": "/play/short-deck-holdem/",
       "source": {
         "kind": "vite",
-        "ref": "fab13cc0dd55e91b6df2a208d5aae2972fd7bab8"
+        "ref": "a58284bffa3e5be91e59fa24874a61841f662647"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -268,7 +268,7 @@
       "play": "/play/poker/",
       "source": {
         "kind": "vite",
-        "ref": "bca11abcc3e43453a79502ec0542c5d633cbf880"
+        "ref": "3a060761289de501338832740eb5d56b7dd65aca"
       },
       "family": "poker-variants",
       "twist": "The trainer: Hold'em against up to eight bots, with a coach that grades every move you make.",
@@ -324,7 +324,7 @@
       "play": "/play/diplomatic-chess/",
       "source": {
         "kind": "vite",
-        "ref": "6d03830c4871032c438b0efc9d2f5c7d81c527a7"
+        "ref": "06cb489a99811616d2b1cd846abdc9a542e51122"
       },
       "pwa": "own",
       "back": {
@@ -351,7 +351,7 @@
       "play": "/play/amnesia-chess/",
       "source": {
         "kind": "vite",
-        "ref": "5692f14052ba5a38278e45d81a78564eef9bbd6b"
+        "ref": "e41bbed395ee8a2312e17bf24d85f0af82fbdd15"
       },
       "pwa": "own",
       "back": {
@@ -428,7 +428,7 @@
       "play": "/play/chess-960/",
       "source": {
         "kind": "vite",
-        "ref": "820dd598e4442ea828c43529035926ae91b3b5af"
+        "ref": "b68ecf347fd4c5dc70dede3b4a8be47937400a89"
       },
       "pwa": "own",
       "family": "chess-variants",
@@ -482,7 +482,7 @@
       "play": "/play/three-check-chess/",
       "source": {
         "kind": "vite",
-        "ref": "8376bd84a972bd2282548564378fdeb0249fb0c1"
+        "ref": "472ff920773c2bb398e52e34341523e8a84d76ce"
       },
       "pwa": "own",
       "family": "chess-variants",
@@ -509,7 +509,7 @@
       "play": "/play/atomic-chess/",
       "source": {
         "kind": "vite",
-        "ref": "39a0178ac479a05fae772101c02c3f85f4b4d9b2"
+        "ref": "2285014c5534b7ccf7c7d9683868555223f0f47b"
       },
       "pwa": "own",
       "family": "chess-variants",
@@ -536,7 +536,7 @@
       "play": "/play/fog-of-war-chess/",
       "source": {
         "kind": "vite",
-        "ref": "d758ac8fbc7c18f0033f2e34fbc9fc05211d59bd"
+        "ref": "e90f5d23506ada9b73f602f123ed9427856d18cf"
       },
       "pwa": "own",
       "family": "chess-variants",
@@ -563,7 +563,7 @@
       "play": "/play/horde-chess/",
       "source": {
         "kind": "vite",
-        "ref": "b1121e67e7e5c908417a90d681b3633ae3e88f4a"
+        "ref": "eac402615a66251d30ccfdaf59bf2af7122287f9"
       },
       "pwa": "own",
       "family": "chess-variants",
@@ -590,7 +590,7 @@
       "play": "/play/dice-chess/",
       "source": {
         "kind": "vite",
-        "ref": "f916213d93916813a49c346840a7ed04f00ccdbe"
+        "ref": "0a545ae45dbaeb09c20f49fdf9215e9a172f39e3"
       },
       "pwa": "own",
       "family": "chess-variants",
@@ -826,7 +826,7 @@
       "play": "/play/lanternfall/",
       "source": {
         "kind": "vite",
-        "ref": "3c8022fa1b17f140d58ae751b2f934aec7784ae2"
+        "ref": "0566f28c3e22a67c295ea2e14dc6d608f19e9193"
       },
       "pwa": "own",
       "back": {
@@ -877,7 +877,7 @@
       "play": "/play/hex-balance/",
       "source": {
         "kind": "vite",
-        "ref": "2348b559d3bc224309f082d7c63b994370e3c12f"
+        "ref": "ea253a617d0a9334ca6e02f56bca43f673c214d9"
       },
       "back": {
         "pos": "br",
@@ -907,6 +907,151 @@
       "back": {
         "pos": "tl",
         "y": 44
+      }
+    },
+    {
+      "id": "gin-rummy",
+      "name": "Gin Rummy",
+      "section": "games",
+      "category": "card-board",
+      "url": "https://zach-shirley.github.io/gin-rummy/",
+      "repo": "https://github.com/Zach-Shirley/gin-rummy",
+      "pitch": "Two-player Gin Rummy to 100 against three bot levels, or two people on one device.",
+      "tags": [
+        "card"
+      ],
+      "accent": "#3fa35a",
+      "status": "live",
+      "installable": true,
+      "play": "/play/gin-rummy/",
+      "source": {
+        "kind": "vite",
+        "ref": "a06d72cf8a0d38e176cd066f0876fea159cb7f5f"
+      },
+      "pwa": "arcade",
+      "back": {
+        "pos": "tl",
+        "y": 52
+      }
+    },
+    {
+      "id": "euchre",
+      "name": "Euchre",
+      "section": "games",
+      "category": "card-board",
+      "url": "https://zach-shirley.github.io/euchre/",
+      "repo": "https://github.com/Zach-Shirley/euchre",
+      "pitch": "Four-player partnership Euchre: you and a bot partner against two bots, to ten points.",
+      "tags": [
+        "card"
+      ],
+      "accent": "#c9433f",
+      "status": "live",
+      "installable": true,
+      "play": "/play/euchre/",
+      "source": {
+        "kind": "vite",
+        "ref": "6bc796270b8c637adcf62b58506f02d3971c8117"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 50
+      }
+    },
+    {
+      "id": "cribbage",
+      "name": "Cribbage",
+      "section": "games",
+      "category": "card-board",
+      "url": "https://zach-shirley.github.io/cribbage/",
+      "repo": "https://github.com/Zach-Shirley/cribbage",
+      "pitch": "Cribbage to 121 against a bot, with a real peg board and every hand counted step by step.",
+      "tags": [
+        "card"
+      ],
+      "accent": "#b5803f",
+      "status": "live",
+      "installable": true,
+      "play": "/play/cribbage/",
+      "source": {
+        "kind": "static",
+        "ref": "3b28552222239857052be5c2924ece10d5485b61"
+      },
+      "pwa": "arcade",
+      "back": {
+        "pos": "bl"
+      }
+    },
+    {
+      "id": "backgammon",
+      "name": "Backgammon",
+      "section": "games",
+      "category": "card-board",
+      "url": "https://zach-shirley.github.io/backgammon/",
+      "repo": "https://github.com/Zach-Shirley/backgammon",
+      "pitch": "Backgammon against three bot levels, or two players on one screen. Saved as you go.",
+      "tags": [
+        "board"
+      ],
+      "accent": "#9a5a3a",
+      "status": "live",
+      "installable": true,
+      "play": "/play/backgammon/",
+      "source": {
+        "kind": "static",
+        "ref": "c8ec07f1ac86262ed0f746f77c0ac4510e369cab"
+      },
+      "pwa": "arcade",
+      "back": {
+        "pos": "tl",
+        "y": 48
+      }
+    },
+    {
+      "id": "reversi",
+      "name": "Reversi",
+      "section": "games",
+      "category": "card-board",
+      "url": "https://zach-shirley.github.io/reversi/",
+      "repo": "https://github.com/Zach-Shirley/reversi",
+      "pitch": "Classic 8x8 Reversi against four bots, or two players on one screen.",
+      "tags": [
+        "board"
+      ],
+      "accent": "#2f9a5f",
+      "status": "live",
+      "installable": true,
+      "play": "/play/reversi/",
+      "source": {
+        "kind": "static",
+        "ref": "1c3a56af256d998453a806378b242056fb6196c8"
+      },
+      "pwa": "arcade"
+    },
+    {
+      "id": "sea-battle",
+      "name": "Sea Battle",
+      "section": "games",
+      "category": "card-board",
+      "url": "https://zach-shirley.github.io/sea-battle/",
+      "repo": "https://github.com/Zach-Shirley/sea-battle",
+      "pitch": "Hide five ships, then hunt the other fleet one shot at a time. Bot or two players.",
+      "tags": [
+        "board"
+      ],
+      "accent": "#2a6fb0",
+      "status": "live",
+      "installable": true,
+      "play": "/play/sea-battle/",
+      "source": {
+        "kind": "vite",
+        "ref": "ee8aede306e6a0c94f32eb1594d1461034fc8924"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 46
       }
     },
     {
@@ -1191,11 +1336,110 @@
       "play": "/play/hexlume/",
       "source": {
         "kind": "vite",
-        "ref": "d58161ef803379b6fb00cb70b2dc6e2a959b2cf8"
+        "ref": "70d9bf4feb18e8952c86979e47bce8023bfa6eba"
       },
       "pwa": "own",
       "back": {
         "pos": "tc"
+      }
+    },
+    {
+      "id": "blob-arena",
+      "name": "Blob Arena",
+      "section": "games",
+      "category": "io",
+      "url": "https://zach-shirley.github.io/blob-arena/",
+      "repo": "https://github.com/Zach-Shirley/blob-arena",
+      "pitch": "Grow by eating smaller blobs and dodge the big ones. Then the page flips and small eats big.",
+      "tags": [
+        "io"
+      ],
+      "accent": "#4fc3d9",
+      "status": "live",
+      "installable": true,
+      "play": "/play/blob-arena/",
+      "source": {
+        "kind": "vite",
+        "ref": "93cede8845f556329b04dd9e20180a7e34021937"
+      },
+      "pwa": "arcade",
+      "back": {
+        "pos": "tl",
+        "y": 120
+      }
+    },
+    {
+      "id": "falling-floor",
+      "name": "Falling Floor",
+      "section": "games",
+      "category": "io",
+      "url": "https://zach-shirley.github.io/falling-floor/",
+      "repo": "https://github.com/Zach-Shirley/falling-floor",
+      "pitch": "Last one spinning wins. Every tile drops moments after it is touched.",
+      "tags": [
+        "io"
+      ],
+      "accent": "#e0a23f",
+      "status": "live",
+      "installable": true,
+      "play": "/play/falling-floor/",
+      "source": {
+        "kind": "vite",
+        "ref": "21504330d3c811b497352b914df0bd293b5e693f"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 60
+      }
+    },
+    {
+      "id": "bumper-arena",
+      "name": "Bumper Arena",
+      "section": "games",
+      "category": "io",
+      "url": "https://zach-shirley.github.io/bumper-arena/",
+      "repo": "https://github.com/Zach-Shirley/bumper-arena",
+      "pitch": "Knock seven bot bumpers off a shrinking platform. Each knock-out makes you heavier.",
+      "tags": [
+        "io"
+      ],
+      "accent": "#e0533f",
+      "status": "live",
+      "installable": true,
+      "play": "/play/bumper-arena/",
+      "source": {
+        "kind": "static",
+        "ref": "c2d1c51a3257b8fb5dad4de0c0cfd2cb51062796"
+      },
+      "pwa": "arcade",
+      "back": {
+        "pos": "tl",
+        "y": 54
+      }
+    },
+    {
+      "id": "ship-battle",
+      "name": "Ship Battle",
+      "section": "games",
+      "category": "io",
+      "url": "https://zach-shirley.github.io/ship-battle/",
+      "repo": "https://github.com/Zach-Shirley/ship-battle",
+      "pitch": "Sail against 11 bot ships for four minutes. Most gold wins.",
+      "tags": [
+        "io"
+      ],
+      "accent": "#3f7fe0",
+      "status": "live",
+      "installable": true,
+      "play": "/play/ship-battle/",
+      "source": {
+        "kind": "static",
+        "ref": "decc3a09bc486e98daddfb01dae3e21909b0d28b"
+      },
+      "pwa": "arcade",
+      "back": {
+        "pos": "bl"
       }
     },
     {
@@ -1217,7 +1461,7 @@
       "play": "/play/rope-cut-puzzle/",
       "source": {
         "kind": "vite",
-        "ref": "7336037bdfaafc32c6d1e7697cc8398ff9fa1abf"
+        "ref": "1661d345a514a5300622a4da4c4d539fda4b81a0"
       },
       "pwa": "own",
       "back": {
@@ -1245,7 +1489,7 @@
       "play": "/play/upend/",
       "source": {
         "kind": "vite",
-        "ref": "4b6a782c9c246f602c56f2d6fbb409e124f85279"
+        "ref": "db53f52d426944ccbe396f0f46fd1f1ed3df2bcc"
       },
       "pwa": "own",
       "back": {
@@ -1421,7 +1665,7 @@
       "play": "/play/keystrokle/",
       "source": {
         "kind": "vite",
-        "ref": "2ef54a20b235f9319af18a4a4e053f9a94285832"
+        "ref": "0c50216915c12c497b4838c86caea3f75b542662"
       },
       "pwa": "arcade",
       "installable": true,
@@ -1448,7 +1692,7 @@
       "play": "/play/afterimage/",
       "source": {
         "kind": "vite",
-        "ref": "873831787aacb208a5034a6418ddb5c61bfa015d"
+        "ref": "7a54d6b67460d5e152e603b1f186ae11202043b6"
       },
       "pwa": "arcade",
       "installable": true,
@@ -1475,7 +1719,7 @@
       "play": "/play/order-up/",
       "source": {
         "kind": "vite",
-        "ref": "df1cd32c2074222c7074bccd3834a5fd2ba7d91d"
+        "ref": "1d48ef34d617a2c057d9a64b9ffab73fb1392dc1"
       },
       "pwa": "arcade",
       "installable": true,
@@ -1557,6 +1801,56 @@
       "back": {
         "pos": "tl",
         "y": 44
+      }
+    },
+    {
+      "id": "sudoku",
+      "name": "Sudoku",
+      "section": "games",
+      "category": "puzzle",
+      "url": "https://zach-shirley.github.io/sudoku/",
+      "repo": "https://github.com/Zach-Shirley/sudoku",
+      "pitch": "Sudoku with hints that explain the technique, from easy to expert.",
+      "tags": [
+        "puzzle"
+      ],
+      "accent": "#7a6cd9",
+      "status": "live",
+      "installable": true,
+      "play": "/play/sudoku/",
+      "source": {
+        "kind": "vite",
+        "ref": "c01ef2ad1d1b0e88c05aec65566685040cbd50f0"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 48
+      }
+    },
+    {
+      "id": "mahjong-solitaire",
+      "name": "Mahjong Solitaire",
+      "section": "games",
+      "category": "puzzle",
+      "url": "https://zach-shirley.github.io/mahjong-solitaire/",
+      "repo": "https://github.com/Zach-Shirley/mahjong-solitaire",
+      "pitch": "Match free pairs of tiles to clear the layout.",
+      "tags": [
+        "puzzle"
+      ],
+      "accent": "#3fa38f",
+      "status": "live",
+      "installable": true,
+      "play": "/play/mahjong-solitaire/",
+      "source": {
+        "kind": "vite",
+        "ref": "cd1163fe438cc3bd55ee6dcd4c0d70a020ec462c"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 48
       }
     },
     {
@@ -1990,6 +2284,81 @@
       }
     },
     {
+      "id": "maze-chase",
+      "name": "Maze Chase",
+      "section": "games",
+      "category": "action",
+      "url": "https://zach-shirley.github.io/maze-chase/",
+      "repo": "https://github.com/Zach-Shirley/maze-chase",
+      "pitch": "Steer a robot vacuum through a maze of lost socks, leaving boxes to stop the cats.",
+      "tags": [
+        "arcade"
+      ],
+      "accent": "#d9a03f",
+      "status": "live",
+      "installable": true,
+      "play": "/play/maze-chase/",
+      "source": {
+        "kind": "vite",
+        "ref": "fe30dc88f801351e46fb18a889fe85d8c6b28e5a"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 50
+      }
+    },
+    {
+      "id": "alien-rows",
+      "name": "Alien Rows",
+      "section": "games",
+      "category": "action",
+      "url": "https://zach-shirley.github.io/alien-rows/",
+      "repo": "https://github.com/Zach-Shirley/alien-rows",
+      "pitch": "Shoot down rows of hungry aliens over a mushroom moon. Catch the spores they drop.",
+      "tags": [
+        "arcade"
+      ],
+      "accent": "#8fd94f",
+      "status": "live",
+      "installable": true,
+      "play": "/play/alien-rows/",
+      "source": {
+        "kind": "vite",
+        "ref": "1f064c03d30b1422ea973eacf4e562763b8c463f"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 50
+      }
+    },
+    {
+      "id": "road-crosser",
+      "name": "Road Crosser",
+      "section": "games",
+      "category": "action",
+      "url": "https://zach-shirley.github.io/road-crosser/",
+      "repo": "https://github.com/Zach-Shirley/road-crosser",
+      "pitch": "Hop a mother duck across roads, rails and canals, and lead her ducklings home.",
+      "tags": [
+        "arcade"
+      ],
+      "accent": "#e0c23f",
+      "status": "live",
+      "installable": true,
+      "play": "/play/road-crosser/",
+      "source": {
+        "kind": "vite",
+        "ref": "feaf35e464c37eade1a53d2aa53c4a16584772c7"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 50
+      }
+    },
+    {
       "id": "honk-empire",
       "name": "Goose Clicker",
       "aka": "Honk Empire",
@@ -2008,7 +2377,7 @@
       "play": "/play/honk-empire/",
       "source": {
         "kind": "vite",
-        "ref": "766de25cc77b2ff3fbd8de2586ac01f062336a71"
+        "ref": "2949dd036c0499540e8654e84a3de05e9001feb1"
       },
       "pwa": "own"
     },
