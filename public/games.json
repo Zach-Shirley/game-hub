@@ -1299,7 +1299,7 @@
       "category": "io",
       "url": "https://zach-shirley.github.io/glowcoil/",
       "repo": "https://github.com/Zach-Shirley/glowcoil",
-      "pitch": "A neon snake arena against 15 to 30 bots. Eat, grow, cut them off.",
+      "pitch": "A neon snake arena against 22 to 42 bots. Eat, grow huge, cut them off.",
       "tags": [
         "arcade"
       ],
@@ -1309,7 +1309,7 @@
       "play": "/play/glowcoil/",
       "source": {
         "kind": "vite",
-        "ref": "ae528ab406d6e42975176c6a665c2747ea795ca0"
+        "ref": "d42a4410d3c0feeb941b6fddca1ab64d894f53fd"
       },
       "pwa": "own",
       "back": {
