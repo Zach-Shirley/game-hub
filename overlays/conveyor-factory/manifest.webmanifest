@@ -1,0 +1,32 @@
+{
+  "id": "/play/conveyor-factory/",
+  "name": "Conveyor Factory",
+  "short_name": "Conveyor Factory",
+  "description": "Mine ore, draw belts, copy your best lines, and build up from iron plates to a space station. It keeps running while you're away.",
+  "start_url": "/play/conveyor-factory/?app",
+  "scope": "/play/conveyor-factory/",
+  "display": "standalone",
+  "background_color": "#111118",
+  "theme_color": "#111118",
+  "categories": [
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "app-icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "app-icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "app-icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

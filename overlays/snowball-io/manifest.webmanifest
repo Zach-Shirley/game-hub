@@ -1,0 +1,32 @@
+{
+  "id": "/play/snowball-io/",
+  "name": "Snowball.io",
+  "short_name": "Snowball.io",
+  "description": "Roll a snowball across a melting ice floe, shove rivals into the sea, and roll inward fast when the ice cracks under your weight.",
+  "start_url": "/play/snowball-io/?app",
+  "scope": "/play/snowball-io/",
+  "display": "standalone",
+  "background_color": "#111118",
+  "theme_color": "#111118",
+  "categories": [
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "app-icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "app-icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "app-icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

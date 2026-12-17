@@ -1442,6 +1442,156 @@
       }
     },
     {
+      "id": "sinkhole",
+      "name": "Sinkhole.io",
+      "section": "games",
+      "category": "io",
+      "url": "https://zach-shirley.github.io/sinkhole/",
+      "repo": "https://github.com/Zach-Shirley/sinkhole",
+      "pitch": "Be the hole: swallow cones, cars, roller coasters, cargo ships and skyscrapers across a city, a harbour and a funfair, and take on a new Daily every day.",
+      "tags": [
+        "io"
+      ],
+      "accent": "#5a4fd9",
+      "status": "live",
+      "installable": true,
+      "play": "/play/sinkhole/",
+      "source": {
+        "kind": "static",
+        "ref": "1a49775c04c06cf456d1daa6eb76cbc3e668c102"
+      },
+      "pwa": "arcade"
+    },
+    {
+      "id": "tank-arena",
+      "name": "Tank Arena.io",
+      "section": "games",
+      "category": "io",
+      "url": "https://zach-shirley.github.io/tank-arena/",
+      "repo": "https://github.com/Zach-Shirley/tank-arena",
+      "pitch": "Pick a tank, grow heavier by score, and fight 20-40 bots on an open field or around a walled fortress, plus a daily arena with a new twist.",
+      "tags": [
+        "io"
+      ],
+      "accent": "#6a8f3f",
+      "status": "live",
+      "installable": true,
+      "play": "/play/tank-arena/",
+      "source": {
+        "kind": "static",
+        "ref": "ae034233d9c1fb75580ada2e4320ee3d7301d102"
+      },
+      "pwa": "arcade",
+      "back": {
+        "pos": "tc"
+      }
+    },
+    {
+      "id": "crowd-rush",
+      "name": "Crowd Rush.io",
+      "section": "games",
+      "category": "io",
+      "url": "https://zach-shirley.github.io/crowd-rush/",
+      "repo": "https://github.com/Zach-Shirley/crowd-rush",
+      "pitch": "Recruit wanderers, out-chant rival crowds in tug-of-war clashes, team up in four-colour Teams, and keep your Daily streak alive.",
+      "tags": [
+        "io"
+      ],
+      "accent": "#3fb0e0",
+      "status": "live",
+      "installable": true,
+      "play": "/play/crowd-rush/",
+      "source": {
+        "kind": "static",
+        "ref": "bcf0d1bbcaba5539329d01be8539008586734027"
+      },
+      "pwa": "arcade"
+    },
+    {
+      "id": "sword-brawl",
+      "name": "Sword Brawl.io",
+      "section": "games",
+      "category": "io",
+      "url": "https://zach-shirley.github.io/sword-brawl/",
+      "repo": "https://github.com/Zach-Shirley/sword-brawl",
+      "pitch": "Parry, roll and ring-out rivals solo, hold the hill, or fight for Blue in a team brawl.",
+      "tags": [
+        "io"
+      ],
+      "accent": "#c9433f",
+      "status": "live",
+      "installable": true,
+      "play": "/play/sword-brawl/",
+      "source": {
+        "kind": "static",
+        "ref": "5b2117e6501434ed3324e9be7c74a02cbdd4288b"
+      },
+      "pwa": "arcade"
+    },
+    {
+      "id": "dogfight",
+      "name": "Dogfight.io",
+      "section": "games",
+      "category": "io",
+      "url": "https://zach-shirley.github.io/dogfight/",
+      "repo": "https://github.com/Zach-Shirley/dogfight",
+      "pitch": "Paper-plane dogfights against 40 bots: fly a 7-mission campaign, pick a Dart, Glider or Jet, and hunt by gunfire at night.",
+      "tags": [
+        "io"
+      ],
+      "accent": "#e8e2d0",
+      "status": "live",
+      "installable": true,
+      "play": "/play/dogfight/",
+      "source": {
+        "kind": "static",
+        "ref": "754a426c3e63e2a620bbdbd666f9550dfa0d26ac"
+      },
+      "pwa": "arcade"
+    },
+    {
+      "id": "orbit-io",
+      "name": "Orbit.io",
+      "section": "games",
+      "category": "io",
+      "url": "https://zach-shirley.github.io/orbit-io/",
+      "repo": "https://github.com/Zach-Shirley/orbit-io",
+      "pitch": "Be a tiny planet: pull in asteroids, fling moons, skim black holes, and chase today's daily.",
+      "tags": [
+        "io"
+      ],
+      "accent": "#7a5ae0",
+      "status": "live",
+      "installable": true,
+      "play": "/play/orbit-io/",
+      "source": {
+        "kind": "vite",
+        "ref": "92262f558eb5a70de0b36af85dfa9a880ea2f900"
+      },
+      "pwa": "own"
+    },
+    {
+      "id": "snowball-io",
+      "name": "Snowball.io",
+      "section": "games",
+      "category": "io",
+      "url": "https://zach-shirley.github.io/snowball-io/",
+      "repo": "https://github.com/Zach-Shirley/snowball-io",
+      "pitch": "Roll a snowball across a melting ice floe, shove rivals into the sea, and roll inward fast when the ice cracks under your weight.",
+      "tags": [
+        "io"
+      ],
+      "accent": "#9ad0f0",
+      "status": "live",
+      "installable": true,
+      "play": "/play/snowball-io/",
+      "source": {
+        "kind": "vite",
+        "ref": "4111d8deeca35be34f91fc4be8b242a5e56a1fee"
+      },
+      "pwa": "arcade"
+    },
+    {
       "id": "rope-cut-puzzle",
       "name": "Rope Cut Puzzle",
       "section": "games",
@@ -1850,6 +2000,27 @@
         "pos": "tl",
         "y": 48
       }
+    },
+    {
+      "id": "gravity-flip",
+      "name": "Gravity Flip",
+      "section": "games",
+      "category": "puzzle",
+      "url": "https://zach-shirley.github.io/gravity-flip/",
+      "repo": "https://github.com/Zach-Shirley/gravity-flip",
+      "pitch": "Tap to flip gravity. 69 hand-made rooms across 6 worlds of spikes, gates, lifts, gravity fields, portals and saws.",
+      "tags": [
+        "puzzle"
+      ],
+      "accent": "#3fd9b0",
+      "status": "live",
+      "installable": true,
+      "play": "/play/gravity-flip/",
+      "source": {
+        "kind": "vite",
+        "ref": "5690482d1af367cd65d682c27d90bd4b79581285"
+      },
+      "pwa": "own"
     },
     {
       "id": "clingshot",
@@ -2375,7 +2546,7 @@
       "play": "/play/honk-empire/",
       "source": {
         "kind": "vite",
-        "ref": "2949dd036c0499540e8654e84a3de05e9001feb1"
+        "ref": "58438bcec34f8f0838b0011b6ec934041a9c897b"
       },
       "pwa": "own"
     },
@@ -2424,12 +2595,207 @@
       "play": "/play/nebula-haul/",
       "source": {
         "kind": "vite",
-        "ref": "6b1a7aea334104fd51ab3e548bb0f26f407e15ff"
+        "ref": "fb6bbfbbc3348206b06833e7c16bda2850ae29ad"
       },
       "pwa": "own",
       "back": {
         "pos": "tl",
         "y": 58
+      }
+    },
+    {
+      "id": "tiny-farm",
+      "name": "Tiny Farm",
+      "section": "games",
+      "category": "idle",
+      "url": "https://zach-shirley.github.io/tiny-farm/",
+      "repo": "https://github.com/Zach-Shirley/tiny-farm",
+      "pitch": "Grow a cosy little farm through rain, sun and snow, and it keeps going while you're away. Hire helpers, cook, decorate the yard to win visitors and friend towns, then host the Harvest Festival.",
+      "tags": [
+        "idle"
+      ],
+      "accent": "#7cb342",
+      "status": "live",
+      "installable": true,
+      "play": "/play/tiny-farm/",
+      "source": {
+        "kind": "static",
+        "ref": "d83d468d514faf925fced48df81e97c96ead2874"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 52
+      }
+    },
+    {
+      "id": "deep-mine",
+      "name": "Deep Mine",
+      "section": "games",
+      "category": "idle",
+      "url": "https://zach-shirley.github.io/deep-mine/",
+      "repo": "https://github.com/Zach-Shirley/deep-mine",
+      "pitch": "Dig through seven biomes down to Starfall Hollow, keep ore moving from shaft to elevator to warehouse, take rush contracts, and sell the mine to dig again faster.",
+      "tags": [
+        "idle"
+      ],
+      "accent": "#a0703a",
+      "status": "live",
+      "installable": true,
+      "play": "/play/deep-mine/",
+      "source": {
+        "kind": "static",
+        "ref": "754d7f47e30327b5cbf014d1e35b2707384d154e"
+      },
+      "pwa": "arcade",
+      "back": {
+        "pos": "bl"
+      }
+    },
+    {
+      "id": "conveyor-factory",
+      "name": "Conveyor Factory",
+      "section": "games",
+      "category": "idle",
+      "url": "https://zach-shirley.github.io/conveyor-factory/",
+      "repo": "https://github.com/Zach-Shirley/conveyor-factory",
+      "pitch": "Mine ore, draw belts, copy your best lines, and build up from iron plates to a space station. It keeps running while you're away.",
+      "tags": [
+        "idle"
+      ],
+      "accent": "#d9893f",
+      "status": "live",
+      "installable": true,
+      "play": "/play/conveyor-factory/",
+      "source": {
+        "kind": "static",
+        "ref": "cc7fae7713658fdf8896c2334f20e164457b1e2d"
+      },
+      "pwa": "arcade",
+      "back": {
+        "pos": "tl",
+        "y": 49
+      }
+    },
+    {
+      "id": "little-town",
+      "name": "Little Town",
+      "section": "games",
+      "category": "idle",
+      "url": "https://zach-shirley.github.io/little-town/",
+      "repo": "https://github.com/Zach-Shirley/little-town",
+      "pitch": "Lay roads, zone homes and jobs, fight fires and floods, beat the clock in four challenges, or grow a hamlet into a Grand Capital.",
+      "tags": [
+        "idle"
+      ],
+      "accent": "#4f9fd9",
+      "status": "live",
+      "installable": true,
+      "play": "/play/little-town/",
+      "source": {
+        "kind": "static",
+        "ref": "1bef9c84447287372729241c28b2d3cd17ab7100"
+      },
+      "pwa": "arcade",
+      "back": {
+        "pos": "tl",
+        "y": 122
+      }
+    },
+    {
+      "id": "ant-colony",
+      "name": "Ant Colony",
+      "section": "games",
+      "category": "idle",
+      "url": "https://zach-shirley.github.io/ant-colony/",
+      "repo": "https://github.com/Zach-Shirley/ant-colony",
+      "pitch": "Dig the nest in a meadow or the harder desert, and watch real scent trails carry food home, then survive spiders, scorpions, floods, army-ant swarms and the rival hill.",
+      "tags": [
+        "idle"
+      ],
+      "accent": "#8a5a3a",
+      "status": "live",
+      "installable": true,
+      "play": "/play/ant-colony/",
+      "source": {
+        "kind": "static",
+        "ref": "a9c1d0e6b712c50e9930f385ed22fb9becf2c7e9"
+      },
+      "pwa": "arcade",
+      "back": {
+        "pos": "tl",
+        "y": 60
+      }
+    },
+    {
+      "id": "lemonade-stand",
+      "name": "Lemonade Stand",
+      "section": "games",
+      "category": "idle",
+      "url": "https://zach-shirley.github.io/lemonade-stand/",
+      "repo": "https://github.com/Zach-Shirley/lemonade-stand",
+      "pitch": "Mix drinks, sell cookies, hire a crew with real personalities, and grow one corner stand into a six-spot empire.",
+      "tags": [
+        "idle"
+      ],
+      "accent": "#f2d23f",
+      "status": "live",
+      "installable": true,
+      "play": "/play/lemonade-stand/",
+      "source": {
+        "kind": "static",
+        "ref": "b0ab1234223702b8f17021fbd31189ab8ce5dab2"
+      },
+      "pwa": "arcade"
+    },
+    {
+      "id": "park-tycoon",
+      "name": "Park Tycoon",
+      "section": "games",
+      "category": "idle",
+      "url": "https://zach-shirley.github.io/park-tycoon/",
+      "repo": "https://github.com/Zach-Shirley/park-tycoon",
+      "pitch": "Build rides and keep hundreds of guests happy, then design your own roller coaster with lift hills, drops, loops and tunnels.",
+      "tags": [
+        "idle"
+      ],
+      "accent": "#e0533f",
+      "status": "live",
+      "installable": true,
+      "play": "/play/park-tycoon/",
+      "source": {
+        "kind": "static",
+        "ref": "298c89384842a7135dd867f0731ad7a65a9ef781"
+      },
+      "pwa": "arcade",
+      "back": {
+        "pos": "tl",
+        "y": 72
+      }
+    },
+    {
+      "id": "space-colony",
+      "name": "Space Colony",
+      "section": "games",
+      "category": "idle",
+      "url": "https://zach-shirley.github.io/space-colony/",
+      "repo": "https://github.com/Zach-Shirley/space-colony",
+      "pitch": "Land on a dead world, keep your colonists breathing through dust storms and meteor strikes, and terraform the planet green and blue before launching for the next one.",
+      "tags": [
+        "idle"
+      ],
+      "accent": "#c96a3f",
+      "status": "live",
+      "installable": true,
+      "play": "/play/space-colony/",
+      "source": {
+        "kind": "vite",
+        "ref": "83d9f4819993cf372e8a0f5a388484dee69a8e93"
+      },
+      "pwa": "arcade",
+      "back": {
+        "pos": "tl",
+        "y": 70
       }
     }
   ],

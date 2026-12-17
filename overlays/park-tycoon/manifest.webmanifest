@@ -1,0 +1,32 @@
+{
+  "id": "/play/park-tycoon/",
+  "name": "Park Tycoon",
+  "short_name": "Park Tycoon",
+  "description": "Build rides and keep hundreds of guests happy, then design your own roller coaster with lift hills, drops, loops and tunnels.",
+  "start_url": "/play/park-tycoon/?app",
+  "scope": "/play/park-tycoon/",
+  "display": "standalone",
+  "background_color": "#111118",
+  "theme_color": "#111118",
+  "categories": [
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "app-icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "app-icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "app-icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

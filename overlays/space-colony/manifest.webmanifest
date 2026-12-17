@@ -1,0 +1,32 @@
+{
+  "id": "/play/space-colony/",
+  "name": "Space Colony",
+  "short_name": "Space Colony",
+  "description": "Land on a dead world, keep your colonists breathing through dust storms and meteor strikes, and terraform the planet green and blue before launching for the next one.",
+  "start_url": "/play/space-colony/?app",
+  "scope": "/play/space-colony/",
+  "display": "standalone",
+  "background_color": "#111118",
+  "theme_color": "#111118",
+  "categories": [
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "app-icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "app-icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "app-icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

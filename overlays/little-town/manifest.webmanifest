@@ -1,0 +1,32 @@
+{
+  "id": "/play/little-town/",
+  "name": "Little Town",
+  "short_name": "Little Town",
+  "description": "Lay roads, zone homes and jobs, fight fires and floods, beat the clock in four challenges, or grow a hamlet into a Grand Capital.",
+  "start_url": "/play/little-town/?app",
+  "scope": "/play/little-town/",
+  "display": "standalone",
+  "background_color": "#111118",
+  "theme_color": "#111118",
+  "categories": [
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "app-icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "app-icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "app-icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
