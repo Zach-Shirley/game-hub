@@ -1458,7 +1458,7 @@
       "play": "/play/sinkhole/",
       "source": {
         "kind": "static",
-        "ref": "1a49775c04c06cf456d1daa6eb76cbc3e668c102"
+        "ref": "606f52c85762b2a2a2df9da9657b92274804e6b3"
       },
       "pwa": "arcade"
     },
@@ -1479,7 +1479,7 @@
       "play": "/play/tank-arena/",
       "source": {
         "kind": "static",
-        "ref": "ae034233d9c1fb75580ada2e4320ee3d7301d102"
+        "ref": "9c43612889e104a6decf0b027cffe282f8a9b46e"
       },
       "pwa": "arcade",
       "back": {
@@ -1503,7 +1503,7 @@
       "play": "/play/crowd-rush/",
       "source": {
         "kind": "static",
-        "ref": "bcf0d1bbcaba5539329d01be8539008586734027"
+        "ref": "2c4b056b3804429fe50bc4adc2c51621e35f0298"
       },
       "pwa": "arcade"
     },
@@ -1524,7 +1524,7 @@
       "play": "/play/sword-brawl/",
       "source": {
         "kind": "static",
-        "ref": "5b2117e6501434ed3324e9be7c74a02cbdd4288b"
+        "ref": "453e535a6bc1fd709a6687ac4c470474ecbd82de"
       },
       "pwa": "arcade"
     },
@@ -1545,7 +1545,7 @@
       "play": "/play/dogfight/",
       "source": {
         "kind": "static",
-        "ref": "754a426c3e63e2a620bbdbd666f9550dfa0d26ac"
+        "ref": "d6e27181eef4f2411334acfbb802f44c920279b5"
       },
       "pwa": "arcade"
     },
@@ -1590,6 +1590,54 @@
         "ref": "4111d8deeca35be34f91fc4be8b242a5e56a1fee"
       },
       "pwa": "arcade"
+    },
+    {
+      "id": "magnet-io",
+      "name": "Magnet.io",
+      "section": "games",
+      "category": "io",
+      "url": "https://zach-shirley.github.io/magnet-io/",
+      "repo": "https://github.com/Zach-Shirley/magnet-io",
+      "pitch": "Magnet.io: roll up scrap on your little magnet bot, ram rivals, blast your cluster like a shotgun, and bank it at the crusher.",
+      "tags": [
+        "io"
+      ],
+      "accent": "#3a6fd9",
+      "status": "live",
+      "installable": true,
+      "play": "/play/magnet-io/",
+      "source": {
+        "kind": "vite",
+        "ref": "f9544234e20a1911709bb6ec10d225776475dc1f"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "tc"
+      }
+    },
+    {
+      "id": "herd-io",
+      "name": "Herd.io",
+      "section": "games",
+      "category": "io",
+      "url": "https://zach-shirley.github.io/herd-io/",
+      "repo": "https://github.com/Zach-Shirley/herd-io",
+      "pitch": "Be a sheepdog: herd the flock into your pen, raid rival pens, and out-herd 20-40 bot dogs.",
+      "tags": [
+        "io"
+      ],
+      "accent": "#3f8a4f",
+      "status": "live",
+      "installable": true,
+      "play": "/play/herd-io/",
+      "source": {
+        "kind": "vite",
+        "ref": "bc728bcd256bbd53440bef74fb9bc6255630810a"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "tc"
+      }
     },
     {
       "id": "rope-cut-puzzle",
@@ -2021,6 +2069,31 @@
         "ref": "5690482d1af367cd65d682c27d90bd4b79581285"
       },
       "pwa": "own"
+    },
+    {
+      "id": "laser-mirrors",
+      "name": "Laser Mirrors",
+      "section": "games",
+      "category": "puzzle",
+      "url": "https://zach-shirley.github.io/laser-mirrors/",
+      "repo": "https://github.com/Zach-Shirley/laser-mirrors",
+      "pitch": "Bend glowing lasers with mirrors, splitters, prisms, portals, sliding rails and colour glass to light every target in 80 solver-proven puzzles.",
+      "tags": [
+        "puzzle"
+      ],
+      "accent": "#c23cd9",
+      "status": "live",
+      "installable": true,
+      "play": "/play/laser-mirrors/",
+      "source": {
+        "kind": "vite",
+        "ref": "dcab077fddef7f9c50e721d92f28d30ffd094e53"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 124
+      }
     },
     {
       "id": "clingshot",
@@ -2620,7 +2693,7 @@
       "play": "/play/tiny-farm/",
       "source": {
         "kind": "static",
-        "ref": "d83d468d514faf925fced48df81e97c96ead2874"
+        "ref": "9b3fe24faa13e049937027100525065872c9231b"
       },
       "pwa": "own",
       "back": {
@@ -2645,7 +2718,7 @@
       "play": "/play/deep-mine/",
       "source": {
         "kind": "static",
-        "ref": "754d7f47e30327b5cbf014d1e35b2707384d154e"
+        "ref": "2e559d1bc20ceb098ee4bd90cfc903d66fa5e002"
       },
       "pwa": "arcade",
       "back": {
@@ -2669,7 +2742,7 @@
       "play": "/play/conveyor-factory/",
       "source": {
         "kind": "static",
-        "ref": "cc7fae7713658fdf8896c2334f20e164457b1e2d"
+        "ref": "d232578bbd97159e827d4024479e00be219405db"
       },
       "pwa": "arcade",
       "back": {
@@ -2694,7 +2767,7 @@
       "play": "/play/little-town/",
       "source": {
         "kind": "static",
-        "ref": "1bef9c84447287372729241c28b2d3cd17ab7100"
+        "ref": "67abcf77a220ced0371334ed9d9a6b593765e6fc"
       },
       "pwa": "arcade",
       "back": {
@@ -2719,7 +2792,7 @@
       "play": "/play/ant-colony/",
       "source": {
         "kind": "static",
-        "ref": "a9c1d0e6b712c50e9930f385ed22fb9becf2c7e9"
+        "ref": "fa407ddf7b704ea48362b3744f2afa3c54a670e9"
       },
       "pwa": "arcade",
       "back": {
@@ -2765,7 +2838,7 @@
       "play": "/play/park-tycoon/",
       "source": {
         "kind": "static",
-        "ref": "298c89384842a7135dd867f0731ad7a65a9ef781"
+        "ref": "13251dcf90920474eac37d74e161b896e893b56c"
       },
       "pwa": "arcade",
       "back": {
@@ -2790,12 +2863,86 @@
       "play": "/play/space-colony/",
       "source": {
         "kind": "vite",
-        "ref": "83d9f4819993cf372e8a0f5a388484dee69a8e93"
+        "ref": "2486d068e27eba971ca3c2938700c265e938fabf"
       },
       "pwa": "arcade",
       "back": {
         "pos": "tl",
         "y": 70
+      }
+    },
+    {
+      "id": "aquarium",
+      "name": "Aquarium",
+      "section": "games",
+      "category": "idle",
+      "url": "https://zach-shirley.github.io/aquarium/",
+      "repo": "https://github.com/Zach-Shirley/aquarium",
+      "pitch": "Run an aquarium: breed fish, hunt rare colours and grow from one small tank to the dark of the abyss.",
+      "tags": [
+        "idle"
+      ],
+      "accent": "#0e4a75",
+      "status": "live",
+      "installable": true,
+      "play": "/play/aquarium/",
+      "source": {
+        "kind": "static",
+        "ref": "a42aa0538bb6273700606ac69864f2ea083a55d1"
+      },
+      "pwa": "arcade",
+      "back": {
+        "pos": "tl",
+        "y": 96
+      }
+    },
+    {
+      "id": "rail-tycoon",
+      "name": "Rail Tycoon",
+      "section": "games",
+      "category": "idle",
+      "url": "https://zach-shirley.github.io/rail-tycoon/",
+      "repo": "https://github.com/Zach-Shirley/rail-tycoon",
+      "pitch": "Rail Tycoon — lay track across a little valley, haul grain, ore, oil and passengers, and grow sleepy villages into a railway empire.",
+      "tags": [
+        "idle"
+      ],
+      "accent": "#2f5d3a",
+      "status": "live",
+      "installable": true,
+      "play": "/play/rail-tycoon/",
+      "source": {
+        "kind": "vite",
+        "ref": "7fefeed5b54c60d8cd9af996e9ddbd26afa3f68d"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "tl",
+        "y": 96
+      }
+    },
+    {
+      "id": "beekeeper",
+      "name": "Beekeeper",
+      "section": "games",
+      "category": "idle",
+      "url": "https://zach-shirley.github.io/beekeeper/",
+      "repo": "https://github.com/Zach-Shirley/beekeeper",
+      "pitch": "Beekeeper: tend hives through the seasons, sow 18 flowers for their honeys, earn a royal warrant, then sell up and breed heritage queens across runs.",
+      "tags": [
+        "idle"
+      ],
+      "accent": "#c9951f",
+      "status": "live",
+      "installable": true,
+      "play": "/play/beekeeper/",
+      "source": {
+        "kind": "static",
+        "ref": "578a8c862bf8e8690903d0e2003b51c69f72fc20"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "bl"
       }
     }
   ],

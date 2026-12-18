@@ -1,0 +1,32 @@
+{
+  "id": "/play/aquarium/",
+  "name": "Aquarium",
+  "short_name": "Aquarium",
+  "description": "Run an aquarium: breed fish, hunt rare colours and grow from one small tank to the dark of the abyss.",
+  "start_url": "/play/aquarium/?app",
+  "scope": "/play/aquarium/",
+  "display": "standalone",
+  "background_color": "#111118",
+  "theme_color": "#111118",
+  "categories": [
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "app-icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "app-icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "app-icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
