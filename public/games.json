@@ -1458,7 +1458,7 @@
       "play": "/play/sinkhole/",
       "source": {
         "kind": "static",
-        "ref": "606f52c85762b2a2a2df9da9657b92274804e6b3"
+        "ref": "85b08f055cc8061954d0fedffda7d3a86d1bfa95"
       },
       "pwa": "arcade"
     },
@@ -1479,7 +1479,7 @@
       "play": "/play/tank-arena/",
       "source": {
         "kind": "static",
-        "ref": "9c43612889e104a6decf0b027cffe282f8a9b46e"
+        "ref": "4ddfa5b564ff9e6a76a2c916374ea3947fb7b481"
       },
       "pwa": "arcade",
       "back": {
@@ -1503,7 +1503,7 @@
       "play": "/play/crowd-rush/",
       "source": {
         "kind": "static",
-        "ref": "2c4b056b3804429fe50bc4adc2c51621e35f0298"
+        "ref": "65da31f2860b31661f1d26d32dd18c70449f36ab"
       },
       "pwa": "arcade"
     },
@@ -1524,7 +1524,7 @@
       "play": "/play/sword-brawl/",
       "source": {
         "kind": "static",
-        "ref": "453e535a6bc1fd709a6687ac4c470474ecbd82de"
+        "ref": "fe50bb1e3cd197391eb92b7187e475fbf591e631"
       },
       "pwa": "arcade"
     },
@@ -1545,7 +1545,7 @@
       "play": "/play/dogfight/",
       "source": {
         "kind": "static",
-        "ref": "d6e27181eef4f2411334acfbb802f44c920279b5"
+        "ref": "91ff36bb1da1fe45c72e48486b166d0be5f5683d"
       },
       "pwa": "arcade"
     },
@@ -1566,7 +1566,7 @@
       "play": "/play/orbit-io/",
       "source": {
         "kind": "vite",
-        "ref": "92262f558eb5a70de0b36af85dfa9a880ea2f900"
+        "ref": "b4dcb0688b7f6dddeb41f0e9774874e605b80d74"
       },
       "pwa": "own"
     },
@@ -1587,7 +1587,7 @@
       "play": "/play/snowball-io/",
       "source": {
         "kind": "vite",
-        "ref": "4111d8deeca35be34f91fc4be8b242a5e56a1fee"
+        "ref": "0af3fc5dbf0d1ab0aac7b4ec1552c66826d69be7"
       },
       "pwa": "arcade"
     },
@@ -1608,7 +1608,7 @@
       "play": "/play/magnet-io/",
       "source": {
         "kind": "vite",
-        "ref": "f9544234e20a1911709bb6ec10d225776475dc1f"
+        "ref": "b54f2745a9cb1328d2d179145fcbd7660422bd1d"
       },
       "pwa": "own",
       "back": {
@@ -1632,7 +1632,7 @@
       "play": "/play/herd-io/",
       "source": {
         "kind": "vite",
-        "ref": "bc728bcd256bbd53440bef74fb9bc6255630810a"
+        "ref": "7e0721b038822651637d22de86b41824241412f1"
       },
       "pwa": "own",
       "back": {
@@ -2066,7 +2066,7 @@
       "play": "/play/gravity-flip/",
       "source": {
         "kind": "vite",
-        "ref": "5690482d1af367cd65d682c27d90bd4b79581285"
+        "ref": "d808158bb3e0f4e80927454a7644b836de45a7ba"
       },
       "pwa": "own"
     },
@@ -2087,7 +2087,7 @@
       "play": "/play/laser-mirrors/",
       "source": {
         "kind": "vite",
-        "ref": "dcab077fddef7f9c50e721d92f28d30ffd094e53"
+        "ref": "0046bd160551c2822ebac1bd4e730637ec31e559"
       },
       "pwa": "own",
       "back": {
@@ -2693,7 +2693,7 @@
       "play": "/play/tiny-farm/",
       "source": {
         "kind": "static",
-        "ref": "9b3fe24faa13e049937027100525065872c9231b"
+        "ref": "e4154831c845fbcdedfc29dac76a62ea28013392"
       },
       "pwa": "own",
       "back": {
@@ -2718,7 +2718,7 @@
       "play": "/play/deep-mine/",
       "source": {
         "kind": "static",
-        "ref": "2e559d1bc20ceb098ee4bd90cfc903d66fa5e002"
+        "ref": "10609217be091934d2bd15eb4c75cc871d4d5709"
       },
       "pwa": "arcade",
       "back": {
@@ -2742,7 +2742,7 @@
       "play": "/play/conveyor-factory/",
       "source": {
         "kind": "static",
-        "ref": "d232578bbd97159e827d4024479e00be219405db"
+        "ref": "4200ca001a19c09125dd9ed2c3f4a60147fe9561"
       },
       "pwa": "arcade",
       "back": {
@@ -2767,7 +2767,7 @@
       "play": "/play/little-town/",
       "source": {
         "kind": "static",
-        "ref": "67abcf77a220ced0371334ed9d9a6b593765e6fc"
+        "ref": "88f5e9c4ae030a5f5d0cf52b12b79861cd0e4fcf"
       },
       "pwa": "arcade",
       "back": {
@@ -2792,7 +2792,7 @@
       "play": "/play/ant-colony/",
       "source": {
         "kind": "static",
-        "ref": "fa407ddf7b704ea48362b3744f2afa3c54a670e9"
+        "ref": "022a750cee7a4eb8c195e2ea1aad5a44f120994b"
       },
       "pwa": "arcade",
       "back": {
@@ -2817,7 +2817,7 @@
       "play": "/play/lemonade-stand/",
       "source": {
         "kind": "static",
-        "ref": "b0ab1234223702b8f17021fbd31189ab8ce5dab2"
+        "ref": "919a9e356b573a2c3a7fa58216616d44df31d0e3"
       },
       "pwa": "arcade"
     },
@@ -2838,7 +2838,7 @@
       "play": "/play/park-tycoon/",
       "source": {
         "kind": "static",
-        "ref": "13251dcf90920474eac37d74e161b896e893b56c"
+        "ref": "c62ff5a2da1dfd7064443c3217a4c9de20cfccdf"
       },
       "pwa": "arcade",
       "back": {
@@ -2888,7 +2888,7 @@
       "play": "/play/aquarium/",
       "source": {
         "kind": "static",
-        "ref": "a42aa0538bb6273700606ac69864f2ea083a55d1"
+        "ref": "e76ce937ed05df56f89725cefc9e1925be8b4d19"
       },
       "pwa": "arcade",
       "back": {
@@ -2913,7 +2913,7 @@
       "play": "/play/rail-tycoon/",
       "source": {
         "kind": "vite",
-        "ref": "7fefeed5b54c60d8cd9af996e9ddbd26afa3f68d"
+        "ref": "cc66a835a99fb97dd8c3c76db888d27ea7ba2e35"
       },
       "pwa": "own",
       "back": {
@@ -2938,7 +2938,7 @@
       "play": "/play/beekeeper/",
       "source": {
         "kind": "static",
-        "ref": "578a8c862bf8e8690903d0e2003b51c69f72fc20"
+        "ref": "350069914ceb6ac76f26a533f34e781245b34b36"
       },
       "pwa": "own",
       "back": {
