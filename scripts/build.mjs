@@ -29,8 +29,24 @@ const log = (id, msg) => console.log(`[${id}] ${msg}`);
 // Runs git on one game's checkout only. GIT_DIR and GIT_WORK_TREE are pinned to that folder, so git
 // can never walk up into an enclosing repository (such as this hub's own) if the cache is damaged.
 function git(cwd, ...args) {
+  return gitT(cwd, 0, ...args);
+}
+// Fetches pass stdio 'ignore': a killed git can leave its https helper holding piped output open.
+function gitT(cwd, timeout, ...args) {
   const env = { ...process.env, GIT_DIR: path.join(cwd, '.git'), GIT_WORK_TREE: cwd, GIT_CEILING_DIRECTORIES: path.dirname(cwd) };
-  return execFileSync('git', args, { cwd, env, stdio: ['ignore', 'pipe', 'pipe'] }).toString().trim();
+  const stdio = timeout ? 'ignore' : ['ignore', 'pipe', 'pipe'];
+  return String(execFileSync('git', args, { cwd, env, timeout, stdio }) ?? '').trim();
+}
+
+// Fetches one commit, giving up after 90s and trying once more, so one stalled GitHub connection
+// doesn't hang for git's own 300s timeout and fail the whole build.
+const FETCH_MS = Number(process.env.ARCADE_FETCH_TIMEOUT) || 90000;
+function fetchRef(g, dir, repo, ref) {
+  try { gitT(dir, FETCH_MS, 'fetch', '-q', '--depth', '1', repo, ref); }
+  catch (e) {
+    log(g.id, `fetch failed (${e.message.split('\n')[0].trim()}), retrying once`);
+    gitT(dir, FETCH_MS, 'fetch', '-q', '--depth', '1', repo, ref);
+  }
 }
 
 function run(id, cwd, cmd, args, env = {}) {
@@ -61,13 +77,16 @@ function syncSource(g, dir) {
     fs.mkdirSync(dir, { recursive: true });
     git(dir, 'init', '-q');
   }
+  // Build caches (Vercel's included) drop empty folders, and git rejects a .git without refs/:
+  // put them back so the cached checkout is reused instead of fetched again.
+  for (const d of ['refs/heads', 'refs/tags', 'objects/info', 'objects/pack']) fs.mkdirSync(path.join(dir, '.git', d), { recursive: true });
   // Same bytes on Windows and Linux, so patches apply everywhere.
   git(dir, 'config', 'core.autocrlf', 'false');
   let head = '';
   try { head = git(dir, 'rev-parse', 'HEAD'); } catch { /* nothing checked out yet */ }
   if (!head.startsWith(ref)) {
     log(g.id, `fetching ${ref.slice(0, 7)}`);
-    git(dir, 'fetch', '-q', '--depth', '1', repo, ref);
+    fetchRef(g, dir, repo, ref);
     git(dir, 'checkout', '-q', '--force', 'FETCH_HEAD');
   } else {
     git(dir, 'checkout', '-q', '--force', 'HEAD');
