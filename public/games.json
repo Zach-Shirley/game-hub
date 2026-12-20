@@ -1458,7 +1458,7 @@
       "play": "/play/sinkhole/",
       "source": {
         "kind": "static",
-        "ref": "85b08f055cc8061954d0fedffda7d3a86d1bfa95"
+        "ref": "ee40d761a8670adf7dcd3c5daeb77a0a656f14be"
       },
       "pwa": "arcade"
     },
@@ -1479,7 +1479,7 @@
       "play": "/play/tank-arena/",
       "source": {
         "kind": "static",
-        "ref": "4ddfa5b564ff9e6a76a2c916374ea3947fb7b481"
+        "ref": "7c464331b71348e5188117c2d8ccd3c7b641c6d0"
       },
       "pwa": "arcade",
       "back": {
@@ -1503,7 +1503,7 @@
       "play": "/play/crowd-rush/",
       "source": {
         "kind": "static",
-        "ref": "65da31f2860b31661f1d26d32dd18c70449f36ab"
+        "ref": "eda9d85c49ef15fb1f576466c569fe38b0e42446"
       },
       "pwa": "arcade"
     },
@@ -1545,7 +1545,7 @@
       "play": "/play/dogfight/",
       "source": {
         "kind": "static",
-        "ref": "91ff36bb1da1fe45c72e48486b166d0be5f5683d"
+        "ref": "fd46fe3e53915641036cad200556f8e0643657dc"
       },
       "pwa": "arcade"
     },
@@ -1566,7 +1566,7 @@
       "play": "/play/orbit-io/",
       "source": {
         "kind": "vite",
-        "ref": "b4dcb0688b7f6dddeb41f0e9774874e605b80d74"
+        "ref": "b9769f7a52e12ffdcf903d32d16a9e1792f4d390"
       },
       "pwa": "own"
     },
@@ -1587,7 +1587,7 @@
       "play": "/play/snowball-io/",
       "source": {
         "kind": "vite",
-        "ref": "0af3fc5dbf0d1ab0aac7b4ec1552c66826d69be7"
+        "ref": "0ec8d81ca21d4dc61aaa6cde56857ebb720fe93f"
       },
       "pwa": "arcade"
     },
@@ -1608,7 +1608,7 @@
       "play": "/play/magnet-io/",
       "source": {
         "kind": "vite",
-        "ref": "b54f2745a9cb1328d2d179145fcbd7660422bd1d"
+        "ref": "912390fe3f4184dd97ee62d931e8b26a809597a5"
       },
       "pwa": "own",
       "back": {
@@ -1632,7 +1632,7 @@
       "play": "/play/herd-io/",
       "source": {
         "kind": "vite",
-        "ref": "7e0721b038822651637d22de86b41824241412f1"
+        "ref": "b45e8127785588c8dedfc4b13fc0fa1a2c66d2bd"
       },
       "pwa": "own",
       "back": {
@@ -2066,7 +2066,7 @@
       "play": "/play/gravity-flip/",
       "source": {
         "kind": "vite",
-        "ref": "d808158bb3e0f4e80927454a7644b836de45a7ba"
+        "ref": "2ddb426a1b49f68538f8e6f90c23161c5a1b1b2b"
       },
       "pwa": "own"
     },
@@ -2087,7 +2087,7 @@
       "play": "/play/laser-mirrors/",
       "source": {
         "kind": "vite",
-        "ref": "0046bd160551c2822ebac1bd4e730637ec31e559"
+        "ref": "32959601bd0c42cfb82aeb4d52114473cb134626"
       },
       "pwa": "own",
       "back": {
@@ -2619,7 +2619,7 @@
       "play": "/play/honk-empire/",
       "source": {
         "kind": "vite",
-        "ref": "58438bcec34f8f0838b0011b6ec934041a9c897b"
+        "ref": "b85f12eaa017782d606cdfccd9542aba7218992a"
       },
       "pwa": "own"
     },
@@ -2668,7 +2668,7 @@
       "play": "/play/nebula-haul/",
       "source": {
         "kind": "vite",
-        "ref": "fb6bbfbbc3348206b06833e7c16bda2850ae29ad"
+        "ref": "06541802758b157be8e4409a70748b452de32ad4"
       },
       "pwa": "own",
       "back": {
@@ -2693,7 +2693,7 @@
       "play": "/play/tiny-farm/",
       "source": {
         "kind": "static",
-        "ref": "e4154831c845fbcdedfc29dac76a62ea28013392"
+        "ref": "f2093c4812730cdc8917c58678bef15ef042ec06"
       },
       "pwa": "own",
       "back": {
@@ -2718,7 +2718,7 @@
       "play": "/play/deep-mine/",
       "source": {
         "kind": "static",
-        "ref": "10609217be091934d2bd15eb4c75cc871d4d5709"
+        "ref": "2aee9dc36f8b2b4a0feb60247d10f1421fe9f3c2"
       },
       "pwa": "arcade",
       "back": {
@@ -2742,7 +2742,7 @@
       "play": "/play/conveyor-factory/",
       "source": {
         "kind": "static",
-        "ref": "4200ca001a19c09125dd9ed2c3f4a60147fe9561"
+        "ref": "3184e7eaf998d3b901bf53c3c4bf7f382e898bcf"
       },
       "pwa": "arcade",
       "back": {
@@ -2767,7 +2767,7 @@
       "play": "/play/little-town/",
       "source": {
         "kind": "static",
-        "ref": "88f5e9c4ae030a5f5d0cf52b12b79861cd0e4fcf"
+        "ref": "50e0341357f60b25e88f6ceb5c604e761a3e64f7"
       },
       "pwa": "arcade",
       "back": {
@@ -2792,7 +2792,7 @@
       "play": "/play/ant-colony/",
       "source": {
         "kind": "static",
-        "ref": "022a750cee7a4eb8c195e2ea1aad5a44f120994b"
+        "ref": "1081b45e253e8d062d2e3cd1ff593d2ca1c96f5d"
       },
       "pwa": "arcade",
       "back": {
@@ -2817,7 +2817,7 @@
       "play": "/play/lemonade-stand/",
       "source": {
         "kind": "static",
-        "ref": "919a9e356b573a2c3a7fa58216616d44df31d0e3"
+        "ref": "59363c49efa33aa0944ae1a166575fd6bbbc5ee5"
       },
       "pwa": "arcade"
     },
@@ -2838,7 +2838,7 @@
       "play": "/play/park-tycoon/",
       "source": {
         "kind": "static",
-        "ref": "c62ff5a2da1dfd7064443c3217a4c9de20cfccdf"
+        "ref": "1938141745d71e6b2f48f28a6994088f88e25fce"
       },
       "pwa": "arcade",
       "back": {
@@ -2863,7 +2863,7 @@
       "play": "/play/space-colony/",
       "source": {
         "kind": "vite",
-        "ref": "2486d068e27eba971ca3c2938700c265e938fabf"
+        "ref": "e296c5036a54a22140e9677c3087966ae2efa23b"
       },
       "pwa": "arcade",
       "back": {
@@ -2888,7 +2888,7 @@
       "play": "/play/aquarium/",
       "source": {
         "kind": "static",
-        "ref": "e76ce937ed05df56f89725cefc9e1925be8b4d19"
+        "ref": "07a53dcb758ad0d88928f43825791c53853d667e"
       },
       "pwa": "arcade",
       "back": {
@@ -2913,7 +2913,7 @@
       "play": "/play/rail-tycoon/",
       "source": {
         "kind": "vite",
-        "ref": "cc66a835a99fb97dd8c3c76db888d27ea7ba2e35"
+        "ref": "072b5ebb86045782d937f54d7973335ea80cdfef"
       },
       "pwa": "own",
       "back": {
@@ -2938,7 +2938,7 @@
       "play": "/play/beekeeper/",
       "source": {
         "kind": "static",
-        "ref": "350069914ceb6ac76f26a533f34e781245b34b36"
+        "ref": "7ea950a0dfbe5a062a9e90cc624d066029516caa"
       },
       "pwa": "own",
       "back": {
