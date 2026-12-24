@@ -1640,6 +1640,31 @@
       }
     },
     {
+      "id": "kite-fight-io",
+      "name": "Kite Fight.io",
+      "section": "games",
+      "category": "io",
+      "url": "https://zach-shirley.github.io/kite-fight-io/",
+      "repo": "https://github.com/Zach-Shirley/kite-fight-io",
+      "pitch": "Fly one kite against 24 rivals. Cross their strings to cut them loose and ride the wind to grow your own.",
+      "tags": [
+        "io"
+      ],
+      "accent": "#2f7fd6",
+      "status": "live",
+      "installable": true,
+      "play": "/play/kite-fight-io/",
+      "source": {
+        "kind": "static",
+        "ref": "ac39e63c225182050dcf3372e260e4809a831084"
+      },
+      "pwa": "arcade",
+      "back": {
+        "pos": "tl",
+        "y": 80
+      }
+    },
+    {
       "id": "rope-cut-puzzle",
       "name": "Rope Cut Puzzle",
       "section": "games",
@@ -2093,6 +2118,31 @@
       "back": {
         "pos": "tl",
         "y": 124
+      }
+    },
+    {
+      "id": "train-yard",
+      "name": "Train Yard",
+      "section": "games",
+      "category": "puzzle",
+      "url": "https://zach-shirley.github.io/train-yard/",
+      "repo": "https://github.com/Zach-Shirley/train-yard",
+      "pitch": "Shunt coloured cars between dead-end sidings to make up the requested train in as few moves as you can. 21 levels, each with an exact par.",
+      "tags": [
+        "puzzle"
+      ],
+      "accent": "#e0663a",
+      "status": "live",
+      "installable": true,
+      "play": "/play/train-yard/",
+      "source": {
+        "kind": "static",
+        "ref": "458b7564a9ef6e84ac85e48d99f19440bd0d5e60"
+      },
+      "pwa": "arcade",
+      "back": {
+        "pos": "bl",
+        "y": 62
       }
     },
     {
@@ -2943,6 +2993,83 @@
       "pwa": "own",
       "back": {
         "pos": "bl"
+      }
+    },
+    {
+      "id": "potion-shop",
+      "name": "Potion Shop",
+      "section": "games",
+      "category": "idle",
+      "url": "https://zach-shirley.github.io/potion-shop/",
+      "repo": "https://github.com/Zach-Shirley/potion-shop",
+      "pitch": "Grow herbs, mix them to discover ten potions, and sell to adventurers. Your shelves keep selling while you're away.",
+      "tags": [
+        "idle"
+      ],
+      "accent": "#8a6fb5",
+      "status": "live",
+      "installable": true,
+      "play": "/play/potion-shop/",
+      "source": {
+        "kind": "static",
+        "ref": "6cf177cc1ed20720e86fcb5b759801245c2e40e6"
+      },
+      "pwa": "arcade",
+      "back": {
+        "pos": "tl",
+        "x": 118,
+        "y": 5
+      }
+    },
+    {
+      "id": "lighthouse-keeper",
+      "name": "Lighthouse Keeper",
+      "section": "games",
+      "category": "idle",
+      "url": "https://zach-shirley.github.io/lighthouse-keeper/",
+      "repo": "https://github.com/Zach-Shirley/lighthouse-keeper",
+      "pitch": "Keep the lamps burning through storms, guide ships past the rocks for their tolls, and rebuild ten lighthouses along a dark coast.",
+      "tags": [
+        "idle"
+      ],
+      "accent": "#ffd86b",
+      "status": "live",
+      "installable": true,
+      "play": "/play/lighthouse-keeper/",
+      "source": {
+        "kind": "static",
+        "ref": "b226e6e5b7319bf81d816406fb70468e4f576879"
+      },
+      "pwa": "arcade",
+      "back": {
+        "pos": "tl",
+        "y": 100
+      }
+    },
+    {
+      "id": "food-truck",
+      "name": "Food Truck",
+      "section": "games",
+      "category": "idle",
+      "url": "https://zach-shirley.github.io/food-truck/",
+      "repo": "https://github.com/Zach-Shirley/food-truck",
+      "pitch": "Plan a menu, park where the crowd is hungry, cook fast, and grow your truck over seven days to headline the Street Food Festival.",
+      "tags": [
+        "strategy",
+        "arcade"
+      ],
+      "accent": "#3fb3a5",
+      "status": "live",
+      "installable": true,
+      "play": "/play/food-truck/",
+      "source": {
+        "kind": "vite",
+        "ref": "10679b93cf8fb13add685493c5ca71002443c862"
+      },
+      "pwa": "arcade",
+      "back": {
+        "pos": "tl",
+        "y": 130
       }
     }
   ],

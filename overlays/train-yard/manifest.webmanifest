@@ -1,0 +1,32 @@
+{
+  "id": "/play/train-yard/",
+  "name": "Train Yard",
+  "short_name": "Train Yard",
+  "description": "Shunt coloured cars between dead-end sidings to make up the requested train in as few moves as you can. 21 levels, each with an exact par.",
+  "start_url": "/play/train-yard/?app",
+  "scope": "/play/train-yard/",
+  "display": "standalone",
+  "background_color": "#1b1714",
+  "theme_color": "#1b1714",
+  "categories": [
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "app-icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "app-icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "app-icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

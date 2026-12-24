@@ -1,0 +1,32 @@
+{
+  "id": "/play/food-truck/",
+  "name": "Food Truck",
+  "short_name": "Food Truck",
+  "description": "Plan a menu, park where the crowd is hungry, cook fast, and grow your truck over seven days to headline the Street Food Festival.",
+  "start_url": "/play/food-truck/?app",
+  "scope": "/play/food-truck/",
+  "display": "standalone",
+  "background_color": "#1f1a2e",
+  "theme_color": "#1f1a2e",
+  "categories": [
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "app-icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "app-icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "app-icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "/play/potion-shop/",
+  "name": "Potion Shop",
+  "short_name": "Potion Shop",
+  "description": "Grow herbs, mix them to discover ten potions, and sell to adventurers. Your shelves keep selling while you're away.",
+  "start_url": "/play/potion-shop/?app",
+  "scope": "/play/potion-shop/",
+  "display": "standalone",
+  "background_color": "#1b1326",
+  "theme_color": "#1b1326",
+  "categories": [
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "app-icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "app-icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "app-icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
