@@ -55,6 +55,14 @@
     {
       "source": "/play/dice-chess/:path*",
       "destination": "/play/dice-chess/index.html"
+    },
+    {
+      "source": "/play/spawner-chess/:path*",
+      "destination": "/play/spawner-chess/index.html"
+    },
+    {
+      "source": "/play/maharajah-chess/:path*",
+      "destination": "/play/maharajah-chess/index.html"
     }
   ],
   "headers": [

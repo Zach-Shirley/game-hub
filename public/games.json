@@ -600,6 +600,60 @@
       }
     },
     {
+      "id": "spawner-chess",
+      "name": "Spawner Chess",
+      "section": "games",
+      "category": "variants",
+      "url": "https://zach-shirley.github.io/spawner-chess/",
+      "repo": "https://github.com/Zach-Shirley/spawner-chess",
+      "pitch": "A piece that captures can spawn a smaller one beside it on a later turn.",
+      "tags": [
+        "strategy",
+        "bots"
+      ],
+      "accent": "#d9b26a",
+      "status": "live",
+      "installable": true,
+      "play": "/play/spawner-chess/",
+      "source": {
+        "kind": "vite",
+        "ref": "71a3a54214a58e4960b31fab85f5311e11dda871"
+      },
+      "pwa": "own",
+      "family": "chess-variants",
+      "twist": "A piece that captures can spawn a smaller one beside it on a later turn.",
+      "back": {
+        "pos": "tc"
+      }
+    },
+    {
+      "id": "maharajah-chess",
+      "name": "Maharajah Chess",
+      "section": "games",
+      "category": "variants",
+      "url": "https://zach-shirley.github.io/maharajah-chess/",
+      "repo": "https://github.com/Zach-Shirley/maharajah-chess",
+      "pitch": "One piece that moves like a queen or a knight takes on a whole army.",
+      "tags": [
+        "strategy",
+        "bots"
+      ],
+      "accent": "#d9b26a",
+      "status": "live",
+      "installable": true,
+      "play": "/play/maharajah-chess/",
+      "source": {
+        "kind": "vite",
+        "ref": "45f85683cce64ab028f3bc25c5450895558e4811"
+      },
+      "pwa": "own",
+      "family": "chess-variants",
+      "twist": "One piece that moves like a queen or a knight takes on a whole army.",
+      "back": {
+        "pos": "tc"
+      }
+    },
+    {
       "id": "spades",
       "name": "Spades",
       "section": "games",
@@ -1052,6 +1106,32 @@
       "back": {
         "pos": "tl",
         "y": 46
+      }
+    },
+    {
+      "id": "wall-race",
+      "name": "Wall Race",
+      "section": "games",
+      "category": "card-board",
+      "url": "https://zach-shirley.github.io/wall-race/",
+      "repo": "https://github.com/Zach-Shirley/wall-race",
+      "pitch": "Race to the far side of the courtyard while building walls in your rival’s way. Five computer levels.",
+      "tags": [
+        "board",
+        "strategy",
+        "bots"
+      ],
+      "accent": "#e0563f",
+      "status": "live",
+      "installable": true,
+      "play": "/play/wall-race/",
+      "source": {
+        "kind": "static",
+        "ref": "133fc10ea143e5c02e2e1ddaa264d1a2f2ffbeb6"
+      },
+      "pwa": "own",
+      "back": {
+        "pos": "tl"
       }
     },
     {
@@ -3079,7 +3159,7 @@
       "name": "Chess Variants",
       "section": "games",
       "page": "/chess/",
-      "pitch": "Twelve takes on chess: the classic, Chess 960, dice, exploding captures, fog of war, a pawn horde and more.",
+      "pitch": "Fourteen takes on chess: the classic, Chess 960, dice, exploding captures, fog of war, a pawn horde and more.",
       "tags": [
         "strategy",
         "multiplayer",
@@ -3106,7 +3186,9 @@
         "atomic-chess",
         "fog-of-war-chess",
         "horde-chess",
-        "dice-chess"
+        "dice-chess",
+        "spawner-chess",
+        "maharajah-chess"
       ],
       "category": "variants"
     },
