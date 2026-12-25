@@ -1389,7 +1389,7 @@
       "play": "/play/glowcoil/",
       "source": {
         "kind": "vite",
-        "ref": "d42a4410d3c0feeb941b6fddca1ab64d894f53fd"
+        "ref": "2d773bcbbd4540d0724ae3e5e6e861cf30d011e8"
       },
       "pwa": "own",
       "back": {
@@ -1416,7 +1416,7 @@
       "play": "/play/hexlume/",
       "source": {
         "kind": "vite",
-        "ref": "daecc0d1c31185fea9a6854da2b5d0d19c9f2196"
+        "ref": "98ef44e75097c21d6bdbaef3d17fd6f8a5233332"
       },
       "pwa": "own",
       "back": {
@@ -1440,7 +1440,7 @@
       "play": "/play/blob-arena/",
       "source": {
         "kind": "vite",
-        "ref": "4069a3626b75b11a5c70b78d8f5a1aed712cbbdd"
+        "ref": "2384c9c7fcf3f5d28c28714c1e7cd4c5d5513bab"
       },
       "pwa": "arcade",
       "back": {
@@ -1489,7 +1489,7 @@
       "play": "/play/bumper-arena/",
       "source": {
         "kind": "static",
-        "ref": "22bdc27a6bcd8d44c61dfaec87ca08ece4d7d1a2"
+        "ref": "5b90e52c5cc7e0904baeaf587e098b2c3a6b67fd"
       },
       "pwa": "arcade",
       "back": {
@@ -1514,7 +1514,7 @@
       "play": "/play/ship-battle/",
       "source": {
         "kind": "static",
-        "ref": "56d88087542f2093016b904d24c2cc23e65c3d8a"
+        "ref": "887039cc7b338949f1f220db010c034b167b62d7"
       },
       "pwa": "arcade",
       "back": {
@@ -1538,7 +1538,7 @@
       "play": "/play/sinkhole/",
       "source": {
         "kind": "static",
-        "ref": "ee40d761a8670adf7dcd3c5daeb77a0a656f14be"
+        "ref": "9d74dfb6a7956924d99da6eb21cdac100d3cb0b5"
       },
       "pwa": "arcade"
     },
@@ -1583,7 +1583,7 @@
       "play": "/play/crowd-rush/",
       "source": {
         "kind": "static",
-        "ref": "eda9d85c49ef15fb1f576466c569fe38b0e42446"
+        "ref": "e6ecb777717b98a7a7411779095efcfbe1dac0ca"
       },
       "pwa": "arcade"
     },
@@ -1625,7 +1625,7 @@
       "play": "/play/dogfight/",
       "source": {
         "kind": "static",
-        "ref": "fd46fe3e53915641036cad200556f8e0643657dc"
+        "ref": "8cc79dc92739889b2a0e93216a9f25722ab3512f"
       },
       "pwa": "arcade"
     },
@@ -1646,7 +1646,7 @@
       "play": "/play/orbit-io/",
       "source": {
         "kind": "vite",
-        "ref": "b9769f7a52e12ffdcf903d32d16a9e1792f4d390"
+        "ref": "554c031a5e03f0b0b793893aa336a5ceaf6b1775"
       },
       "pwa": "own"
     },
@@ -1667,7 +1667,7 @@
       "play": "/play/snowball-io/",
       "source": {
         "kind": "vite",
-        "ref": "0ec8d81ca21d4dc61aaa6cde56857ebb720fe93f"
+        "ref": "5223ea7a7e153cf6190e17575e92f79587d86d67"
       },
       "pwa": "arcade"
     },
@@ -1712,7 +1712,7 @@
       "play": "/play/herd-io/",
       "source": {
         "kind": "vite",
-        "ref": "b45e8127785588c8dedfc4b13fc0fa1a2c66d2bd"
+        "ref": "4d955c5d5aff24a3e4726c765e34e464d49190b8"
       },
       "pwa": "own",
       "back": {
@@ -1736,7 +1736,7 @@
       "play": "/play/kite-fight-io/",
       "source": {
         "kind": "static",
-        "ref": "ac39e63c225182050dcf3372e260e4809a831084"
+        "ref": "e163062750fc0dacff572845038dcad176c8fd8a"
       },
       "pwa": "arcade",
       "back": {
