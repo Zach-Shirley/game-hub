@@ -617,7 +617,7 @@
       "play": "/play/spawner-chess/",
       "source": {
         "kind": "vite",
-        "ref": "71a3a54214a58e4960b31fab85f5311e11dda871"
+        "ref": "ebe710b8224c8bc817cd0b456eb2eee9a15f8a35"
       },
       "pwa": "own",
       "family": "chess-variants",
@@ -644,7 +644,7 @@
       "play": "/play/maharajah-chess/",
       "source": {
         "kind": "vite",
-        "ref": "45f85683cce64ab028f3bc25c5450895558e4811"
+        "ref": "271f77b5b51b24076c9629d737c358980705fef6"
       },
       "pwa": "own",
       "family": "chess-variants",
@@ -1363,7 +1363,7 @@
       "play": "/play/dune-dash/",
       "source": {
         "kind": "vite",
-        "ref": "68abefc5b8c40943f30f351382f78bb89aaf8ac5"
+        "ref": "5b9a51c63dc410928e54cf58f0a7f0b97ba51892"
       },
       "pwa": "own",
       "back": {
@@ -1464,7 +1464,7 @@
       "play": "/play/falling-floor/",
       "source": {
         "kind": "vite",
-        "ref": "21504330d3c811b497352b914df0bd293b5e693f"
+        "ref": "79f327c16f107f5594651c127c88001a61695991"
       },
       "pwa": "own",
       "back": {
@@ -1489,7 +1489,7 @@
       "play": "/play/bumper-arena/",
       "source": {
         "kind": "static",
-        "ref": "5b90e52c5cc7e0904baeaf587e098b2c3a6b67fd"
+        "ref": "5c6b5319e394c1ca146ec5e58bcb2c61af1b5616"
       },
       "pwa": "arcade",
       "back": {
@@ -1559,7 +1559,7 @@
       "play": "/play/tank-arena/",
       "source": {
         "kind": "static",
-        "ref": "7c464331b71348e5188117c2d8ccd3c7b641c6d0"
+        "ref": "97f32bb7d484a533fcb93b1e718f24bd51f48369"
       },
       "pwa": "arcade",
       "back": {
@@ -1763,7 +1763,7 @@
       "play": "/play/rope-cut-puzzle/",
       "source": {
         "kind": "vite",
-        "ref": "e83e92edba1e3c002cd9f545e1b3b80f8caaeb7e"
+        "ref": "a23f6838863d8f36141795a2049d0fc2d2549a57"
       },
       "pwa": "own",
       "back": {
@@ -1873,7 +1873,7 @@
       "play": "/play/word-search/",
       "source": {
         "kind": "vite",
-        "ref": "e828d425b7d51b4638ab15228f93101b8f134f72"
+        "ref": "f6bdb2eb2b94897c4d1bd494fc70f70d5cc4f78f"
       },
       "pwa": "own",
       "back": {
@@ -1945,7 +1945,7 @@
       "play": "/play/tidepeek/",
       "source": {
         "kind": "vite",
-        "ref": "f07b26d59ed5a88a1204f21c8d929913dc995df2"
+        "ref": "c644e21298bd3f4f52c36a92b0bc67f5044f7fe4"
       },
       "pwa": "own"
     },
@@ -2020,7 +2020,7 @@
       "play": "/play/order-up/",
       "source": {
         "kind": "vite",
-        "ref": "1d48ef34d617a2c057d9a64b9ffab73fb1392dc1"
+        "ref": "107e44ebb4c54b373425c5edd06346fa5666e758"
       },
       "pwa": "arcade",
       "installable": true,
@@ -2046,7 +2046,7 @@
       "play": "/play/match-three/",
       "source": {
         "kind": "vite",
-        "ref": "210f7ecdb066e3cf343a932d54599b46dbd455bb"
+        "ref": "60645c19d9a634f2e8bdb43f316951be735d7a2b"
       },
       "pwa": "own",
       "back": {
@@ -2317,7 +2317,7 @@
       "play": "/play/tower-defense/",
       "source": {
         "kind": "vite",
-        "ref": "96d924c4784d4b7b3813e4f433081b43b837d9e6"
+        "ref": "e5e938590bbb73f56ebf64dceafb9805f19a46be"
       },
       "pwa": "own",
       "back": {
@@ -2343,7 +2343,7 @@
       "play": "/play/mini-pinball/",
       "source": {
         "kind": "vite",
-        "ref": "af821af929c3f67998567fe18ba638d6f06f9070"
+        "ref": "a04a1acddd0cae8522a4cfa073dcff97dd0194b5"
       },
       "pwa": "own",
       "back": {
@@ -2393,7 +2393,7 @@
       "play": "/play/rhythm-tap/",
       "source": {
         "kind": "vite",
-        "ref": "8009eb28231a505c8752aa97259429f1c3d6aa7e"
+        "ref": "bd8ba4ea44e4b5d2bf8d870fa4cabee9f064091e"
       },
       "pwa": "own",
       "back": {
@@ -2597,7 +2597,7 @@
       "play": "/play/bubble-shooter/",
       "source": {
         "kind": "vite",
-        "ref": "0d46a20e035d6af14be9041187d2a90e736b9a99"
+        "ref": "310c32827068ea5350cdfa01dacc31b75caadb79"
       },
       "pwa": "own",
       "back": {
@@ -2622,7 +2622,7 @@
       "play": "/play/moon-lander/",
       "source": {
         "kind": "vite",
-        "ref": "efc88c43378d134b32fff4ca442bac841868bb69"
+        "ref": "dfd4c90a1f9a852f250ce25212ca14da72312c82"
       },
       "pwa": "own",
       "back": {
@@ -2647,7 +2647,7 @@
       "play": "/play/mini-golf/",
       "source": {
         "kind": "vite",
-        "ref": "7bb295d10b38b6dbec8df1cba4e2fa403810a54a"
+        "ref": "6874615a631484a2fd49efafe067d271584b8465"
       },
       "pwa": "own",
       "back": {
@@ -2672,7 +2672,7 @@
       "play": "/play/maze-chase/",
       "source": {
         "kind": "vite",
-        "ref": "fe30dc88f801351e46fb18a889fe85d8c6b28e5a"
+        "ref": "7be78513d33e4329695caee69eb830576b2ceee8"
       },
       "pwa": "own",
       "back": {
@@ -2697,7 +2697,7 @@
       "play": "/play/alien-rows/",
       "source": {
         "kind": "vite",
-        "ref": "1f064c03d30b1422ea973eacf4e562763b8c463f"
+        "ref": "cd67c1863eeb93798eea08026035c5567c92c24b"
       },
       "pwa": "own",
       "back": {
@@ -2722,7 +2722,7 @@
       "play": "/play/road-crosser/",
       "source": {
         "kind": "vite",
-        "ref": "feaf35e464c37eade1a53d2aa53c4a16584772c7"
+        "ref": "d044425997637f56a4afe93405ee6a5f8b32cd3e"
       },
       "pwa": "own",
       "back": {
@@ -2872,7 +2872,7 @@
       "play": "/play/conveyor-factory/",
       "source": {
         "kind": "static",
-        "ref": "3184e7eaf998d3b901bf53c3c4bf7f382e898bcf"
+        "ref": "afebf33ab71e44dd606befef67b0909ce6507394"
       },
       "pwa": "arcade",
       "back": {
@@ -2947,7 +2947,7 @@
       "play": "/play/lemonade-stand/",
       "source": {
         "kind": "static",
-        "ref": "59363c49efa33aa0944ae1a166575fd6bbbc5ee5"
+        "ref": "8fc22a6f03456964df7a1f5b2854edc658acd18d"
       },
       "pwa": "arcade"
     },
@@ -2968,7 +2968,7 @@
       "play": "/play/park-tycoon/",
       "source": {
         "kind": "static",
-        "ref": "1938141745d71e6b2f48f28a6994088f88e25fce"
+        "ref": "ebb872bfb070d042abe8aae097bfcf441854b740"
       },
       "pwa": "arcade",
       "back": {
@@ -2993,7 +2993,7 @@
       "play": "/play/space-colony/",
       "source": {
         "kind": "vite",
-        "ref": "e296c5036a54a22140e9677c3087966ae2efa23b"
+        "ref": "7035255c0dff7c2ac7671cd90f15cef84dc5815f"
       },
       "pwa": "arcade",
       "back": {
@@ -3018,7 +3018,7 @@
       "play": "/play/aquarium/",
       "source": {
         "kind": "static",
-        "ref": "07a53dcb758ad0d88928f43825791c53853d667e"
+        "ref": "c533f09302d5cbf8bba173cb66c020f4c8de7d3c"
       },
       "pwa": "arcade",
       "back": {
@@ -3144,7 +3144,7 @@
       "play": "/play/food-truck/",
       "source": {
         "kind": "vite",
-        "ref": "10679b93cf8fb13add685493c5ca71002443c862"
+        "ref": "af7129c315d832822584fc4ed386599a23a917ea"
       },
       "pwa": "arcade",
       "back": {
