@@ -43,7 +43,7 @@
       "play": "/play/holdem/",
       "source": {
         "kind": "vite",
-        "ref": "1b6d3c6cbb0a7fe02bb6528b6b5e1e4b1d51098a"
+        "ref": "1127d139f64e7ba1c6062e801860c618698c5124"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -71,7 +71,7 @@
       "play": "/play/joker-holdem/",
       "source": {
         "kind": "vite",
-        "ref": "66a81bf158083ca8c6253390be5937762faddeb7"
+        "ref": "b3740ab23e0e95f99aa52af8ac6f8c483585f44e"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -99,7 +99,7 @@
       "play": "/play/communist-poker/",
       "source": {
         "kind": "vite",
-        "ref": "ba194e62e5b6beba8ddc5663d78e0c943ebe7c9e"
+        "ref": "730d8013463fa731b454cb7d5211ebdcecd89e3b"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -127,7 +127,7 @@
       "play": "/play/split-or-steal-poker/",
       "source": {
         "kind": "vite",
-        "ref": "9de07dceb9701de9128763f0fd2ef65a94741993"
+        "ref": "ced1a1348cea389cf447ef663a5c9c61c905424c"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -155,7 +155,7 @@
       "play": "/play/omaha-poker/",
       "source": {
         "kind": "vite",
-        "ref": "b6a54d06136e3e657b4ce2ab1b90da882ea8cf21"
+        "ref": "b94459d51d66e4788f95c3b31ca82499a7391537"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -183,7 +183,7 @@
       "play": "/play/crazy-pineapple-poker/",
       "source": {
         "kind": "vite",
-        "ref": "52c489dc4a37fa4b34462ca1a90db7144eaf5f50"
+        "ref": "352bf5c42c733a56785be0a5916f6a10a8979d80"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -211,7 +211,7 @@
       "play": "/play/bounty-holdem/",
       "source": {
         "kind": "vite",
-        "ref": "dc06c5402d359f06dd179bc3f4a2ce8b81f4b08f"
+        "ref": "30ebc8762988c076804a25c2fbffdb24e2a52595"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -239,7 +239,7 @@
       "play": "/play/short-deck-holdem/",
       "source": {
         "kind": "vite",
-        "ref": "a58284bffa3e5be91e59fa24874a61841f662647"
+        "ref": "99f345d73caf394fae4254e44bf45d737ec907ca"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -268,7 +268,7 @@
       "play": "/play/poker/",
       "source": {
         "kind": "vite",
-        "ref": "3a060761289de501338832740eb5d56b7dd65aca"
+        "ref": "27d675d6c1c18ceb183502857f5445950d214e19"
       },
       "family": "poker-variants",
       "twist": "The trainer: Hold'em against up to eight bots, with a coach that grades every move you make.",
@@ -402,7 +402,7 @@
       "play": "/play/cooldown-chess/",
       "source": {
         "kind": "vite",
-        "ref": "6e19ea4399aa03f95db7d01aaa075b6725af9605"
+        "ref": "1af2540df8476c389b50fc8408fe91b60ce8c6d9"
       },
       "family": "chess-variants",
       "twist": "No turns. Move any piece whose cooldown is ready; first to take the king wins.",
@@ -931,7 +931,7 @@
       "play": "/play/hex-balance/",
       "source": {
         "kind": "vite",
-        "ref": "ea253a617d0a9334ca6e02f56bca43f673c214d9"
+        "ref": "8f67eb0b6c8bbbbd1ccb2afd542a8540c801c3f3"
       },
       "back": {
         "pos": "br",
@@ -1030,7 +1030,7 @@
       "play": "/play/cribbage/",
       "source": {
         "kind": "static",
-        "ref": "3b28552222239857052be5c2924ece10d5485b61"
+        "ref": "49c8c0c6b23d1a4ce8ba2a6b19992db2b3de9568"
       },
       "pwa": "arcade",
       "back": {
@@ -1440,7 +1440,7 @@
       "play": "/play/blob-arena/",
       "source": {
         "kind": "vite",
-        "ref": "2384c9c7fcf3f5d28c28714c1e7cd4c5d5513bab"
+        "ref": "77b67680bf0ece36a6bd2da50f16074d5e1e119e"
       },
       "pwa": "arcade",
       "back": {
@@ -1791,7 +1791,7 @@
       "play": "/play/upend/",
       "source": {
         "kind": "vite",
-        "ref": "ba16e857a27f9bb0a4ffafb8cbfd395c22d6f3ac"
+        "ref": "e68eef93b56b1b391dbd7ae8f0959275a8469a52"
       },
       "pwa": "own",
       "back": {
@@ -2420,7 +2420,7 @@
       "play": "/play/plummet/",
       "source": {
         "kind": "vite",
-        "ref": "6ac2f44fa037b39ffe9e9c6fab5014f8b0832ce3"
+        "ref": "0599fa191f85f857342f9806699f25e53fdf8a26"
       },
       "pwa": "own",
       "back": {
@@ -2798,7 +2798,7 @@
       "play": "/play/nebula-haul/",
       "source": {
         "kind": "vite",
-        "ref": "06541802758b157be8e4409a70748b452de32ad4"
+        "ref": "263a5e8505d7e036e1e2fdb8cf9673463c58e3f8"
       },
       "pwa": "own",
       "back": {
@@ -2897,7 +2897,7 @@
       "play": "/play/little-town/",
       "source": {
         "kind": "static",
-        "ref": "50e0341357f60b25e88f6ceb5c604e761a3e64f7"
+        "ref": "df18ead2429ee3d8b55ed5c85057684de3eb5202"
       },
       "pwa": "arcade",
       "back": {
@@ -2947,7 +2947,7 @@
       "play": "/play/lemonade-stand/",
       "source": {
         "kind": "static",
-        "ref": "8fc22a6f03456964df7a1f5b2854edc658acd18d"
+        "ref": "85a0ec6ac460b626eaf4639782ac06c1c1d3daac"
       },
       "pwa": "arcade"
     },
@@ -3043,7 +3043,7 @@
       "play": "/play/rail-tycoon/",
       "source": {
         "kind": "vite",
-        "ref": "072b5ebb86045782d937f54d7973335ea80cdfef"
+        "ref": "44d9896e32db54f38afe4db584c7a6833189b5b6"
       },
       "pwa": "own",
       "back": {
@@ -3068,7 +3068,7 @@
       "play": "/play/beekeeper/",
       "source": {
         "kind": "static",
-        "ref": "7ea950a0dfbe5a062a9e90cc624d066029516caa"
+        "ref": "6adff39d82e9ef8be4d654413791c34d507c3356"
       },
       "pwa": "own",
       "back": {
@@ -3118,7 +3118,7 @@
       "play": "/play/lighthouse-keeper/",
       "source": {
         "kind": "static",
-        "ref": "b226e6e5b7319bf81d816406fb70468e4f576879"
+        "ref": "8495819cd11a5934d1b9ae0a9037a2789e36e735"
       },
       "pwa": "arcade",
       "back": {
@@ -3144,7 +3144,7 @@
       "play": "/play/food-truck/",
       "source": {
         "kind": "vite",
-        "ref": "af7129c315d832822584fc4ed386599a23a917ea"
+        "ref": "a3c5d58782582373478f1a130f857695c8d92bfa"
       },
       "pwa": "arcade",
       "back": {
