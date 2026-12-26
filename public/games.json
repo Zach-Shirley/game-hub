@@ -71,7 +71,7 @@
       "play": "/play/joker-holdem/",
       "source": {
         "kind": "vite",
-        "ref": "b3740ab23e0e95f99aa52af8ac6f8c483585f44e"
+        "ref": "e039fe72d6ed7b65fc46c1bb3f58386c4280bd86"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -99,7 +99,7 @@
       "play": "/play/communist-poker/",
       "source": {
         "kind": "vite",
-        "ref": "587e03f373961600c6ade18cc2a15b1cc3e33729"
+        "ref": "5b26a4e6d18a3a2a08513a40dc006d72321039e7"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -127,7 +127,7 @@
       "play": "/play/split-or-steal-poker/",
       "source": {
         "kind": "vite",
-        "ref": "68f069d6951c95216ba603a466e9e29aa6244925"
+        "ref": "951bad8a11c15eebe5a53e1b7e43654573b32c36"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -155,7 +155,7 @@
       "play": "/play/omaha-poker/",
       "source": {
         "kind": "vite",
-        "ref": "b94459d51d66e4788f95c3b31ca82499a7391537"
+        "ref": "27ca8a5882d65b768a4f93e0ef406aa4810693e2"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -183,7 +183,7 @@
       "play": "/play/crazy-pineapple-poker/",
       "source": {
         "kind": "vite",
-        "ref": "e485f021adfbc78b6e8c72a828913594fd786ac6"
+        "ref": "aa2d8c9c778f43c7dbeef97f4996c5a00ec9c177"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -211,7 +211,7 @@
       "play": "/play/bounty-holdem/",
       "source": {
         "kind": "vite",
-        "ref": "be457ae01150894ecb55b243a792634d29db564c"
+        "ref": "022b3d055454096048ec042d26c25d137449ba44"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -239,7 +239,7 @@
       "play": "/play/short-deck-holdem/",
       "source": {
         "kind": "vite",
-        "ref": "99f345d73caf394fae4254e44bf45d737ec907ca"
+        "ref": "204ebec7dc50109a16216a8d242a9c73270d19fb"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -402,7 +402,7 @@
       "play": "/play/cooldown-chess/",
       "source": {
         "kind": "vite",
-        "ref": "1af2540df8476c389b50fc8408fe91b60ce8c6d9"
+        "ref": "ed3723d345425f3ced50e7de47476c21a558d7fe"
       },
       "family": "chess-variants",
       "twist": "No turns. Move any piece whose cooldown is ready; first to take the king wins.",
@@ -617,7 +617,7 @@
       "play": "/play/spawner-chess/",
       "source": {
         "kind": "vite",
-        "ref": "ebe710b8224c8bc817cd0b456eb2eee9a15f8a35"
+        "ref": "8ae20e6d0822deea374c8c2c7327c3e2677474ee"
       },
       "pwa": "own",
       "family": "chess-variants",
@@ -644,7 +644,7 @@
       "play": "/play/maharajah-chess/",
       "source": {
         "kind": "vite",
-        "ref": "271f77b5b51b24076c9629d737c358980705fef6"
+        "ref": "010f4a9e75528ef44cf18c1e107e9ec2ebdbd917"
       },
       "pwa": "own",
       "family": "chess-variants",
@@ -672,7 +672,7 @@
       "play": "/play/spades/",
       "source": {
         "kind": "vite",
-        "ref": "f5c4c940618e852e0e8e4b88b1b5d56c61e6de5a"
+        "ref": "19f24160f99cfff85de57d1944d8b32a1ff465b8"
       },
       "pwa": "own",
       "back": {
@@ -698,7 +698,7 @@
       "play": "/play/cutthroat-spades/",
       "source": {
         "kind": "vite",
-        "ref": "bfd8d0f6fc3323a9137d719d31665b6bb6a859ce"
+        "ref": "47989ab330b94981f071f1b5d286891b4fde49e7"
       },
       "pwa": "own",
       "back": {
@@ -724,7 +724,7 @@
       "play": "/play/mirror-spades/",
       "source": {
         "kind": "vite",
-        "ref": "7709af27d9e44bb1601507ef72bbe3aeed99ff8e"
+        "ref": "f91f76893dafff3cc0d3e75145179c1022515697"
       },
       "pwa": "own",
       "back": {
@@ -751,7 +751,7 @@
       "play": "/play/hearts/",
       "source": {
         "kind": "vite",
-        "ref": "21bc9d1dd286971ad839b3a37d84ec5a21a99fd9"
+        "ref": "2c6f746fca8cd6055b6b03103bf38fcf5fba8492"
       },
       "back": {
         "pos": "tl",
@@ -931,7 +931,7 @@
       "play": "/play/hex-balance/",
       "source": {
         "kind": "vite",
-        "ref": "8f67eb0b6c8bbbbd1ccb2afd542a8540c801c3f3"
+        "ref": "a223b1af35bf9ae75ccae392139441761e14a21c"
       },
       "back": {
         "pos": "br",
@@ -980,7 +980,7 @@
       "play": "/play/gin-rummy/",
       "source": {
         "kind": "vite",
-        "ref": "a06d72cf8a0d38e176cd066f0876fea159cb7f5f"
+        "ref": "b3be173c503093fedb3fdd03c11eeeea626a6f65"
       },
       "pwa": "arcade",
       "back": {
@@ -1005,7 +1005,7 @@
       "play": "/play/euchre/",
       "source": {
         "kind": "vite",
-        "ref": "6bc796270b8c637adcf62b58506f02d3971c8117"
+        "ref": "428301678c8593c790e128f766e6336830c921bb"
       },
       "pwa": "own",
       "back": {
@@ -1030,7 +1030,7 @@
       "play": "/play/cribbage/",
       "source": {
         "kind": "static",
-        "ref": "49c8c0c6b23d1a4ce8ba2a6b19992db2b3de9568"
+        "ref": "50e6875524c56af6bff12f7d6a371dc761ef2e9e"
       },
       "pwa": "arcade",
       "back": {
@@ -1127,7 +1127,7 @@
       "play": "/play/wall-race/",
       "source": {
         "kind": "static",
-        "ref": "133fc10ea143e5c02e2e1ddaa264d1a2f2ffbeb6"
+        "ref": "136f73e747c76484952bb0344bc72ca41931f7ef"
       },
       "pwa": "own",
       "back": {
@@ -1179,7 +1179,7 @@
       "play": "/play/hangman/",
       "source": {
         "kind": "vite",
-        "ref": "2101db46224f8b871caa47009fd9433de31706ee"
+        "ref": "9e61663afcbd3a9624271f88960104b84c643b7e"
       },
       "pwa": "own",
       "back": {
@@ -1363,7 +1363,7 @@
       "play": "/play/dune-dash/",
       "source": {
         "kind": "vite",
-        "ref": "5b9a51c63dc410928e54cf58f0a7f0b97ba51892"
+        "ref": "fb198e192309c949e43a8a5c97de5fed9c2bf070"
       },
       "pwa": "own",
       "back": {
@@ -1416,7 +1416,7 @@
       "play": "/play/hexlume/",
       "source": {
         "kind": "vite",
-        "ref": "98ef44e75097c21d6bdbaef3d17fd6f8a5233332"
+        "ref": "1388f9b5ecccd1c1d20bc26ef05b7a3b4244b4a7"
       },
       "pwa": "own",
       "back": {
@@ -1440,7 +1440,7 @@
       "play": "/play/blob-arena/",
       "source": {
         "kind": "vite",
-        "ref": "77b67680bf0ece36a6bd2da50f16074d5e1e119e"
+        "ref": "a72a0d21c3e6a2f7e539b41f36eb1096a197e288"
       },
       "pwa": "arcade",
       "back": {
@@ -1464,7 +1464,7 @@
       "play": "/play/falling-floor/",
       "source": {
         "kind": "vite",
-        "ref": "79f327c16f107f5594651c127c88001a61695991"
+        "ref": "bead350e83489931f2f9dc054c26acc73344cb13"
       },
       "pwa": "own",
       "back": {
@@ -1489,7 +1489,7 @@
       "play": "/play/bumper-arena/",
       "source": {
         "kind": "static",
-        "ref": "5c6b5319e394c1ca146ec5e58bcb2c61af1b5616"
+        "ref": "38c8fee441f8459be623ad132ac742280f224620"
       },
       "pwa": "arcade",
       "back": {
@@ -1538,7 +1538,7 @@
       "play": "/play/sinkhole/",
       "source": {
         "kind": "static",
-        "ref": "9d74dfb6a7956924d99da6eb21cdac100d3cb0b5"
+        "ref": "163280c3c781d2375ceea3a8af3634acc4e5cf89"
       },
       "pwa": "arcade"
     },
@@ -1559,7 +1559,7 @@
       "play": "/play/tank-arena/",
       "source": {
         "kind": "static",
-        "ref": "97f32bb7d484a533fcb93b1e718f24bd51f48369"
+        "ref": "e4ce762ceac0c90c1dd9ede5df637d466ba58f78"
       },
       "pwa": "arcade",
       "back": {
@@ -1763,7 +1763,7 @@
       "play": "/play/rope-cut-puzzle/",
       "source": {
         "kind": "vite",
-        "ref": "a23f6838863d8f36141795a2049d0fc2d2549a57"
+        "ref": "9f52d2dcfb0b00a0e1effab5e1b11d3ab97893ad"
       },
       "pwa": "own",
       "back": {
@@ -1791,7 +1791,7 @@
       "play": "/play/upend/",
       "source": {
         "kind": "vite",
-        "ref": "e68eef93b56b1b391dbd7ae8f0959275a8469a52"
+        "ref": "528f4eb2117f2f98e65d57a371c0fb053306d985"
       },
       "pwa": "own",
       "back": {
@@ -1873,7 +1873,7 @@
       "play": "/play/word-search/",
       "source": {
         "kind": "vite",
-        "ref": "f6bdb2eb2b94897c4d1bd494fc70f70d5cc4f78f"
+        "ref": "7a8b31f6ef879278843188ab50bf42067fae7feb"
       },
       "pwa": "own",
       "back": {
@@ -2020,7 +2020,7 @@
       "play": "/play/order-up/",
       "source": {
         "kind": "vite",
-        "ref": "107e44ebb4c54b373425c5edd06346fa5666e758"
+        "ref": "406294d0b8dc74efd80b5ba071557d83322a9690"
       },
       "pwa": "arcade",
       "installable": true,
@@ -2217,7 +2217,7 @@
       "play": "/play/train-yard/",
       "source": {
         "kind": "static",
-        "ref": "458b7564a9ef6e84ac85e48d99f19440bd0d5e60"
+        "ref": "be3f6dae3a36ec54efa93907f8fc30f903e74b44"
       },
       "pwa": "arcade",
       "back": {
@@ -2317,7 +2317,7 @@
       "play": "/play/tower-defense/",
       "source": {
         "kind": "vite",
-        "ref": "e5e938590bbb73f56ebf64dceafb9805f19a46be"
+        "ref": "009bb754c275e3ca8a5977924938247184cb6811"
       },
       "pwa": "own",
       "back": {
@@ -2393,7 +2393,7 @@
       "play": "/play/rhythm-tap/",
       "source": {
         "kind": "vite",
-        "ref": "bd8ba4ea44e4b5d2bf8d870fa4cabee9f064091e"
+        "ref": "5ab3f33cc7c4f6414f9370d0734319bd5dba414c"
       },
       "pwa": "own",
       "back": {
@@ -2420,7 +2420,7 @@
       "play": "/play/plummet/",
       "source": {
         "kind": "vite",
-        "ref": "0599fa191f85f857342f9806699f25e53fdf8a26"
+        "ref": "6fb0f57ee2147e0d9020951dd841db7185d58771"
       },
       "pwa": "own",
       "back": {
@@ -2749,7 +2749,7 @@
       "play": "/play/honk-empire/",
       "source": {
         "kind": "vite",
-        "ref": "b85f12eaa017782d606cdfccd9542aba7218992a"
+        "ref": "bd74b992bfba545f266cfe4e80852200c99fa1c3"
       },
       "pwa": "own"
     },
@@ -2798,7 +2798,7 @@
       "play": "/play/nebula-haul/",
       "source": {
         "kind": "vite",
-        "ref": "263a5e8505d7e036e1e2fdb8cf9673463c58e3f8"
+        "ref": "ac0edab2261ff3bcc6a30bde600db5a08639adef"
       },
       "pwa": "own",
       "back": {
@@ -2823,7 +2823,7 @@
       "play": "/play/tiny-farm/",
       "source": {
         "kind": "static",
-        "ref": "f2093c4812730cdc8917c58678bef15ef042ec06"
+        "ref": "4e27535f585398c37c39a30a06fa2213d30e79b5"
       },
       "pwa": "own",
       "back": {
@@ -2897,7 +2897,7 @@
       "play": "/play/little-town/",
       "source": {
         "kind": "static",
-        "ref": "df18ead2429ee3d8b55ed5c85057684de3eb5202"
+        "ref": "f84d6376a7c75a9a945f5e85f2a044f9fa51ae98"
       },
       "pwa": "arcade",
       "back": {
@@ -2947,7 +2947,7 @@
       "play": "/play/lemonade-stand/",
       "source": {
         "kind": "static",
-        "ref": "85a0ec6ac460b626eaf4639782ac06c1c1d3daac"
+        "ref": "538f1ab0152714550f1751220398ee997649c817"
       },
       "pwa": "arcade"
     },
@@ -3043,7 +3043,7 @@
       "play": "/play/rail-tycoon/",
       "source": {
         "kind": "vite",
-        "ref": "44d9896e32db54f38afe4db584c7a6833189b5b6"
+        "ref": "eacc0da0791671ba7c4003127fc6c43d7ca5bf9e"
       },
       "pwa": "own",
       "back": {
@@ -3068,7 +3068,7 @@
       "play": "/play/beekeeper/",
       "source": {
         "kind": "static",
-        "ref": "6adff39d82e9ef8be4d654413791c34d507c3356"
+        "ref": "1d809dafc7eb32b536ec314629ee5748fdaa6efd"
       },
       "pwa": "own",
       "back": {
@@ -3118,7 +3118,7 @@
       "play": "/play/lighthouse-keeper/",
       "source": {
         "kind": "static",
-        "ref": "8495819cd11a5934d1b9ae0a9037a2789e36e735"
+        "ref": "def84774be688034e0dcffc9df4b157281dd9618"
       },
       "pwa": "arcade",
       "back": {
@@ -3144,7 +3144,7 @@
       "play": "/play/food-truck/",
       "source": {
         "kind": "vite",
-        "ref": "a3c5d58782582373478f1a130f857695c8d92bfa"
+        "ref": "e7695be404a06169fe5aef553797e70277f2e89d"
       },
       "pwa": "arcade",
       "back": {
