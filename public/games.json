@@ -43,7 +43,7 @@
       "play": "/play/holdem/",
       "source": {
         "kind": "vite",
-        "ref": "1127d139f64e7ba1c6062e801860c618698c5124"
+        "ref": "a8be03aeb5ddcbe5b8a99640aa7ff3bfbd2a2ab8"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -99,7 +99,7 @@
       "play": "/play/communist-poker/",
       "source": {
         "kind": "vite",
-        "ref": "730d8013463fa731b454cb7d5211ebdcecd89e3b"
+        "ref": "587e03f373961600c6ade18cc2a15b1cc3e33729"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -127,7 +127,7 @@
       "play": "/play/split-or-steal-poker/",
       "source": {
         "kind": "vite",
-        "ref": "ced1a1348cea389cf447ef663a5c9c61c905424c"
+        "ref": "68f069d6951c95216ba603a466e9e29aa6244925"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -183,7 +183,7 @@
       "play": "/play/crazy-pineapple-poker/",
       "source": {
         "kind": "vite",
-        "ref": "352bf5c42c733a56785be0a5916f6a10a8979d80"
+        "ref": "e485f021adfbc78b6e8c72a828913594fd786ac6"
       },
       "pwa": "own",
       "family": "poker-variants",
@@ -211,7 +211,7 @@
       "play": "/play/bounty-holdem/",
       "source": {
         "kind": "vite",
-        "ref": "30ebc8762988c076804a25c2fbffdb24e2a52595"
+        "ref": "be457ae01150894ecb55b243a792634d29db564c"
       },
       "pwa": "own",
       "family": "poker-variants",
